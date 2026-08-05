@@ -1,79 +1,27 @@
 # Changelog
 
-## v1.1.27 (2026-07-24)
-
-**Fixes complémentaires suite au feedback détaillé du testeur.**
-
-### Dialogues ciblés
-
-* **Map668** — dialogue de fin CLEAR : « Ce n'était pas garanti que ça marche, c'était plus un effet secondaire espere » → **« Rien ne garantissait que cela fonctionnerait. C'était plutôt un effet secondaire espéré. »** (formulation naturelle + accent aigu manquant).
-
-### Items — noms officiels Nintendo FR
-
-* **Bike Voucher** : « Bon Commande » → **« Bon Vélo »** (nom officiel Nintendo Gen 1/Sun-Moon FR). Corrigé dans `Items.json`, `ItemPlurals.json`, `07_Items.json` + 2 lignes de dialogue Map178 (dialogue de la boutique).
-  * Pluriel : « Bons Commande » → « Bons Vélo »
-
-### Pokémon — nom FR canon
-
-* **Map145** — 2 lignes où AELITA appelle Delpha par « Delphox » (nom EN) → **« Goupelin »** (nom FR canon). Le reste des lignes (méta sur le fait qu'AELITA emploie le mot "Delphox" comme label) reste inchangé.
-
-### Signalés mais non trouvés dans le codebase FR
-
-Après recherche exhaustive dans `Data/messages.dat` (source) et scripts Ruby :
-
-| Signalement | Statut |
-|---|---|
-| Dialogue inversé Ch14 (REN/Aelita à l'envers, reste EN) | **Introuvable** — probablement rendu par un script Ruby spécifique qui bypasse `_INTL`. Sans le numéro de map, impossible d'agir. |
-| Choix ch16-3 « Garde là » / « Laisse tomber » | **Introuvable** — la string exacte n'existe pas dans les JSON. Peut-être dans un event non-extrait. |
-| Fin ch16-3 dialogue orange non traduit | **Introuvable** — sans localisation précise. Un dialogue avec `\c[6]` (couleur orange) devrait passer par `_INTL` normalement — le fallback v1.1.21 devrait le gérer. |
-| Épilogue « But people always want more » / « People always change » | **PRÉSENT ET TRADUIT** dans `Map440.json` (avec balises `<i>...</i>` autour de "always"). Le compiled `messages_fr.dat` contient bien les FR. Si Tench voit encore l'EN, c'est peut-être un problème de canonicalisation avec les balises `<i>` que le fallback v1.1.21 devrait pourtant traiter. À retester en v1.1.27. |
-| Lettre entière « Dearest Lavender » en anglais | **Introuvable dans les JSON** — probablement dans un script Ruby qui charge une string hardcodée depuis un fichier externe ou un event map non-extrait. |
-| Preview v15 | **Introuvable** — probablement dans le contenu preview qui n'a pas été inclus dans le pipeline d'extraction. |
-
-Pour ces cas non-résolus, il me faudrait : soit un screenshot avec un numéro de map visible en debug, soit le nom exact du PNJ/event qui déclenche le dialogue, soit accès aux `.rxdata` d'event pour extraction directe.
-
-### F12
-
-* Confirmé : F12 est un raccourci du jeu de base qui **reset la partie** (pas de changement de langue). Comportement documenté du moteur mkxp-z, aucun impact du mod.
-
 ## v1.1.26 (2026-07-24)
 
-**Fixes signalés par un testeur** (traductions ciblées + corrections d'items officiels).
+### Updater : diagnostic + robustesse
 
-### Traductions ciblées
+Signalements utilisateurs d'erreurs "L'extraction a échoué". Ajout d'un audit défensif complet du chemin extraction pour identifier + contourner les 5 causes probables :
 
-* **Map121** — dialogue 3 personnages (2H + 1F) : « Vous allez travailler **toutes** les trois » → **« tous les trois »** (accord mixte masculin).
-* **Map457** — Madame X : « c'était comment ta mère ? » → **« comment était votre mère ? »** (formulation naturelle, registre soutenu).
-* **Map586** — bug identification Pokémon : 3 lignes disant `FEUNARD` (= Ninetales) alors que le sprite affiché est **Goupelin** (= Delphox). Corrigé : label speaker `FEUNARD:` → `GOUPELIN:`, mentions de « Feunard » → « Goupelin » dans les 3 lignes concernées.
-* **Map668** — décompte de victimes KIERAN : « Décédée. » → **« Décédé. »** (masculin générique administratif, la ligne est répétée pour Damien qui est masculin).
+* **Zip preflight** : vérification que le fichier existe, taille >= 100 bytes, et signature ZIP `PK\x03\x04`. Détecte les downloads tronqués (network hiccup, HTML page d'erreur au lieu du zip) avec un log clair. Refuse tôt au lieu de crasher opaque au `Zip::File.open`.
+* **Staging cleanup robuste** : `FileUtils.rm_rf` du dossier précédent enveloppé de `begin/rescue`. Log précis si un fichier restant est verrouillé par l'AV.
+* **Path length Windows** : refuse les entrées dont le chemin cible dépasse 250 chars sur Windows (MAX_PATH = 260). Évite l'échec silencieux pour les joueurs qui installent le jeu dans un dossier profond.
+* **Extraction API compat** : la méthode `zf.extract(entry, target) { true }` a une signature qui varie entre rubyzip 1.x / 2.x / 3.x. Ajout d'un fallback en 3 étapes : (1) `entry.extract(target)` (2.x+), (2) `zf.extract(entry, target)` (1.x), (3) fallback manuel via `entry.get_input_stream.read` + `File.open('wb').write`. Contourne les bugs API.
+* **Post-extraction sanity check** : après le loop, vérifie qu'au moins un fichier clef (`messages_fr.dat`, `french_updater.rb`, `french_translation.rb`) existe dans le staging. Si non, l'extraction est déclarée échouée même si aucune exception n'a été levée.
+* **Log détaillé** : `[extracted, skipped, errors, total]` loggé, wrapper prefix détecté, path refusé, chaque échec par entrée. Permet de diagnostiquer précisément le cas d'un utilisateur en lisant `patch/.rejuvfr_updater.log`.
+* **Message d'erreur amélioré** : mention explicite du chemin du log dans la boîte de dialogue "L'extraction a échoué", pour que les utilisateurs puissent l'envoyer.
 
-### Items — noms officiels Nintendo/GameFreak FR
+### Achievements en français
 
-* **Beast Ball** : « Ultra Ball » (qui écrasait le vrai item Ultra Ball) → **« Poké Ball Ultima »** (nom officiel FR issu de Pokémon Soleil/Lune). Corrigé dans `Items.json`, `ItemPlurals.json`, `07_Items.json`.
-* **Time Gear Amulet** : « Amulette Rouage Temps » → **« Amulette Rouage du Temps »**. Uniformisation dans `Items.json`, `ItemPlurals.json`, `07_Items.json` + 5 lignes de dialogue dans Map249, Map456, Map461 qui utilisaient les variantes « Engrenage du Temps », « Rouage Temporel » (toutes normalisées vers **Rouage du Temps**).
+Signalés non traduits : "Gotta Catch'Em All", "Running in the Tall Grass", etc. Comme le RiftDex, `Scripts/Rejuv/Achievements/Achievements.rb` construit un hash top-level `achievementText()` avec strings inline en anglais, jamais routées par `_INTL` — donc invisibles pour les fallbacks.
 
-### Accents oubliés (participe passé)
-
-* 7 corrections **`gagne` → `gagné`** (accent aigu au participe passé) :
-  * `22_ScriptTexts.json` : « {1} a gagné contre {2} », « ...gagné en puissance », « C'est gagné ! » (slot machine)
-  * `ScriptTexts.json`, `FieldMessages.json` : mêmes fix
-  * Map066 (JEAN dialogue) : « projet est terminé... pas gagné le concours »
-  * Map083 : « Dylan a gagné beaucoup d'argent »
-
-### Signalés mais non trouvés dans les JSON
-
-Les strings suivantes n'existent pas dans les JSON extraits ; probablement contenu v15 preview / dialogue avec couleur spéciale non-extrait par le pipeline :
-* Choix ch16-3 « Garde là » / « Laisse tomber » (menu de choix binaire)
-* Épilogue « But people always want more » (déjà traduit en Map440, dépend du fallback)
-* Fin CLEAR « garant que ça marche »
-* Item « Bon commande »
-* Lettre non traduite
-
-Ces cas seront traités quand tu me pointeras leur emplacement précis (screenshot ou nom de map).
-
-### Terminologie
-
-* **Oblivion → oubli** : 24 occurrences vérifiées. Contexte philosophique/existentiel (Kieran/Clear se battent pour l'Oblivion = un monde sans avenir). « L'oubli » fonctionne dans la majorité des cas mais quelques lignes littérales seraient meilleures en « Néant » (« un monde sans avenir dans le Néant » vs « dans l'oubli »). Différé pour review contextuelle case-by-case en v1.1.27+.
+* Nouveau `patch/Mods/french_achievements_retranslate.rb` : hook la fonction `achievementText()` pour renvoyer un merge avec traductions FR quand `$Settings.language == Francais`. Cohabite avec la version EN si switch de langue.
+* 16 Succès traduits : Pieds Fatigués, Attrapez-les Tous, Courir dans les Hautes Herbes, La Bagarre au Quotidien, Les Objets c'est Pratique, Achats de Fournitures, Vendeur, Chercheur de Trésors, Féroces Combats, Entretien en Combat, Traqueur de Chromatiques, Baby-boomer, Efforts Fructueux, C'est une pierre Luigi, Éboueur, L'Amitié c'est Magique.
+* Hook `LocationWindow.new` : traduit le popup "Achievement Reached! / (Level X) / AP earned:" en "Succès débloqué ! / (Niveau X) / PA gagnés :" au vol.
+* Limitation : le fallback `pbMessage` (utilisé rarement quand `spriteset == nil`) n'est PAS hooké — risque trop invasif. Popup dans ce cas restera en anglais.
 
 ## v1.1.25 (2026-07-24)
 

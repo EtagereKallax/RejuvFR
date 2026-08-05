@@ -12,7 +12,7 @@
 # Le staging dans un dossier temporaire evite les locks fichiers qui
 # empechent d'ecraser messages_fr.dat pendant l'execution.
 
-REJUVFR_VERSION = "1.1.27"
+REJUVFR_VERSION = "1.1.26"
 REJUVFR_REPO = "bss3m/RejuvFR"
 REJUVFR_API = "https://api.github.com/repos/#{REJUVFR_REPO}/releases/latest"
 REJUVFR_URL = "https://github.com/#{REJUVFR_REPO}/releases/latest"
@@ -173,16 +173,60 @@ def rejuvfr_extract_to_staging(zip_path, staging_dir)
     rejuvfr_log("rubyzip unavailable: #{e.class}: #{e.message}")
     return false
   end
-  FileUtils.rm_rf(staging_dir) if File.exist?(staging_dir)
-  FileUtils.mkdir_p(staging_dir)
+
+  # Preflight : verifier que le zip existe, n'est pas vide, et a la signature
+  # ZIP standard 'PK\x03\x04' (indique un fichier non-tronque). Sinon on
+  # abort tot avec un diag clair (le cas 'network hiccup' donne un fichier
+  # partial dont Zip::File.open leve une erreur peu claire).
+  unless File.exist?(zip_path)
+    rejuvfr_log("Zip file missing: #{zip_path}")
+    return false
+  end
+  zsize = File.size(zip_path) rescue 0
+  if zsize < 100
+    rejuvfr_log("Zip file too small (#{zsize} bytes) : partial download?")
+    return false
+  end
+  begin
+    sig = File.open(zip_path, 'rb') { |f| f.read(4) }
+    unless sig == "PK\x03\x04".b || sig == "PK\x05\x06".b || sig == "PK\x07\x08".b
+      rejuvfr_log("Zip magic bytes wrong (got #{sig.bytes.map { |b| b.to_s(16) }.join(' ')}) : truncated/HTML page?")
+      return false
+    end
+  rescue => e
+    rejuvfr_log("Zip preflight read failed: #{e.class}: #{e.message}")
+    return false
+  end
+  rejuvfr_log("Zip preflight OK, size=#{zsize}")
+
+  # Nettoyage du staging precedent : critique si tentative anterieure a
+  # laisse des fichiers verrouilles par l'AV.
+  if File.exist?(staging_dir)
+    begin
+      FileUtils.rm_rf(staging_dir)
+    rescue => e
+      rejuvfr_log("Cannot clean previous staging dir (locked?): #{e.class}: #{e.message}")
+      return false
+    end
+  end
+  begin
+    FileUtils.mkdir_p(staging_dir)
+  rescue => e
+    rejuvfr_log("Cannot create staging dir (permission?): #{e.class}: #{e.message}")
+    return false
+  end
   staging_root = File.expand_path(staging_dir)
   extracted = 0
+  skipped = 0
+  errors = 0
   wrapper_prefix = nil
+
   begin
     Zip::File.open(zip_path) do |zf|
-      # 1er pass : detecter un wrapper commun (ex: 'RejuvFR-main/')
-      # Si toutes les entrees non-metadata commencent par 'X/' et aucune
-      # ne commence directement par 'patch/', on strip 'X/'.
+      total = zf.entries.length
+      rejuvfr_log("Zip opened, #{total} entries")
+
+      # Detection wrapper (RejuvFR-<sha>/patch/... au lieu de patch/...)
       names = zf.entries.map { |e| e.name.to_s }
                        .reject { |n| n.empty? || n.start_with?('__MACOSX', '.git') }
       if names.any? && names.none? { |n| n.start_with?('patch/', 'patch\\') }
@@ -190,47 +234,118 @@ def rejuvfr_extract_to_staging(zip_path, staging_dir)
         if first_seg && !first_seg.empty? &&
            names.all? { |n| n.tr('\\', '/').start_with?(first_seg + '/') }
           wrapper_prefix = first_seg + '/'
+          rejuvfr_log("Detected wrapper prefix: #{wrapper_prefix}")
         end
       end
+
       zf.each do |entry|
         name = entry.name.to_s.tr('\\', '/')
-        next if name.empty?
-        next if name.start_with?('__MACOSX', '.git')
-        # Strip wrapper si detecte
+        if name.empty? || name.start_with?('__MACOSX', '.git')
+          skipped += 1
+          next
+        end
         if wrapper_prefix && name.start_with?(wrapper_prefix)
           name = name[wrapper_prefix.length..]
         end
-        next unless name.start_with?('patch/')
+        unless name.start_with?('patch/')
+          skipped += 1
+          next
+        end
         target = File.expand_path(File.join(staging_dir, name))
-        # Defense en profondeur zip-slip
         unless target == staging_root ||
                target.start_with?(staging_root + File::SEPARATOR)
           rejuvfr_log("Refused entry outside staging: #{entry.name}")
+          skipped += 1
           next
         end
+
+        # Windows MAX_PATH check (260 chars) : si le chemin final est trop
+        # long, l'extraction va rater avec un message obscur. Anticipation.
+        if target.length > 250 && REJUVFR_IS_WINDOWS
+          rejuvfr_log("Path too long (#{target.length} chars): #{target}")
+          errors += 1
+          next
+        end
+
         if entry.directory?
-          FileUtils.mkdir_p(target)
+          begin
+            FileUtils.mkdir_p(target)
+          rescue => e
+            rejuvfr_log("mkdir_p failed on #{name}: #{e.class}: #{e.message}")
+            errors += 1
+          end
           next
         end
+
         dir = File.dirname(target)
-        FileUtils.mkdir_p(dir) if dir && dir != '.'
-        begin
-          zf.extract(entry, target) { true }
-          extracted += 1
-        rescue => e
-          rejuvfr_log("Extract failed on #{entry.name}: #{e.class}: #{e.message}")
-          return false
+        if dir && dir != '.'
+          begin
+            FileUtils.mkdir_p(dir)
+          rescue => e
+            rejuvfr_log("Parent mkdir_p failed for #{name}: #{e.class}: #{e.message}")
+            errors += 1
+            next
+          end
         end
+
+        # Extraction : compat rubyzip 1.x / 2.x / 3.x
+        # rubyzip 1.x : extract(entry, dest) { true } - block for overwrite
+        # rubyzip 2.x+ : extract(dest_path) sur l'entry, ou continue_on_exists_proc
+        # Fallback : manual write via entry.get_input_stream
+        extract_ok = false
+        begin
+          if entry.respond_to?(:extract)
+            # rubyzip 2.x/3.x : entry.extract(destination_path)
+            # supprime la cible d'abord pour eviter l'exception
+            File.unlink(target) if File.exist?(target)
+            entry.extract(target)
+            extract_ok = true
+          else
+            # Fallback ancien : Zip::File#extract
+            File.unlink(target) if File.exist?(target)
+            zf.extract(entry, target)
+            extract_ok = true
+          end
+        rescue => e
+          # Fallback manuel : lire input stream + ecrire binaire.
+          # Contourne les bugs API et signature-block differents.
+          rejuvfr_log("Std extract failed on #{name}: #{e.class}: #{e.message}, trying stream fallback")
+          begin
+            content = entry.get_input_stream.read
+            File.open(target, 'wb') { |f| f.write(content) }
+            extract_ok = true
+          rescue => e2
+            rejuvfr_log("Stream fallback also failed on #{name}: #{e2.class}: #{e2.message}")
+            errors += 1
+          end
+        end
+        extracted += 1 if extract_ok
       end
+
+      rejuvfr_log("Extraction summary: #{extracted} extracted, #{skipped} skipped, #{errors} errors, #{total} total")
     end
   rescue => e
     rejuvfr_log("Zip open/extract failed: #{e.class}: #{e.message}")
     return false
   end
+
   if extracted == 0
-    rejuvfr_log("Zip extraction produced 0 files (packaging error?)")
+    rejuvfr_log("Zip extraction produced 0 files (packaging error, wrong wrapper, or all entries filtered)")
     return false
   end
+
+  # Verification post-extraction : au moins messages_fr.dat doit exister
+  # (ou un fichier .rb dans patch/Init ou patch/Mods)
+  key_files = [
+    File.join(staging_dir, 'patch', 'messages_fr.dat'),
+    File.join(staging_dir, 'patch', 'Init', 'french_updater.rb'),
+    File.join(staging_dir, 'patch', 'Init', 'french_translation.rb'),
+  ]
+  if key_files.none? { |f| File.exist?(f) }
+    rejuvfr_log("Post-extract sanity check FAILED: none of the key files present in staging")
+    return false
+  end
+
   true
 end
 
@@ -435,7 +550,8 @@ def rejuvfr_prompt_and_apply(info)
   end
   t.join rescue nil
   unless extract_ok
-    rejuvfr_safe_message("L'extraction a échoué.\nRendez-vous sur :\n#{REJUVFR_URL}")
+    log_hint = REJUVFR_LOG_PATH.gsub('/', '\\')
+    rejuvfr_safe_message("L'extraction a échoué.\n\nVous pouvez :\n- Télécharger manuellement :\n#{REJUVFR_URL}\n- Ou envoyer #{log_hint}\npour aider au diagnostic.")
     return
   end
   # Dispatch selon la plateforme : Windows -> .bat + wrapper .vbs cache,
