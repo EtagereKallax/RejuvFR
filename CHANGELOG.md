@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.1.28 (2026-07-24)
+
+**46 fixes additionnels de la deep review wave 1** (findings restants après application des top_fixes en v1.1.27) :
+
+* **ItemDescriptions.json** : 4 fixes (autres Pierres Méga + item descs manqués)
+* **MoveDescriptions.json** : 12 fixes (contresens dans descs de moves)
+* **FieldMessages.json** : 1 fix
+* **Map441.json** : 18 fixes (contresens, voice, gender referent supplémentaires)
+* **Map099.json** : 7 fixes (batte de baseball ElectroBat arc, dialogue AMBER)
+* **Map094.json** : 4 fixes (ANATHEA/KARRINA dialogue)
+
+Ces 46 fixes complètent les 144 de v1.1.27 pour un total de 190 corrections issues du workflow multi-agents wave 1 (183 findings adversariellement confirmés + duplicates).
+
+Une seconde vague (v1.1.29) couvrira les fichiers non audités en wave 1 : Entries.json, FieldNotes.json, EndSpeechLose, BattleTower*, MartMessages, et 22 maps supplémentaires (Map660, Map313, Map057, Map385, Map259, Map625, Map637, Map420, etc).
+
 ## v1.1.27 (2026-07-24)
 
 **Application des findings de la deep review multi-agents (183 findings confirmés adversariellement). 144 corrections appliquées.**
