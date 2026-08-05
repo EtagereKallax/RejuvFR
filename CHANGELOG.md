@@ -1,5 +1,44 @@
 # Changelog
 
+## v1.1.26 (2026-07-24)
+
+**Fixes signalés par un testeur** (traductions ciblées + corrections d'items officiels).
+
+### Traductions ciblées
+
+* **Map121** — dialogue 3 personnages (2H + 1F) : « Vous allez travailler **toutes** les trois » → **« tous les trois »** (accord mixte masculin).
+* **Map457** — Madame X : « c'était comment ta mère ? » → **« comment était votre mère ? »** (formulation naturelle, registre soutenu).
+* **Map586** — bug identification Pokémon : 3 lignes disant `FEUNARD` (= Ninetales) alors que le sprite affiché est **Goupelin** (= Delphox). Corrigé : label speaker `FEUNARD:` → `GOUPELIN:`, mentions de « Feunard » → « Goupelin » dans les 3 lignes concernées.
+* **Map668** — décompte de victimes KIERAN : « Décédée. » → **« Décédé. »** (masculin générique administratif, la ligne est répétée pour Damien qui est masculin).
+
+### Items — noms officiels Nintendo/GameFreak FR
+
+* **Beast Ball** : « Ultra Ball » (qui écrasait le vrai item Ultra Ball) → **« Poké Ball Ultima »** (nom officiel FR issu de Pokémon Soleil/Lune). Corrigé dans `Items.json`, `ItemPlurals.json`, `07_Items.json`.
+* **Time Gear Amulet** : « Amulette Rouage Temps » → **« Amulette Rouage du Temps »**. Uniformisation dans `Items.json`, `ItemPlurals.json`, `07_Items.json` + 5 lignes de dialogue dans Map249, Map456, Map461 qui utilisaient les variantes « Engrenage du Temps », « Rouage Temporel » (toutes normalisées vers **Rouage du Temps**).
+
+### Accents oubliés (participe passé)
+
+* 7 corrections **`gagne` → `gagné`** (accent aigu au participe passé) :
+  * `22_ScriptTexts.json` : « {1} a gagné contre {2} », « ...gagné en puissance », « C'est gagné ! » (slot machine)
+  * `ScriptTexts.json`, `FieldMessages.json` : mêmes fix
+  * Map066 (JEAN dialogue) : « projet est terminé... pas gagné le concours »
+  * Map083 : « Dylan a gagné beaucoup d'argent »
+
+### Signalés mais non trouvés dans les JSON
+
+Les strings suivantes n'existent pas dans les JSON extraits ; probablement contenu v15 preview / dialogue avec couleur spéciale non-extrait par le pipeline :
+* Choix ch16-3 « Garde là » / « Laisse tomber » (menu de choix binaire)
+* Épilogue « But people always want more » (déjà traduit en Map440, dépend du fallback)
+* Fin CLEAR « garant que ça marche »
+* Item « Bon commande »
+* Lettre non traduite
+
+Ces cas seront traités quand tu me pointeras leur emplacement précis (screenshot ou nom de map).
+
+### Terminologie
+
+* **Oblivion → oubli** : 24 occurrences vérifiées. Contexte philosophique/existentiel (Kieran/Clear se battent pour l'Oblivion = un monde sans avenir). « L'oubli » fonctionne dans la majorité des cas mais quelques lignes littérales seraient meilleures en « Néant » (« un monde sans avenir dans le Néant » vs « dans l'oubli »). Différé pour review contextuelle case-by-case en v1.1.27+.
+
 ## v1.1.25 (2026-07-24)
 
 **Bulk fixes issus d'une code review multi-agents des traductions (16 reviewers × 3 skeptics/finding, 413 findings recovered). 638 corrections appliquées sur 300+ fichiers.**

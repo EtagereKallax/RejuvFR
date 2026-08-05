@@ -1128,7 +1128,7 @@
   "Are you sure you want to give up?": "Etes-vous sur de vouloir abandonner ?",
   "Place your wager with the arrows, then press the C key.": "Placez votre mise avec les fleches, puis appuyez sur C.",
   "\\me[SlotsBigWin]Jackpot!\\wtnp[50]": "\\me[SlotsBigWin]Jackpot !\\wtnp[50]",
-  "\\me[SlotsWin]It's a hit!\\wtnp[30]": "\\me[SlotsWin]C'est gagne !\\wtnp[30]",
+  "\\me[SlotsWin]It's a hit!\\wtnp[30]": "\\me[SlotsWin]C'est gagné !\\wtnp[30]",
   "You've won {1} Coins!": "Vous avez gagneé {1} Jetons !",
   "Nothing doing!": "Rien a faire !",
   "The Roulette board will be cleared.": "Le plateau de Roulette va être efface.",
