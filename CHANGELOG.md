@@ -1,5 +1,41 @@
 # Changelog
 
+## v1.1.27 (2026-07-24)
+
+**Fixes complémentaires suite au feedback détaillé du testeur.**
+
+### Dialogues ciblés
+
+* **Map668** — dialogue de fin CLEAR : « Ce n'était pas garanti que ça marche, c'était plus un effet secondaire espere » → **« Rien ne garantissait que cela fonctionnerait. C'était plutôt un effet secondaire espéré. »** (formulation naturelle + accent aigu manquant).
+
+### Items — noms officiels Nintendo FR
+
+* **Bike Voucher** : « Bon Commande » → **« Bon Vélo »** (nom officiel Nintendo Gen 1/Sun-Moon FR). Corrigé dans `Items.json`, `ItemPlurals.json`, `07_Items.json` + 2 lignes de dialogue Map178 (dialogue de la boutique).
+  * Pluriel : « Bons Commande » → « Bons Vélo »
+
+### Pokémon — nom FR canon
+
+* **Map145** — 2 lignes où AELITA appelle Delpha par « Delphox » (nom EN) → **« Goupelin »** (nom FR canon). Le reste des lignes (méta sur le fait qu'AELITA emploie le mot "Delphox" comme label) reste inchangé.
+
+### Signalés mais non trouvés dans le codebase FR
+
+Après recherche exhaustive dans `Data/messages.dat` (source) et scripts Ruby :
+
+| Signalement | Statut |
+|---|---|
+| Dialogue inversé Ch14 (REN/Aelita à l'envers, reste EN) | **Introuvable** — probablement rendu par un script Ruby spécifique qui bypasse `_INTL`. Sans le numéro de map, impossible d'agir. |
+| Choix ch16-3 « Garde là » / « Laisse tomber » | **Introuvable** — la string exacte n'existe pas dans les JSON. Peut-être dans un event non-extrait. |
+| Fin ch16-3 dialogue orange non traduit | **Introuvable** — sans localisation précise. Un dialogue avec `\c[6]` (couleur orange) devrait passer par `_INTL` normalement — le fallback v1.1.21 devrait le gérer. |
+| Épilogue « But people always want more » / « People always change » | **PRÉSENT ET TRADUIT** dans `Map440.json` (avec balises `<i>...</i>` autour de "always"). Le compiled `messages_fr.dat` contient bien les FR. Si Tench voit encore l'EN, c'est peut-être un problème de canonicalisation avec les balises `<i>` que le fallback v1.1.21 devrait pourtant traiter. À retester en v1.1.27. |
+| Lettre entière « Dearest Lavender » en anglais | **Introuvable dans les JSON** — probablement dans un script Ruby qui charge une string hardcodée depuis un fichier externe ou un event map non-extrait. |
+| Preview v15 | **Introuvable** — probablement dans le contenu preview qui n'a pas été inclus dans le pipeline d'extraction. |
+
+Pour ces cas non-résolus, il me faudrait : soit un screenshot avec un numéro de map visible en debug, soit le nom exact du PNJ/event qui déclenche le dialogue, soit accès aux `.rxdata` d'event pour extraction directe.
+
+### F12
+
+* Confirmé : F12 est un raccourci du jeu de base qui **reset la partie** (pas de changement de langue). Comportement documenté du moteur mkxp-z, aucun impact du mod.
+
 ## v1.1.26 (2026-07-24)
 
 **Fixes signalés par un testeur** (traductions ciblées + corrections d'items officiels).
