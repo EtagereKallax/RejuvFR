@@ -1,5 +1,78 @@
 # Changelog
 
+## v1.1.27 (2026-07-24)
+
+**Application des findings de la deep review multi-agents (183 findings confirmés adversariellement). 144 corrections appliquées.**
+
+### Critiques : Pierres Méga décrivent le mauvais Pokémon (7 fixes)
+
+Les descriptions des Pierres Méga dans `ItemDescriptions.json` référençaient un Pokémon complètement différent du nom de l'item. Exemple avant/après :
+
+* Aggronite : "Faites-la tenir à **Agelosse**" → **Galeking** (Agelosse n'existe pas — Aggron = Galeking)
+* Houndoominite : "Faites-la tenir à **Malosse**" → **Démolosse** (Malosse = Houndour, pré-évolution, ne peut pas Méga-évoluer)
+* Sableyenite : "Donnez-la à **Mysdibule**" → **Ténéfix** (Mysdibule = Mawile, autre Pokémon)
+* Coalossalite : "Donnez-la à **Griknot**" → **Monthracite** (Griknot = Gible, autre gen/type)
+* Appletunite : "Donnez-la à **Doduoïde**" → **Dratatin** (Doduoïde = Dodrio Gen 1)
+* Sandacondaite : "Donnez-la à **Silur**" → **Dunaconda**
+* Garbodorite : "Donnez-la à **Typhlosion de Hisui**" → **Miasmax**
+* Hatterenite : "Donnez-la à **Chapotus**" → **Sorcilence**
+* Grimmsnarlite : "Donnez-la à **Argouste**" → **Angoliath**
+* Copperajahite : "Donnez-la à **Eledindis**" → **Pachyradjah**
+
+### Critiques : contresens ScriptTexts (UI/enum weather)
+
+* `Sun` : "Pokémon Soleil" → **Soleil** (météo, pas type Pokémon)
+* `Freeze` : "Pokémon Glaciaire" → **Gel** (statut, pas type Pokémon)
+* `March` : "Marche" (verbe marcher) → **Mars** (mois)
+* `Clear` : "Effacer" → **Dégagé** (météo)
+* `Typing:` : "Frappe :" → **Type :** (contresens majeur — displays type Pokémon dans le résumé)
+* `Klinklang Queen` : "Reine Teraclé" → **Reine Cliticlic**
+
+### Critiques : contresens dialogues
+
+* `ElectroBat` (batte de baseball électrique) : "ElectroChauve-Souris" → **ElectroBat** (Map099, arc AMBER/RISA — batte de baseball)
+* "wasted our time making a **bat**??" : "fabriquer une **chauve-souris**" → **une batte** (Map099)
+* "smash the monitors with these **bats**" : "avec ces **chauve-souris**" → **avec ces batons** (Map099)
+* Life Orb : "coûte des PV à chaque **coup reçu**" → **coup porté** (inversion critique : Life Orb inflige les dégâts à l'utilisateur QUI FRAPPE, pas qui reçoit)
+* "This tree looks like it can be cut down!" : "Cet arbre a l'air d'être **coupable**" (guilty) → **d'être coupé** (Map ScriptTexts)
+* Cargo/Muddy Water descriptions : réutilisaient une phrase incorrecte "envahie par une énorme vague. Peut aussi être utilisé pour traverser des vagues d'eau." → descriptions correctes propres à chaque move
+
+### Contresens propositionnels : `sûr(e)` corrompu en `sur`
+
+Une passe précédente avait basculé le mot **`sur`** (préposition) en **`sûr(e)`** (adjectif) partout. 24 corrections dans ~20 fichiers :
+
+* "Ne te mets pas **sûr(e) leur chemin**" → **sur leur chemin** (Map050)
+* "quand elles ne sont pas **sûr(e) le sol**" → **sur le sol** (Map441)
+* "Vous ne savez pas **sûr(e) quoi**" → **sur quoi** (Map441)
+* "J'espère pas **sûr(e) moi**" → **sur moi** (MartMessages)
+* etc — sweep de tous les contextes prépositionnels sans ambiguïté (le/la/les/l'/un/une/ce/cette/mon/ma/tes/quoi/qui/place/mesure/soi...)
+
+### Gender referent / agreement (Map094 / Map441)
+
+10 fixes de personnages nommés qui portaient encore des marqueurs (e) mal résolus :
+
+* Deagan Royer (masc) : "parti(e)" → "parti"
+* Comet (masc) : "désolée" → "désolé"
+* Erin (fem) : "le meilleur" → "la meilleure"
+* Amber (fem) : "rencontré" → "rencontrée"
+* Aelita (fem) : "remontée" (participe passé féminin)
+* Jean (masc, Map094) : "parti(e)" → "parti"
+
+### Autres
+
+* Thievul (Roublenard) : "Reniflard" → **Roublenard** dans ItemDescriptions
+* Substitute canon : "clone/Parasite/Clonage/doublure" → consolidation
+* Puppet Master : "Marionnettiste" vs "Maître des Marionnettes" harmonisé
+* Typos : "suffoqé" → "suffoqué", "veritable" → "véritable", "n'à" → "n'a", "Dressese" → "Dresseuse"
+* "horriblemirablement" (mot fusionné) → séparé
+* "MENT complet" (mot tronqué) → "MENSONGE" (Map099)
+
+### Non couvert (nécessite review manuelle)
+
+* ~60 findings de niveau medium/low en attente (style, character voice fine-grained)
+* Pokemon name inconsistencies profondes qui nécessitent context check (Mossdeep, Nihilego...)
+* Traductions Rejuv custom moves (Rift Cannon = Canon de Faille etc)
+
 ## v1.1.26 (2026-07-24)
 
 ### Updater : diagnostic + robustesse
