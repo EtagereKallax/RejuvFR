@@ -54,23 +54,26 @@ Thread.new do
               PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
   s = $VERBOSE
   $VERBOSE = nil
+  begin
   PokeBattle_Battle.class_eval do
     if method_defined?(:_orig_setField_fr) || private_method_defined?(:_orig_setField_fr)
       remove_method(:_orig_setField_fr) rescue nil
     end
     alias_method :_orig_setField_fr, :setField
-    define_method(:setField) do |fieldeffect, temp, message, **kwargs|
-      message = _INTL_fr_lookup(message)
-      _orig_setField_fr(fieldeffect, temp, message, **kwargs)
+    # Signature flexible : la base game peut evoluer (default args,
+    # kwargs additionnels). On extrait args[2] (message) et on delegue.
+    define_method(:setField) do |*args, **kwargs|
+      args[2] = _INTL_fr_lookup(args[2]) if args.length >= 3 && args[2].is_a?(String)
+      _orig_setField_fr(*args, **kwargs)
     end
 
     if method_defined?(:_orig_pbDisplayAutoPaused_fr) || private_method_defined?(:_orig_pbDisplayAutoPaused_fr)
       remove_method(:_orig_pbDisplayAutoPaused_fr) rescue nil
     end
     alias_method :_orig_pbDisplayAutoPaused_fr, :pbDisplayAutoPaused
-    define_method(:pbDisplayAutoPaused) do |msg|
-      msg = _INTL_fr_lookup(msg)
-      _orig_pbDisplayAutoPaused_fr(msg)
+    define_method(:pbDisplayAutoPaused) do |*args, **kwargs|
+      args[0] = _INTL_fr_lookup(args[0]) if args[0].is_a?(String)
+      _orig_pbDisplayAutoPaused_fr(*args, **kwargs)
     end
 
     # pbDisplayTrainerMessage substitue \PN par le nom du joueur AVANT
@@ -84,11 +87,15 @@ Thread.new do
         remove_method(:_orig_pbDisplayTrainerMessage_fr) rescue nil
       end
       alias_method :_orig_pbDisplayTrainerMessage_fr, :pbDisplayTrainerMessage
-      define_method(:pbDisplayTrainerMessage) do |msg, index|
-        msg = _INTL_fr_lookup(msg) if msg.is_a?(String)
-        _orig_pbDisplayTrainerMessage_fr(msg, index)
+      # Signature flexible : la base game peut avoir index=0 default ou
+      # d'autres kwargs. On extrait args[0] (msg) et on delegue.
+      define_method(:pbDisplayTrainerMessage) do |*args, **kwargs|
+        args[0] = _INTL_fr_lookup(args[0]) if args[0].is_a?(String)
+        _orig_pbDisplayTrainerMessage_fr(*args, **kwargs)
       end
     end
   end
-  $VERBOSE = s
+  ensure
+    $VERBOSE = s
+  end
 end

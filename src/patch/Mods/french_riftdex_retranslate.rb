@@ -90,22 +90,19 @@ end
 # rechargee (ou videe). On refait le pass sur RIFTDATA.
 # F12-safe : force reinstall (Scripts re-eval efface notre wrapper).
 
-Thread.new do
-  600.times do
-    break if defined?(pbLoadLanguage)
-    sleep 0.01
-  end
-  next unless defined?(pbLoadLanguage)
-  s = $VERBOSE
-  $VERBOSE = nil
-  Object.class_eval do
-    if method_defined?(:_orig_pbLoadLanguage_fr_riftdex) ||
-       private_method_defined?(:_orig_pbLoadLanguage_fr_riftdex)
-      remove_method(:_orig_pbLoadLanguage_fr_riftdex) rescue nil
-    end
-    alias_method :_orig_pbLoadLanguage_fr_riftdex, :pbLoadLanguage
-    define_method(:pbLoadLanguage) do
-      result = _orig_pbLoadLanguage_fr_riftdex
+# Migration vers Module#prepend (v1.1.36). Deux raisons :
+# 1) Race F12 : french_translation.rb hooke aussi pbLoadLanguage. Avec le
+#    pattern alias_method, l'ordre d'execution des 2 Threads n'est pas
+#    deterministe et peut mener a une chain silencieusement cassee (le
+#    hook riftdex peut etre perdu).
+# 2) Module#prepend s'empile dans la chaine d'ancetres de Object,
+#    idempotent via include?, super resout dynamiquement. Meme si les 2
+#    fichiers prepend leur module, les deux wrappers s'appellent dans
+#    l'ordre d'ancetres, sans race.
+unless defined?(RejuvFRPbLoadLanguageRiftdexPatch)
+  module RejuvFRPbLoadLanguageRiftdexPatch
+    def pbLoadLanguage(*args, &block)
+      result = super
       begin
         rejuvfr_retranslate_riftdex
       rescue
@@ -114,5 +111,21 @@ Thread.new do
       result
     end
   end
-  $VERBOSE = s
+end
+
+Thread.new do
+  600.times do
+    break if defined?(pbLoadLanguage)
+    sleep 0.01
+  end
+  next unless defined?(pbLoadLanguage)
+  s = $VERBOSE
+  $VERBOSE = nil
+  begin
+    unless Object.include?(RejuvFRPbLoadLanguageRiftdexPatch)
+      Object.prepend(RejuvFRPbLoadLanguageRiftdexPatch)
+    end
+  ensure
+    $VERBOSE = s
+  end
 end

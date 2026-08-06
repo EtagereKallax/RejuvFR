@@ -23,18 +23,21 @@ Thread.new do
   next unless defined?(pbGetMessageFromHash)
   s = $VERBOSE
   $VERBOSE = nil
-  # F12-safe : force re-install, meme apres F12 (le re-eval de Scripts
-  # redefinit pbGetMessageFromHash et efface notre wrapper).
-  Object.class_eval do
-    if method_defined?(:_orig_pbGetMessageFromHash_frfix) ||
-       private_method_defined?(:_orig_pbGetMessageFromHash_frfix)
-      remove_method(:_orig_pbGetMessageFromHash_frfix) rescue nil
+  begin
+    # F12-safe : force re-install, meme apres F12 (le re-eval de Scripts
+    # redefinit pbGetMessageFromHash et efface notre wrapper).
+    Object.class_eval do
+      if method_defined?(:_orig_pbGetMessageFromHash_frfix) ||
+         private_method_defined?(:_orig_pbGetMessageFromHash_frfix)
+        remove_method(:_orig_pbGetMessageFromHash_frfix) rescue nil
+      end
+      alias_method :_orig_pbGetMessageFromHash_frfix, :pbGetMessageFromHash
+      define_method(:pbGetMessageFromHash) do |type, id|
+        return "" if id.nil?
+        _orig_pbGetMessageFromHash_frfix(type, id)
+      end
     end
-    alias_method :_orig_pbGetMessageFromHash_frfix, :pbGetMessageFromHash
-    define_method(:pbGetMessageFromHash) do |type, id|
-      return "" if id.nil?
-      _orig_pbGetMessageFromHash_frfix(type, id)
-    end
+  ensure
+    $VERBOSE = s
   end
-  $VERBOSE = s
 end

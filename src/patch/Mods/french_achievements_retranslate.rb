@@ -125,6 +125,7 @@ Thread.new do
 
   s = $VERBOSE
   $VERBOSE = nil
+  begin
 
   # Snapshot de la version EN (on preserve la 1re version vue,
   # meme apres F12 - c'est la source de verite anglaise)
@@ -163,7 +164,9 @@ Thread.new do
     end
   end
 
-  $VERBOSE = s
+  ensure
+    $VERBOSE = s
+  end
 end
 
 # Hook LocationWindow.new (utilise pour l'affichage in-game du popup)

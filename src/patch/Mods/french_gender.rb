@@ -171,14 +171,22 @@ end
 # affiche le prompt une seule fois au 1er rendu du menu titre. Sinon le
 # joueur Feminin joue toute la partie en Masculin sans indication qu'un
 # toggle existe.
+#
+# IMPORTANT (v1.1.36) : pbMessage utilise Graphics.update / Input.update
+# / rendering RGSS qui NE SONT PAS thread-safe dans mkxp-z. Appeler
+# pbMessage depuis un Thread.new peut segfault le VM C++ (non rescuable).
+#
+# Fix : le Thread ne fait plus que SET un flag global. Le prompt est appele
+# sur le MAIN THREAD via un hook Scene_Title#update qui verifie la flag.
+
+$rejuvfr_pending_gender_prompt = false
 
 Thread.new do
-  # Attente que LANGUAGES + $Settings + pbMessage soient prets
+  # Attente que LANGUAGES + $Settings soient prets
   1200.times do
     ready = defined?(LANGUAGES) && LANGUAGES.is_a?(Hash) && !LANGUAGES.empty? &&
             defined?($Settings) && $Settings &&
-            $Settings.respond_to?(:language) &&
-            Kernel.respond_to?(:pbMessage)
+            $Settings.respond_to?(:language)
     break if ready
     sleep 0.01
   end
@@ -188,11 +196,55 @@ Thread.new do
     next unless ok
     langname = LANGUAGES.keys[$Settings.language]
     if langname && langname.to_s.downcase.start_with?("franc") && $genre_fr.nil?
-      # Delai supplementaire pour laisser Graphics/Scene demarrer
-      sleep 1.5
-      rejuvfr_prompt_gender rescue nil
+      $rejuvfr_pending_gender_prompt = true
     end
   rescue
-    # silent : mieux vaut pas de prompt qu'un crash au boot
+    # silent
+  end
+end
+
+# Hook main-thread pour consommer le flag. On hooke Scene_Map#update car
+# c'est le premier main-loop qui tourne apres avoir load une save (le
+# joueur a passe le menu titre et arrive sur la map). Alternative : hook
+# Scene_Title#update, mais Scene_Title est un ecran statique et le prompt
+# se declencherait au boot avant que l'user ait choisi Continue vs New,
+# ce qui est confus.
+#
+# Le prompt est SYNCHRONE sur le main thread donc pbMessage est safe.
+# On check et clear le flag avec un semaphore booleen pour eviter le
+# double-fire si update est call plusieurs fois avant que pbMessage
+# retourne.
+
+unless defined?(RejuvFRSceneMapGenderPatch)
+  module RejuvFRSceneMapGenderPatch
+    def update
+      super
+      if $rejuvfr_pending_gender_prompt && !@_rejuvfr_gender_prompted
+        @_rejuvfr_gender_prompted = true
+        $rejuvfr_pending_gender_prompt = false
+        begin
+          rejuvfr_prompt_gender
+        rescue
+          # silent : mieux vaut pas de prompt qu'un crash
+        end
+      end
+    end
+  end
+end
+
+Thread.new do
+  600.times do
+    break if defined?(Scene_Map) && Scene_Map.method_defined?(:update)
+    sleep 0.01
+  end
+  next unless defined?(Scene_Map) && Scene_Map.method_defined?(:update)
+  s = $VERBOSE
+  $VERBOSE = nil
+  begin
+    unless Scene_Map.include?(RejuvFRSceneMapGenderPatch)
+      Scene_Map.prepend(RejuvFRSceneMapGenderPatch)
+    end
+  ensure
+    $VERBOSE = s
   end
 end

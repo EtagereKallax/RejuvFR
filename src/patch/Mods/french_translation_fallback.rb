@@ -28,6 +28,7 @@ Thread.new do
 
   s = $VERBOSE
   $VERBOSE = nil
+  begin
 
   Messages.class_eval do
     # Canonicalisation : minuscule + tout whitespace (dont \n \r \t) en un
@@ -114,9 +115,11 @@ Thread.new do
       end
       return result unless key.is_a?(String) && !key.empty?
       return result unless @messages
-      c = _rejuvfr_canon(key)
+      # rescue : un octet UTF-8 invalide dans key ferait exploser
+      # gsub(/\s+/) avec ArgumentError -> propagerait dans tous les _INTL.
+      c = (_rejuvfr_canon(key) rescue nil)
       return result if c.nil? || c.empty?
-      idx = _rejuvfr_ensure_index
+      idx = (_rejuvfr_ensure_index rescue {})
       v = idx[c]
       if v.is_a?(String) && !v.empty? && v != key
         return _rejuvfr_gender_wrap(v)
@@ -136,9 +139,10 @@ Thread.new do
       end
       return result unless key.is_a?(String) && !key.empty?
       return result unless @messages
-      c = _rejuvfr_canon(key)
+      # rescue : idem getFromMapHash pour UTF-8 invalide.
+      c = (_rejuvfr_canon(key) rescue nil)
       return result if c.nil? || c.empty?
-      idx = _rejuvfr_ensure_index
+      idx = (_rejuvfr_ensure_index rescue {})
       v = idx[c]
       if v.is_a?(String) && !v.empty? && v != key
         return _rejuvfr_gender_wrap(v)
@@ -147,5 +151,7 @@ Thread.new do
     end
   end
 
-  $VERBOSE = s
+  ensure
+    $VERBOSE = s
+  end
 end

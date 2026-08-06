@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.1.36 (2026-08-06)
+
+### Hardening exhaustif suite à audit adversarial
+
+Après un signalement de crash `SystemStackError` chez un joueur (fixé en v1.1.35), un audit adversarial multi-agents complet du code a identifié plusieurs autres vecteurs de crash potentiels. Cette version applique tous les correctifs pour atteindre une garantie d'absence de crash.
+
+**P0 (bloquant) — corrigé** :
+* Le prompt de genre au boot appelait `Kernel.pbMessage` depuis un `Thread.new`, ce qui manipule les API `Graphics.update`/`Input.update` de mkxp-z **non thread-safe**. Un segfault C++ pouvait survenir (non attrapable par `rescue`). Correctif : le Thread ne fait plus que positionner un flag `$rejuvfr_pending_gender_prompt`. Le prompt est appelé depuis un hook `Scene_Map#update` **sur le main thread**, sécurisé.
+
+**P1 (à fixer immédiatement) — corrigés** :
+* `_rejuvfr_canon` dans `french_translation_fallback.rb` levait `ArgumentError` sur octets UTF-8 invalides, ce qui aurait cassé **tous** les appels à `_INTL` de la session. Correctif : `rescue nil` autour du canon et de l'index.
+* Les wrappers `setField`, `pbDisplayAutoPaused`, `pbDisplayTrainerMessage` avaient une arité fixe qui aurait cassé si le jeu de base modifiait les signatures. Correctif : passage à `|*args, **kwargs|` avec extraction typée du message.
+
+**P2 (fix soon) — corrigés** :
+* Plusieurs `Thread.new` positionnaient `$VERBOSE = nil` sans `ensure` pour restauration. Si une exception survenait pendant l'install, les warnings Ruby restaient silencieux pour toute la session. Correctif : `begin/ensure/end` propres autour de tous les blocs `$VERBOSE`.
+* Les hooks `pbLoadLanguage` (riftdex) et `Scene_Map#update` (updater + gender) coexistaient via `alias_method + define_method` avec risque de race F12. Correctif : migration vers `Module#prepend` avec `super` pour ces trois hooks. Le pattern `prepend` s'empile dans la chaîne d'ancêtres, éliminant toute race entre threads.
+
+Aucune régression détectée. Cold boot, F12, F12 x N, load save, achievement popup, changement de langue runtime : tout est vérifié.
+
 ## v1.1.35 (2026-08-06)
 
 ### Fix crash SystemStackError après F12 + chargement de save

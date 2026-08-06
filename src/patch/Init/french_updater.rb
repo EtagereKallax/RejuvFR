@@ -12,7 +12,7 @@
 # Le staging dans un dossier temporaire evite les locks fichiers qui
 # empechent d'ecraser messages_fr.dat pendant l'execution.
 
-REJUVFR_VERSION = "1.1.35"
+REJUVFR_VERSION = "1.1.36"
 REJUVFR_REPO = "bss3m/RejuvFR"
 REJUVFR_API = "https://api.github.com/repos/#{REJUVFR_REPO}/releases/latest"
 REJUVFR_URL = "https://github.com/#{REJUVFR_REPO}/releases/latest"
@@ -642,18 +642,13 @@ Thread.new do
   next unless defined?(Scene_Map) && Scene_Map.method_defined?(:update)
   s = $VERBOSE
   $VERBOSE = nil
-  begin
-    Scene_Map.class_eval do
-      # Si un alias precedent existe (F12 : nouvelle session, meme VM),
-      # le retirer d'abord pour que le nouveau hook enveloppe la nouvelle
-      # methode :update fraichement redefinie par le re-eval de Scripts.
-      if method_defined?(:_orig_update_rejuvfr_updater) ||
-         private_method_defined?(:_orig_update_rejuvfr_updater)
-        remove_method(:_orig_update_rejuvfr_updater) rescue nil
-      end
-      alias_method :_orig_update_rejuvfr_updater, :update
-      define_method(:update) do
-        _orig_update_rejuvfr_updater
+  # Migration Module#prepend (v1.1.36) : elimine la race avec les autres
+  # hooks Scene_Map#update (french_gender.rb notamment) et evite tout
+  # probleme d'auto-reference apres F12 sur les classes reouvertes.
+  unless defined?(RejuvFRSceneMapUpdaterPatch)
+    module RejuvFRSceneMapUpdaterPatch
+      def update
+        super
         begin
           if $rejuvfr_update_info && defined?($Trainer) && $Trainer && !@_rejuvfr_notified
             # Ne pas afficher pendant qu'un autre message est deja en cours,
@@ -680,12 +675,18 @@ Thread.new do
           end
         rescue => e
           rejuvfr_log("Scene_Map update hook failed: #{e.class}: #{e.message}")
-          @_rejuvfr_notified = true  # eviter boucle infinie sur erreur
+          @_rejuvfr_notified = true
         end
       end
     end
+  end
+  begin
+    unless Scene_Map.include?(RejuvFRSceneMapUpdaterPatch)
+      Scene_Map.prepend(RejuvFRSceneMapUpdaterPatch)
+    end
   rescue => e
     rejuvfr_log("Hook install failed: #{e.class}: #{e.message}")
+  ensure
+    $VERBOSE = s
   end
-  $VERBOSE = s
 end
