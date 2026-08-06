@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.1.39 (2026-08-06)
+
+### Correction massive d'accents manquants
+
+Signalement d'un joueur sur la phrase `La Team Xen est composee de defunts. Revitalises, renes, regeneres.` — un scan systématique des JSON FR a révélé **551 corrections d'accents manquants** dans **90 fichiers** (55 maps + 35 sections).
+
+Mots corrigés (les plus fréquents) : `etre` → `être`, `meme` → `même`, `succes` → `succès`, `apres` → `après`, `disparait` → `disparaît`, `apparait` → `apparaît`, `foret` → `forêt`, `ecouter` → `écouter`, `echange` → `échange`, `securite` → `sécurité`, `reel/reelle` → `réel/réelle`, `maitre/maitresse` → `maître/maîtresse`, `ame/ames` → `âme/âmes`, `controle` → `contrôle`, `hote` → `hôte`, `tete/fete/bete` → `tête/fête/bête`, `energie` → `énergie`, `humanite/realite/verite/unite/divinite/entite/necessite` → `humanité/réalité/vérité/unité/divinité/entité/nécessité`, `evenement` → `événement`, `developpement` → `développement`, `invoquee` → `invoquée`, `defunt(s)` → `défunt(s)`, `Revitalises/regeneres/renes` → `Revitalisés/régénérés/renés`, etc.
+
+Volontairement conservés en l'état pour éviter des faux positifs sur verbes conjugués : `compose` (peut être "il compose"), `aime` ("j'aime"), `situe` ("je situe"), `declare`, `libere`, `termine`.
+
+### Fix technique : recompilation propre du dat via Ruby
+
+Pour appliquer ces corrections sans le patch binaire fragile de v1.1.37 : installation locale d'un Ruby 3.2.6 portable pour recompiler `messages_fr.dat` proprement via `Marshal.dump`. Les 551 corrections sont désormais dans le dat directement, plus besoin de l'override runtime `REJUVFR_STRING_OVERRIDES` pour ces strings (conservé comme safety net).
+
 ## v1.1.38 (2026-08-06)
 
 ### Fix SystemStackError — revert des migrations `Module#prepend` de v1.1.36
