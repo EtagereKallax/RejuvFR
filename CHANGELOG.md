@@ -1,5 +1,42 @@
 # Changelog
 
+## v1.1.29 (2026-07-24)
+
+**281 fixes de la deep review wave 2** — couverture des fichiers non audités en wave 1.
+
+Un second workflow multi-agents (27 reviewers Opus/Sonnet, 643 findings bruts) a couvert :
+
+### Sections précédemment non auditées
+* **FieldNotes.json** : 29 fixes (dont 5 critiques) — descriptions des effets de terrain
+* **AbilityDescs.json + AbilityDescsLong.json** : 17 fixes — descriptions de talents
+* **EndSpeechLose.json** : 15 fixes (dont 2 critiques) — répliques de défaite des Dresseurs
+* **BattleTowerIntroSpeech.json** : 14 fixes — discours d'intro du Battle Tower
+* **MartMessages.json** : quelques fixes — dialogues shopkeeper
+
+### Maps précédemment non auditées (17 maps touchées)
+* **Map385** (46 fixes) : gros volume de dialogues
+* **Map625** (23 fixes)
+* **Map388** (13 fixes)
+* **Map057** (12 fixes) — arc LAVENDER
+* **Map072** (12 fixes)
+* **Map586** (11 fixes, 3 critiques)
+* **Map420** (11 fixes)
+* **Map336** (9 fixes)
+* **Map443**, **Map516**, **Map660**, **Map313**, **Map259**, **Map674**, **Map000**, **Map017**, **Map461**, **Map283**, **Map249** : total ~85 fixes supplémentaires
+
+### Répartition par sévérité
+* **Critiques** : 17 (contresens, wrong Pokemon names, wrong meaning)
+* **High** : 110 (typos, missing accents, character voice off)
+* **Medium** : 132 (grammar, minor rewording)
+* **Low** : 21 (polish, style)
+
+### Skipped (subjectifs, 146)
+Les findings de type `character_voice`, `register_mismatch`, `other` en sévérité `low` ont été skipped car trop subjectifs pour un apply automatique — la marge d'erreur d'un mauvais fix est plus élevée que le bénéfice.
+
+### Non couvert dans cette release
+* **Sec-entries (Pokédex Entries.json)** — 43 findings pas encore appliqués, contient beaucoup de nuances de style/fluidité qui méritent une review humaine finale
+* **Value_diverged (23)** : findings dont le texte actuel ne match plus ce que le reviewer avait vu (les fixes précédents avaient déjà touché ces lignes) — non appliqués par sécurité
+
 ## v1.1.28 (2026-07-24)
 
 **46 fixes additionnels de la deep review wave 1** (findings restants après application des top_fixes en v1.1.27) :
