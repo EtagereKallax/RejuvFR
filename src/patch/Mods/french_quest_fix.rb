@@ -15,12 +15,16 @@
 # On patch pbGetMessageFromHash pour garder nil AVANT d'appeler getFromHash.
 # Aucune modif de fichier de base : simple wrapper defensif.
 
-def rejuvfr_install_quest_fix
-  return unless defined?(pbGetMessageFromHash)
+Thread.new do
+  600.times do
+    break if defined?(pbGetMessageFromHash)
+    sleep 0.01
+  end
+  next unless defined?(pbGetMessageFromHash)
   s = $VERBOSE
   $VERBOSE = nil
-  # F12-safe : force re-install (le re-eval de Scripts redefinit
-  # pbGetMessageFromHash et efface notre wrapper).
+  # F12-safe : force re-install, meme apres F12 (le re-eval de Scripts
+  # redefinit pbGetMessageFromHash et efface notre wrapper).
   Object.class_eval do
     if method_defined?(:_orig_pbGetMessageFromHash_frfix) ||
        private_method_defined?(:_orig_pbGetMessageFromHash_frfix)
@@ -33,14 +37,4 @@ def rejuvfr_install_quest_fix
     end
   end
   $VERBOSE = s
-end
-
-rejuvfr_install_quest_fix rescue nil
-
-Thread.new do
-  600.times do
-    break if defined?(pbGetMessageFromHash)
-    sleep 0.01
-  end
-  rejuvfr_install_quest_fix rescue nil
 end

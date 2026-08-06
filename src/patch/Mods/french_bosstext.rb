@@ -10,9 +10,16 @@
 #   bossEntryText
 # - permettre un pattern de cleanup si RejuvFR est retire
 
-def rejuvfr_install_bosstext_hook
-  return unless Object.method_defined?(:bossEntryText) ||
-                Object.private_method_defined?(:bossEntryText)
+Thread.new do
+  600.times do
+    # bossEntryText est defini au top-level (methode Object)
+    break if defined?(bossEntryText) || Object.method_defined?(:bossEntryText) ||
+             Object.private_method_defined?(:bossEntryText)
+    sleep 0.01
+  end
+  next unless Object.method_defined?(:bossEntryText) ||
+              Object.private_method_defined?(:bossEntryText) ||
+              defined?(bossEntryText)
   s = $VERBOSE
   $VERBOSE = nil
   Object.class_eval do
@@ -44,15 +51,4 @@ def rejuvfr_install_bosstext_hook
     end
   end
   $VERBOSE = s
-end
-
-rejuvfr_install_bosstext_hook rescue nil
-
-Thread.new do
-  600.times do
-    break if Object.method_defined?(:bossEntryText) ||
-             Object.private_method_defined?(:bossEntryText)
-    sleep 0.01
-  end
-  rejuvfr_install_bosstext_hook rescue nil
 end

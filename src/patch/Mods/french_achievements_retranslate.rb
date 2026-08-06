@@ -115,18 +115,23 @@ end
 # Hook : remplace le hash retourne par achievementText.
 # On garde la version EN accessible via ORIG pour permettre EN <-> FR switch.
 
-def rejuvfr_install_achievements_hook
-  return unless defined?(achievementText)
+Thread.new do
+  # Attente : achievementText doit etre definie
+  1200.times do
+    break if defined?(achievementText)
+    sleep 0.01
+  end
+  next unless defined?(achievementText)
 
   s = $VERBOSE
   $VERBOSE = nil
 
   # Snapshot de la version EN (on preserve la 1re version vue,
-  # meme apres F12 - c'est la source de verite anglaise).
-  # ||= important : ne pas ecraser un snapshot fait par une session
-  # precedente avec la version deja wrappee.
+  # meme apres F12 - c'est la source de verite anglaise)
   $_rejuvfr_achievements_en ||= achievementText.dup
 
+  # F12-safe : force re-install (le re-eval de Scripts redefinit
+  # achievementText et efface notre wrapper).
   Object.class_eval do
     if method_defined?(:_orig_achievementText_fr) ||
        private_method_defined?(:_orig_achievementText_fr)
@@ -134,6 +139,7 @@ def rejuvfr_install_achievements_hook
     end
     alias_method :_orig_achievementText_fr, :achievementText
     define_method(:achievementText) do
+      # Selection selon la langue courante
       is_fr = false
       begin
         if defined?(LANGUAGES) && defined?($Settings) && $Settings
@@ -145,6 +151,7 @@ def rejuvfr_install_achievements_hook
       end
       return _orig_achievementText_fr unless is_fr
 
+      # Merge : on part de l'EN puis on override name+description en FR
       merged = _orig_achievementText_fr.dup
       REJUVFR_ACHIEVEMENTS_FR.each do |key, fr_vals|
         if merged[key].is_a?(Hash)
@@ -159,16 +166,6 @@ def rejuvfr_install_achievements_hook
   $VERBOSE = s
 end
 
-rejuvfr_install_achievements_hook rescue nil
-
-Thread.new do
-  1200.times do
-    break if defined?(achievementText)
-    sleep 0.01
-  end
-  rejuvfr_install_achievements_hook rescue nil
-end
-
 # Hook LocationWindow.new (utilise pour l'affichage in-game du popup)
 # Le popup "Achievement Reached!" passe TOUJOURS par LocationWindow.new
 # lorsque le spriteset est actif, et par pbMessage sinon. On evite
@@ -177,8 +174,12 @@ end
 # est rare. On accepte cette limite.
 
 
-def rejuvfr_install_locationwindow_hook
-  return unless defined?(LocationWindow) && LocationWindow.respond_to?(:new)
+Thread.new do
+  1200.times do
+    break if defined?(LocationWindow) && LocationWindow.respond_to?(:new)
+    sleep 0.01
+  end
+  next unless defined?(LocationWindow)
   s = $VERBOSE
   $VERBOSE = nil
   LocationWindow.singleton_class.class_eval do
@@ -192,14 +193,4 @@ def rejuvfr_install_locationwindow_hook
     end
   end
   $VERBOSE = s
-end
-
-rejuvfr_install_locationwindow_hook rescue nil
-
-Thread.new do
-  1200.times do
-    break if defined?(LocationWindow) && LocationWindow.respond_to?(:new)
-    sleep 0.01
-  end
-  rejuvfr_install_locationwindow_hook rescue nil
 end

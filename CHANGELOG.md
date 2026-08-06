@@ -1,29 +1,5 @@
 # Changelog
 
-## v1.1.34 (2026-08-06)
-
-### Fix crash de l'auto-updater sur les chemins avec accents
-
-Reporté par un joueur : `Erreur 80070002 - Le fichier spécifié est introuvable` (VBS ligne 2) lors de l'installation d'une mise à jour depuis `D:\Téléchargement\Rejuvenation-14.0-windows\`.
-
-**Cause** : Ruby écrivait le `.vbs` et le `.bat` en UTF-8, mais Windows Script Host les lit selon la codepage système (CP1252 sur Windows FR). Résultat : `Téléchargement` devenait `TÃ©léchargement`, le `.bat` référencé était introuvable, l'installation échouait silencieusement.
-
-**Correctif** : le `.vbs` embarque désormais toute la logique d'installation (copie via `FileSystemObject.CopyFolder`, cleanup, relance) sans passer par un `.bat` intermédiaire. Il est écrit en **UTF-16 LE avec BOM** (le format Unicode natif de WSH), immunisé contre le problème de codepage. Testé bout à bout sur un chemin `D:\Téléchargement\` : copie récursive OK, cleanup OK, chemins accentués correctement décodés.
-
-### Renforcement F12 : installation synchrone systématique
-
-En plus du pattern `remove_method + alias_method + define_method` de v1.1.33, les hooks s'installent maintenant **synchrone** dès le chargement du script (si les méthodes cibles existent — ce qui est le cas au F12 puisque Scripts est ré-évalué avant patch/Init et patch/Mods), et le `Thread.new` reste comme filet de sécurité pour le cold boot. Cela élimine toute race avec le boot séquentiel.
-
-Fichiers affectés :
-* `patch/Init/french_translation.rb` : sync install de `pbSetUpSystem`, `pbLoadLanguage`, `PokemonLoad#pbStartLoadScreen`
-* `patch/Mods/french_gender.rb` : sync install de `_INTL`, `_MAPINTL`, `pbChooseLanguage`
-* `patch/Mods/french_translation_fallback.rb` : sync install des fallbacks `Messages#getFromHash/getFromMapHash`
-* `patch/Mods/french_battle_messages.rb` : sync install des hooks battle
-* `patch/Mods/french_bosstext.rb` : sync install de `bossEntryText`
-* `patch/Mods/french_quest_fix.rb` : sync install de `pbGetMessageFromHash`
-* `patch/Mods/french_riftdex_retranslate.rb` : sync install du hook retranslate
-* `patch/Mods/french_achievements_retranslate.rb` : sync install de `achievementText` et `LocationWindow.new`
-
 ## v1.1.33 (2026-08-06)
 
 ### Fix F12 (soft reset) — VRAI diagnostic

@@ -19,8 +19,13 @@
 # qui ECRASE nos wrappers. On force le remove_method de l'alias avant
 # re-install pour toujours envelopper la version courante des methodes.
 
-def rejuvfr_install_messages_fallback
-  return unless defined?(Messages) && Messages.method_defined?(:getFromMapHash)
+Thread.new do
+  600.times do
+    break if defined?(Messages) && Messages.method_defined?(:getFromMapHash)
+    sleep 0.01
+  end
+  next unless defined?(Messages) && Messages.method_defined?(:getFromMapHash)
+
   s = $VERBOSE
   $VERBOSE = nil
 
@@ -143,16 +148,4 @@ def rejuvfr_install_messages_fallback
   end
 
   $VERBOSE = s
-end
-
-# Install synchrone si Messages est deja defini (cas normal : patch/Mods
-# est charge apres Scripts), Thread.new comme filet de secours au cold boot.
-rejuvfr_install_messages_fallback rescue nil
-
-Thread.new do
-  600.times do
-    break if defined?(Messages) && Messages.method_defined?(:getFromMapHash)
-    sleep 0.01
-  end
-  rejuvfr_install_messages_fallback rescue nil
 end
