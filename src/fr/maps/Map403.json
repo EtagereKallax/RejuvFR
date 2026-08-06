@@ -14,7 +14,6 @@
   "She died in vain. A pointless death.": "Elle est morte en vain. Une mort inutile.",
   "REN: You....You're truly awful. Her death hasn't stopped you.": "REN: Toi....Tu es vraiment horrible. Sa mort ne t'a pas arrêté.",
   "But I will!": "Mais moi, si !",
-  "GEARA: You sure about that?\\| Okay tough guy...": "GEARA: T'en es sûr ?\\| D'accord, le dur...",
   "Luckily for me, I've already got what I came here for.": "Heureusement pour moi, j'ai déjà obtenu ce pour quoi je suis venu(e).",
   "But I do need a test dummy to see just what it can do.": "Mais j'ai besoin d'un cobaye pour voir ce qu'il peut faire.",
   "Let's play a little game.": "Jouons à un petit jeu.",
@@ -129,11 +128,9 @@
   "Sigh, anyway, we should get this over with, right?": "Soupir, de toute façon, on devrait en finir avec ça, non ?",
   "So... yeah. Let's start.": "Alors... ouais. Commençons. ",
   "ELI: Darn!": "ELI: Zut !",
-  "SHARON: Oh darn... Looks like we lost, Eli...": "SHARON: Oh zut... On dirait qu'on a perdu, Eli...",
   "Guess we got no other choice but to bail, right?": "Je suppose qu'on n'a pas d'autre choix que de se barrer, non ?",
   "Clearly there's nothing else we can do... The horror.": "Il est clair qu'il n'y à plus rien qu'on puisse faire... L'horreur.",
   "But first we should open the door, right Eli?": "Mais d'abord on devrait ouvrir la porte, pas vrai Eli ? ",
-  "ELI: Yes Sarah.": "ELI: Oui Sarah. ",
   "\\sh\\c[7]SHARON: ...It's SHARON!": "\\sh\\c[7]SHARON: ...C'est SHARON !",
   "How hard can it be to remember such a simple name?! SHAAAAAROOOOON!": "C'est si difficile de retenir un prénom aussi simple ?! SHAAAAAROOOOON !",
   "Kay, I'm over it now. I think. Let's just get out of here.": "Bon, j'ai tourné la page. Je crois. On n'a qu'à sortir d'ici.",
@@ -525,5 +522,8 @@
   "SIRIUS?: Heheh...": "SIRIUS ? : Héhé...",
   "VITUS: We find Griselda. Once we do, we'll proceed onto step two.": "VITUS : On trouve Griselda. Une fois que c'est fait, on passe à l'étape deux.",
   "Things dealing with the biology of Ghost Pokémon.": "Des choses sur la biologie des Pokémon Spectres.",
-  "Including some articles about Legendary Pokémon of the Sinnoh Region.": "Y compris quelques articles sur les Pokémon Légendaires de la région de Sinnoh."
+  "Including some articles about Legendary Pokémon of the Sinnoh Region.": "Y compris quelques articles sur les Pokémon Légendaires de la région de Sinnoh.",
+  "ELI: Yes, Sarah.": "ELI: Oui Sarah. ",
+  "GEARA: You sure about that?\\| Okay, tough guy...": "GEARA: T'en es sûr ?\\| D'accord, le dur...",
+  "SHARON: Oh, darn... Looks like we lost, Eli...": "SHARON: Oh zut... On dirait qu'on a perdu, Eli..."
 }

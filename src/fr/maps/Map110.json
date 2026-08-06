@@ -136,7 +136,6 @@
   "GENGAR?: Don't you wanna sleep forever? Let's sleep all day and night!": "GENGAR?: Tu ne veux pas dormir pour toujours ? Dormons nuit et jour !",
   "GRUNT: Time to go to bed!": "GRUNT: C'est l'heure d'aller au lit !",
   "GRUNT: G-Gotta scram!": "GRUNT: F-Faut que je file !",
-  "GEARA: Welcome \\PN.\\nGood to see you again.": "GEARA: Bienvenue, \\PN.\\nContent de te revoir.",
   "AELITA: You know \\PN...?": "AELITA: Tu connais \\PN...?",
   "Wait, are you the one who sent those Ghosts running around here?!": "Attends, c'est toi qui as envoyé ces Fantômes rôder par ici ?!",
   "GEARA: Yeah, that was me, but they weren't Ghost-types at all.": "GEARA: Ouais, c'était moi, mais c'était pas des types Fantôme du tout.",
@@ -204,5 +203,6 @@
   "Man, what's going on in this town?! We can't even sleep!": "Mais qu'est-ce qui se passe dans cette ville ?! On peut même pas dormir !",
   "NARCISSA: It cannot be...": "NARCISSA : Ce n'est pas possible...",
   "<ac>\\ts[1]One hour later...": "<ac>\\ts[1]Une heure plus tard...",
-  "JOY: K-Keep calm everyone! I'll heal your Pokémon if needed!": "JOY : R-Restez calmes tout le monde ! Je soignerai vos Pokémon s'il le faut !"
+  "JOY: K-Keep calm everyone! I'll heal your Pokémon if needed!": "JOY : R-Restez calmes tout le monde ! Je soignerai vos Pokémon s'il le faut !",
+  "GEARA: Welcome, \\PN.\\nGood to see you again.": "GEARA: Bienvenue, \\PN.\\nContent de te revoir."
 }

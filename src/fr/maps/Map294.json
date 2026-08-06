@@ -14,9 +14,7 @@
   "We have to stop this and find these children before anything terrible happens.": "Nous devons arrêter ça et retrouver ces enfants avant qu'il n'arrive quelque chose de terrible.",
   "We're going to need someone to help us with our investigation.": "Nous allons avoir besoin de quelqu'un pour nous aider dans notre enquête.",
   "As a disclaimer, we're only going to accept high ranking trainers.": "Précision importante, nous n'accepterons que des dresseurs de haut rang.",
-  "If we don't find you satisfactory, then we have the option to turn you away.": "Si vous ne nous convenez pas, nous avons la possibilité de vous refuser.",
   "Reward(s): ???\\n Will you accept this mission?": "Récompense(s) : ???\\n Acceptez-vous cette mission ?",
-  "\"I will be waiting for you at the Police Department in the Judicial District.": "\"Je vous attendrai au Commissariat de Police du Quartier Judiciaire.",
   "\"Missing Children\" Help request accepted.": "Mission d'aide \"Enfants Disparus\" acceptée.",
   "\"This Help Request was submitted specifically for a trainer named \\PN.": "\"Cette Mission d'Aide a été soumise spécifiquement pour un(e) dresseur(se) nommé(e) \\PN.",
   "Confirming identity of the client reading...": "Confirmation de l'identité du client en cours de lecture...",
@@ -30,7 +28,6 @@
   "We'd just like to invite you to a discussion. You give us information, and we'll provide you with some as well.": "Nous voudrions simplement vous inviter à une discussion. Vous nous donnez des informations, et nous vous en fournirons aussi.",
   "Of course, there will be an actual reward for this as well.\"": "Bien entendu, il y aura aussi une véritable récompense.\"",
   "\"We're waiting on the 36th floor of the Central Building.": "\"Nous vous attendons au 36e étage du Bâtiment Central.",
-  "Just speak with the person at the front desk and tell them Loobel sent you.": "Parlez simplement à la personne à l'accueil et dites-leur que c'est Loobel qui vous envoie.",
   "\"Classified Information\" Help request accepted.": "Mission d'aide \"Informations Classifiées\" acceptée.",
   "I'm thinking of taking a hike near Route 7.": "Je pense faire une randonnée près de la Route 7.",
   "It's always good to reset yourself in the wild!": "C'est toujours bien de se ressourcer dans la nature !",
@@ -175,5 +172,8 @@
   "12th Floor": "12e étage",
   "99th Floor": "99e étage",
   "What's the Central Building?": "C'est quoi le Bâtiment Central ?",
-  "Were you close with Rune?": "Tu étais proche de Rune ?"
+  "Were you close with Rune?": "Tu étais proche de Rune ?",
+  "\"I will be waiting for you at the Police Department in the Judicial District.\"": "\"Je vous attendrai au Commissariat de Police du Quartier Judiciaire.",
+  "If we don't find you satisfactory, then we have the option to turn you away.\"": "Si vous ne nous convenez pas, nous avons la possibilité de vous refuser.",
+  "Just speak with the person at the front desk and tell them Loobel sent you.\"": "Parlez simplement à la personne à l'accueil et dites-leur que c'est Loobel qui vous envoie."
 }

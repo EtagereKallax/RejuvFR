@@ -1,5 +1,30 @@
 # Changelog
 
+## v1.1.31 (2026-07-24)
+
+### Support Rejuvenation 14.0.17 (partie 1/2 : reformulations)
+
+Rejuvenation 14.0.17 a été publiée avec 571 nouvelles clefs (571 nouvelles lignes de dialogue/UI) et 402 clefs supprimées. Analyse du diff EN vs EN précédente :
+
+* **174 lignes reformulées** (virgule ajoutée/déplacée, orthographe corrigée, ponctuation ajustée) : la traduction FR de l'ancienne clef a été **portée automatiquement** vers la nouvelle par canonical match.
+* **396 lignes vraiment nouvelles** à traduire — seront livrées en **v1.1.32** via workflow multi-agents (en cours).
+
+Répartition des 174 ports :
+
+* **Map171** : 25 (refonte scène Amber/Braixen/Holly)
+* **Map327** : 10 (arc Kanon)
+* **Map326** : 8, **Map332** : 7, **Map225** : 6
+* **Map298**, **Map411**, **Map413** : 5 chacun
+* **Map072**, **Map138**, **Map300**, **Map309**, **Map329**, **Map335**, **Map336**, **Map337**, **Map414** : 4 chacun
+* Total : 40+ fichiers touchés, principalement des ajustements de ponctuation/virgules dans les dialogues
+
+### En attente (v1.1.32)
+
+* **~390 lignes vraiment nouvelles** à traduire :
+  - Sections : ScriptTexts (42), FieldNotes (23), EndSpeechLose (21), PasswordNames + PasswordDescriptions (36), MartNames (11), ItemDescriptions (7)
+  - Maps : Map171, Map332, Map204, Map285, Map327, Map117, Map390, Map639, et ~20 autres
+* Contenu 14.0.17 principal : nouveaux effets de terrain (Chess Board), passwords mono-type, refonte Zygarde mechanics, Battle Tower speeches étoffés
+
 ## v1.1.30 (2026-07-24)
 
 ### Fix : traduction FR perdue après F12 (soft reset)

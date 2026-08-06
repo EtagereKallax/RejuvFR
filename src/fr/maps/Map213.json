@@ -53,7 +53,6 @@
   "I'm gonna show you why Crawli chose me to be one of his top rangers!": "Je vais te montrer pourquoi Crawli m'a choisi parmi ses meilleurs rangers !",
   "ALEX: Darn, I guess that's it from me. I need to hit the Ranger HQ training grounds.": "ALEX: Zut, c'est tout pour moi. Je dois aller au terrain d'entraînement du QG des Rangers.",
   "\\sh\\c[7]STAT!": "\\sh\\c[7]ILLICO !",
-  "MELIA: Uh. I wasn't told what to do after this sooooo...": "MELIA: Euh. On m'a pas dit quoi faire après ça aloooors...",
   "MELIA: Something, something, the rest of the trial is up ahead for you, \\PN!": "MELIA: Machin, machin, la suite du défi t'attend devant, \\PN !",
   "VENAM: This is the garbage I need for my Gym! This shit is fun!": "VENAM: C'est exactement le délire qu'il me faut pour mon Arène ! C'est trop bien !",
   "Look at the youth today! I'm proud of the next generation, it's true!": "Regardez la jeunesse d'aujourd'hui ! Je suis fier de la prochaine génération, c'est vrai !",
@@ -177,5 +176,6 @@
   "\\v[2] resonated with the orb!": "\\v[2] est entré en résonance avec l'orbe !",
   "\\v[2] learned a new technique!": "\\v[2] a appris une nouvelle technique !",
   "My monkey now!": "C'est mon singe maintenant !",
-  "It's free as nature intended.": "Il est libre, comme la nature l'a voulu."
+  "It's free as nature intended.": "Il est libre, comme la nature l'a voulu.",
+  "MELIA: Uh. I wasn't told what to do after this, sooooo...": "MELIA: Euh. On m'a pas dit quoi faire après ça aloooors..."
 }

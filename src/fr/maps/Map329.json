@@ -165,8 +165,6 @@
   "Soon, then. We'll hang out. As real friends this time.": "Bientôt, alors. On se verra. Comme de vraies amies cette fois.",
   "Until then, farewell.": "Jusque-là, adieu.",
   "AMBER: That girl... What a crazy bitch! Love her!": "AMBER: Cette fille...Quelle allumée ! J'l'adore !",
-  "Cya, \\PN. It was nice chillin out even though it was kinda hectic.": "À plus, \\PN. C'était sympa de traîner ensemble même si c'était un peu agité.",
-  "I'll tell mom you said hi.": "Je dirai à maman que tu lui passes le bonjour.",
   "With the ice gone we can finally make our trips to the mainland again!": "Maintenant que la glace a disparu, on peut enfin refaire nos voyages vers le continent !",
   "SAILOR: Eh? Princess? Is there anything I can do for you?": "SAILOR: Hein ? Princesse ? Puis-je faire quelque chose pour vous ?",
   "Oh, \\PN? Yeah they just sailed off towards the resort. Nothin' out of the ordinary.": "Oh, \\PN ? Ouais, iel vient de mettre le cap sur le complexe. Rien d'inhabituel.",
@@ -176,7 +174,6 @@
   "O-Okay, I'll get you there faster than a Sharpedo on rollerskates!": "O-Okay, je vous y emmène plus vite qu'un Sharpedo en rollers !",
   "SAILOR: Sorry, I just can't do it.": "SAILOR: Désolé, je ne peux vraiment pas le faire.",
   "SAILOR: Princess! It's good to see you!": "SAILOR: Princesse ! Ça fait plaisir de vous voir !",
-  "AMBER: Well now you're home, princess. You caused \\PN a lot of trouble today.": "AMBER: Bon, te voilà rentrée, princesse. Tu as causé pas mal d'ennuis à \\PN aujourd'hui.",
   "ODESSA: ...": "ODESSA: ...",
   "I know I'm in no position to ask for favors, but can we visit my favorite spot before I return home?": "Je sais que je ne suis pas en position de demander des faveurs, mais peut-on visiter mon endroit préféré avant que je rentre ?",
   "\\PN should know the one? That bridge at the Isle of Angels?": "\\PN devrait connaître, non ? Ce pont à l'Île des Anges ?",
@@ -289,7 +286,6 @@
   "You've been completely unreachable for nearly a MONTH and \"hello\" is all you've got to say?!": "Tu as été complètement injoignable pendant près d'un MOIS et \"bonjour\" c'est tout ce que tu trouves à dire ?!",
   "How about an apology instead?!": "Que dirais-tu d'une excuse à la place ?!",
   "I know you go on extended business trips from time to time but you never go on radio silence!": "Je sais que tu pars parfois en longs voyages d'affaires mais tu ne fais jamais silence radio !",
-  "Couldn't you have at least texted me to tell me you were at the very least ALIVE?!": "Tu n'aurais pas pu au moins m'envoyer un message pour me dire que tu étais au moins EN VIE ?!",
   "KREISS: Good grief, you're barely giving me a chance to say anything to begin with.": "KREISS: Bon sang, tu ne me laisses même pas la chance de dire quoi que ce soit.",
   "Settle down for a minute and allow me to explain.": "Calme-toi une minute et laisse-moi t'expliquer.",
   "<ac>Kreiss explained what happened with Angie and Team Xen.": "<ac>Kreiss expliqua ce qu'il s'était passé avec Angie et la Team Xen.",
@@ -350,5 +346,9 @@
   "Do you want a ride?": "Tu veux que je t'emmène ?",
   "Maybe some day.": "Un jour, peut-être.",
   "It is my decree.": "C'est mon décret.",
-  "This is Kreiss speaking. Is Martin available—\\|\\^": "C'est Kreiss à l'appareil. Est-ce que Martin est disponible... \\|\\^"
+  "This is Kreiss speaking. Is Martin available—\\|\\^": "C'est Kreiss à l'appareil. Est-ce que Martin est disponible... \\|\\^",
+  "AMBER: Well, now you're home, princess. You caused \\PN a lot of trouble today.": "AMBER: Bon, te voilà rentrée, princesse. Tu as causé pas mal d'ennuis à \\PN aujourd'hui.",
+  "Couldn't you have at least texted me to tell me you were, at the very least, ALIVE?!": "Tu n'aurais pas pu au moins m'envoyer un message pour me dire que tu étais au moins EN VIE ?!",
+  "Cya, \\PN. It was nice chillin' out even though it was kinda hectic.": "À plus, \\PN. C'était sympa de traîner ensemble même si c'était un peu agité.",
+  "I'll tell Mom you said hi.": "Je dirai à maman que tu lui passes le bonjour."
 }

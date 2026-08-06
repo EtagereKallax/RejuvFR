@@ -145,8 +145,6 @@
   "RANGER: We can bring you over to Helojak Island if you'd like?": "RANGER: On peut vous emmener jusqu'à l'Île Helojak si vous voulez ?",
   "RORIM B: We're on a trip today, darling! Helojak Island here we come!": "RORIM B: On est en voyage aujourd'hui, chéri(e) ! Île Helojak, nous voilà !",
   "AMBER: Sup.": "AMBER: Yo.",
-  "CRAWLI: \\PN's here which means we all are!": "CRAWLI: \\PN est là, ce qui veut dire qu'on l'est tous !",
-  "ODESSA: Yes good. That means we can investigate these \"aliens\" now, yes?": "ODESSA: Bien, bien. Donc on peut enquêter sur ces \"extraterrestres\" maintenant, oui ?",
   "HOLLY: Aliens... You're the shady guy who emailed me from... What was it?": "HOLLY: Extraterrestres... Vous êtes le type louche qui m'a envoyé un mail depuis... C'était quoi déjà ?",
   "DR JENKEL: StilletoKing6969<3@Amail.net~.": "DR JENKEL: StilletoKing6969<3@Amail. net~.",
   "HOLLY: That's the one.": "HOLLY: C'est bien celui-là.",
@@ -164,7 +162,6 @@
   "ODESSA: Hm? Feeling the pressure?": "ODESSA: Hm ? Vous sentez la pression ?",
   "We're only going to execute you if you turn out to be a liar.": "On ne vous exécutera que si vous s'avérez être un menteur.",
   "DR JENKEL: ...": "DR JENKEL: ...",
-  "CRAWLI: Hahahah, don't worry Dr Jenkel. We aren't going to actually execute you.": "CRAWLI: Hahahah, t'inquiète pas Dr Jenkel. On va pas vraiment t'exécuter.",
   "DR JENKEL: Really?": "DR JENKEL: Vraiment ?",
   "ODESSA: What are you on about? I was being completely serious.": "ODESSA: De quoi tu parles ? J'étais tout à fait sérieuse.",
   "CRAWLI: Oh!\\| Wait, what?": "CRAWLI: Oh !\\| Attends, quoi ?",
@@ -172,5 +169,8 @@
   "ODESSA: You heard the woman, Jenkel. Show us the way.": "ODESSA: Vous avez entendu la demoiselle, Jenkel. Montrez-nous le chemin.",
   "DR JENKEL: OK! But only because you asked horribly.": "DR JENKEL: OK ! Mais seulement parce que vous avez demandé horriblement.",
   "WIGLETT: Wigglo!": "TAUPIKEAU: Wigglo !",
-  "Aye": "Pour"
+  "Aye": "Pour",
+  "CRAWLI: Hahahah, don't worry, Dr Jenkel. We aren't going to actually execute you.": "CRAWLI: Hahahah, t'inquiète pas Dr Jenkel. On va pas vraiment t'exécuter.",
+  "CRAWLI: \\PN's here, which means we all are!": "CRAWLI: \\PN est là, ce qui veut dire qu'on l'est tous !",
+  "ODESSA: Yes, good. That means we can investigate these \"aliens\" now, yes?": "ODESSA: Bien, bien. Donc on peut enquêter sur ces \"extraterrestres\" maintenant, oui ?"
 }

@@ -213,7 +213,6 @@
   "Yes": "Oui",
   "No": "Non",
   "CRAWLI: We are working on getting our lighthouses back up and running ASAP.": "CRAWLI: On travaille à remettre nos phares en service le plus vite possible.",
-  "GRUNT: Oh brother... I'm allowed to visit the beach you know?": "SBIRE : Oh la la... J'ai le droit d'aller à la plage, vous savez ?",
   "Huh? Did I steal Black Shard ore from the excavation site?": "Hein ? Si j'ai volé du minerai d'Éclat Noir sur le site de fouilles ?",
   "Does it look like I did anything like that?": "J'ai l'air d'avoir fait un truc pareil ?",
   "Look, I don't have TIME for you. So buzz off!": "Écoutez, je n'ai PAS le temps pour vous. Alors dégagez !",
@@ -239,5 +238,6 @@
   "You planned to meet the others here during the day...": "Tu avais prévu de retrouver les autres ici dans la journée...",
   "Do you want to return home and wait until it's time?\\|": "Veux-tu rentrer à la maison et attendre l'heure venue ?\\|",
   "Time passes...": "Le temps passe...",
-  "Nim, are you okay?": "Nim, ça va ?"
+  "Nim, are you okay?": "Nim, ça va ?",
+  "GRUNT: Oh, brother... I'm allowed to visit the beach you know?": "SBIRE : Oh la la... J'ai le droit d'aller à la plage, vous savez ?"
 }

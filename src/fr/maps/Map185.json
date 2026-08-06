@@ -24,7 +24,6 @@
   "\"Hi! I'm Whitney! Everyone was into Pokémon, so I got into it too!": "\"Salut ! Je suis Blanche ! Tout le monde s'intéressait aux Pokémon, alors j'ai fait pareil !",
   "Pokémon are super-cute! You want to battle? I'm warning you--I'm good!\"": "Les Pokémon sont trop mignons ! Tu veux te battre ? Je te préviens--je suis forte !\"",
   "HENREY: You defeated Whitney! Hm... Maybe she needs some work.": "HENREY: Tu as battu Blanche ! Hm... Elle a peut-être besoin de s'améliorer.",
-  "Alright, you've earned it \\PN. Please take this Badge.": "Très bien, tu l'as mérité \\PN. Prends ce Badge.",
   "\\PN got one \\c[1]Virtual Badge!": "\\PN a obtenu un \\c[1]Badge Virtuel !",
   "Come back when you wanna challenge another leader!": "Reviens quand tu veux défier un autre Champion !",
   "HENREY: Understandable.": "HENREY: Compréhensible.",
@@ -50,5 +49,6 @@
   "Do you want to play as a boy or a girl?": "Tu veux jouer en tant que garçon ou fille ?",
   "HENREY: Okay thanks! And how would you like your character to be called?": "HENREY: Ok merci ! Et comment tu veux que ton personnage s'appelle ?",
   "HENREY: Very good! \\v[792] it is! That would be all. your savefile is ready to go again.": "HENREY: Très bien ! Va pour \\v[792] ! Ce sera tout.  Ta sauvegarde est prête à repartir.",
-  "Now where were we?": "Bon, où en étions-nous ?"
+  "Now where were we?": "Bon, où en étions-nous ?",
+  "Alright, you've earned it, \\PN. Please take this Badge.": "Très bien, tu l'as mérité \\PN. Prends ce Badge."
 }

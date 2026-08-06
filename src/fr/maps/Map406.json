@@ -5,12 +5,10 @@
   "???: Tch... What a setback.": "???: Tch... Quel contretemps.",
   "Who the hell broke the bridge to Tyluric Temple?": "Qui diable a cassé le pont menant au Temple de Tyluric ?",
   "???: I'm busy.": "???: Je suis occupé.",
-  "FLORA: Well that was fun.": "FLORA: Bon, c'était sympa.",
   "FLORIN: Fun?? Really? You were practically going to marry that Carnivine.": "FLORIN: Sympa ?? Vraiment ? Tu étais pratiquement prête à épouser ce Vortente.",
   "FLORA: I think that could go well. Dunno. Have a few Carnivine/human hybrid babies.": "FLORA: Je pense que ça pourrait bien se passer. Sais pas. Avoir quelques bébés hybrides Vortente/humain.",
   "FLORIN: I. Hate. That.": "FLORIN: Je. Déteste. Ça.",
   "FLORA: I know.": "FLORA: Je sais.",
-  "TALON: Well I believe it's time we head back.": "TALON: Eh bien, je crois qu'il est temps de rentrer.",
   "All things considered, that was a fun expedition. \\PN made it even better!": "Tout bien considéré, c'était une chouette expédition. \\PN l'a rendue encore meilleure !",
   "We're renting a home in Kakori Village. You should come along and say hello whenever you can.": "On loue une maison dans le Village de Kakori. Tu devrais passer nous dire bonjour quand tu peux.",
   "FLORIN: Yeah, and we'll be here for a few more weeks too.": "FLORIN: Ouais, et on sera là encore quelques semaines.",
@@ -73,5 +71,7 @@
   "No": "Non",
   "Why are you interested?": "Pourquoi es-tu intéressé(e) ?",
   "What's in it for you?": "Qu'est-ce que tu y gagnes ?",
-  "No thanks.": "Non merci."
+  "No thanks.": "Non merci.",
+  "FLORA: Well, that was fun.": "FLORA: Bon, c'était sympa.",
+  "TALON: Well, I believe it's time we head back.": "TALON: Eh bien, je crois qu'il est temps de rentrer."
 }

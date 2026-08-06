@@ -113,7 +113,6 @@
   "TESLA: Well, after the Team Xen broadcast...": "TESLA: Eh bien, après la diffusion de la Team Xen...",
   "I told her I was planning on evacuating her to East Gearen City to stay with one of my friends.": "Je lui ai dit que je prevoyais de l'evacuer à la Cite de Gearen-Est pour rester chez une de mes amies.",
   "Said friend was coincidentally Venam's mother, Chasity.": "Cette amie était par coincidence la mère de Venam, Chasity.",
-  "VENAM: Oh hell no...": "VENAM: Oh non pitie...",
   "TESLA: Thank you for the words, \\PN, but I believe it really was...": "TESLA: Merci pour ces mots, \\PN, mais je crois que c'était vraiment...",
   "After the Team Xen broadcast aired, I told her that I would be evacuating her to East Gearen City to stay with a friend of mine.": "Après la diffusion de la Team Xen, je lui ai dit que je l'evacuais vers la Cite de Gearen-Est pour rester chez une amie.",
   "VENAM: I'm.........................": "VENAM: Je suis.........................",
@@ -393,7 +392,6 @@
   "TESLA: I wish. I have a lot of phone calls and emails to write about the Team Xen incident.": "TESLA: Si seulement. J'ai des tonnes d'appels à passer et de mails à écrire à propos de l'incident de la Team Xen.",
   "It's gonna take a lot of work to make people willing to return to Terajuma after all of this.": "Il va falloir beaucoup d'efforts pour que les gens acceptent de revenir à Terajuma après tout ça.",
   "AMBER: You're being so weird for no reason.": "AMBER: Tu es super bizarre sans aucune raison.",
-  "But fine. \\PN, let's hang out upstairs.": "Mais bon. \\PN, allons traîner à l'étage.",
   "TESLA: If either of you need me, I'll be in my office!": "TESLA: Si l'une ou l'autre a besoin de moi, je serai dans mon bureau !",
   "I would like to see a Fighting-type Pokémon. Would you have something like that?": "J'aimerais voir un Pokémon de type Combat. Aurais-tu quelque chose comme ça ?",
   "TESLA: Hello, my dear \\PN! How are you doing?": "TESLA: Bonjour, mon cher \\PN ! Comment vas-tu ?",
@@ -441,5 +439,7 @@
   "I'm betting Crawli is back at Kakori by now, so yeah.": "Je parie que Crawli est déjà rentré à Kakori à l'heure qu'il est, donc voilà.",
   "Uh... No?": "Euh... Non ?",
   "I like trouble!": "J'adore les problèmes !",
-  "They all died.": "Ils sont tous morts. "
+  "They all died.": "Ils sont tous morts. ",
+  "But, fine. \\PN, let's hang out upstairs.": "Mais bon. \\PN, allons traîner à l'étage.",
+  "VENAM: Oh, hell no...": "VENAM: Oh non pitie..."
 }

@@ -424,9 +424,7 @@
   "The only place that's still safe there is Valor Mountain, so...": "Le seul endroit encore sûr là-bas, c'est le Mont Valor, alors...",
   "I'm willing to bet that you're staying there for some reason?": "Je parie que tu y restes pour une raison quelconque ?",
   "AMBER: Well she knows you're out looking for her so maybe she's expecting us to follow her?": "AMBER: Bon, elle sait que tu la cherches donc peut-être qu'elle s'attend à ce qu'on la suive ?",
-  "AMBER: God, this prissy princess has a lot of fucking nerve doesn't she?": "AMBER: Bon sang, cette princesse chichiteuse a un putain de culot, non ?",
   "She steals your body and then makes you jump through hoops to see her?": "Elle te vole ton corps et ensuite elle te fait sauter à travers des cerceaux pour la voir ?",
-  "Well you know what I say? Let's go meet her if she's expecting us.": "Tu sais ce que je dis ? Allons la retrouver si elle nous attend.",
   "And let's kick her ass!": "Et on lui botte le cul !",
   "Or... Damn, I guess it's your ass.": "Ou... Merde, en fait c'est ton cul.",
   "Let's lightly pound that ass!": "Allons botter légèrement ce cul !",
@@ -435,7 +433,6 @@
   "When all of this is over, do you think you could live here with Amber and me?": "Quand tout ça sera fini, tu penses que tu pourrais vivre ici avec Amber et moi ?",
   "Well, I won't forget him! I don't care that he walked out on us!": "Eh bien, moi je ne l'oublierai pas ! Je m'en fiche qu'il nous ait abandonnés !",
   "\\sh\\c[7]TESLA: Well, at least you have one!": "\\sh\\c[7]TESLA: Eh bien, au moins toi tu en as un !",
-  "I had to bring myself from the ground up, and find my own way without guidance!": "J'ai dû me construire toute seule à partir de zéro, et trouver mon propre chemin sans personne pour me guider !",
   "AMBER: I'm ready to battle, so you better not take too long!": "AMBER: Je suis prête à me battre, alors t'as intérêt à pas trop tarder !",
   "This will be a 6v6 (3 Pokémon from each trainer. Are you ready to proceed?)": "Ce sera un 6v6 (3 Pokémon par Dresseur. Prêt(e) à continuer ?)",
   "AELITA: Alright, I've got my Pokémon settled. What about you \\PN?": "AELITA: Bon, mes Pokémon sont prêts. Et toi \\PN ?",
@@ -507,7 +504,6 @@
   "VALARIE: In that case... Melia and \\PN should go meet with Farha.": "VALARIE: Dans ce cas...Melia et \\PN devraient aller voir Farha.",
   "The rest of us will bring Crawli back to 100%.": "Nous autres, on va remettre Crawli à 100%.",
   "MELIA: That's good with me.": "MELIA: Ça me va.",
-  "CRAWLI: Thanks guys...": "CRAWLI: Merci les amis...",
   "MELIA: Let's hurry to Kakori, \\PN!": "MELIA: Dépêchons-nous d'aller à Kakori, \\PN !",
   "CRAWLI: Things have gotten so dire in such a small amount of time...": "CRAWLI: Les choses sont devenues si graves en si peu de temps...",
   "BRAIXEN: Hoooh boy. I guess this is just going to be our lives now.": "BRAIXEN: Oh la la. J'imagine que ça va être notre vie maintenant.",
@@ -542,5 +538,9 @@
   "Erin informed us...": "Erin nous a informés...",
   "Let's rest up.": "Reposons-nous.",
   "Odessa is waiting.": "Odessa attend.",
-  "Let's take her down.": "Allons la mettre à terre."
+  "Let's take her down.": "Allons la mettre à terre.",
+  "AMBER: God, this prissy princess has a lot of fucking nerve, doesn't she?": "AMBER: Bon sang, cette princesse chichiteuse a un putain de culot, non ?",
+  "CRAWLI: Thanks, guys...": "CRAWLI: Merci les amis...",
+  "I had to bring myself from the ground up and find my own way without guidance!": "J'ai dû me construire toute seule à partir de zéro, et trouver mon propre chemin sans personne pour me guider !",
+  "Well, you know what I say? Let's go meet her if she's expecting us.": "Tu sais ce que je dis ? Allons la retrouver si elle nous attend."
 }

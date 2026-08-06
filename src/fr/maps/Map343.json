@@ -58,7 +58,6 @@
   "<ac>\\l[4]NARRATOR: Yet again, \\PN woke up in the very place they started. The troubled girl had attacked.": "<ac>\\l[4]NARRATOR: Une fois de plus, \\PN se réveilla à l'endroit même où il avait commencé. La jeune fille troublée avait attaqué.",
   "<ac>\\l[4]Anju had certainly attacked once again. This time, her familiar rage pointed towards \\PN with intent.": "<ac>\\l[4]Anju avait bel et bien attaqué à nouveau. Cette fois, sa rage familière visait \\PN avec intention.",
   "<ac>\\l[4]Yet, although that same rage had surfaced, a tint of paranoia and sadness filled the air as well.": "<ac>\\l[4]Pourtant, bien que cette même rage ait resurgi, une teinte de paranoïa et de tristesse emplissait aussi l'air.",
-  "<ac>\\l[4]What will \\PN do to calm the rage within her heart?\"": "<ac>\\l[4]Que fera \\PN pour apaiser la rage qui l'habite ?\"",
   "<ac>\\l[4]NARRATOR: \\PN found themselves yet again, where they started. However, the ambience this time was quite different.": "<ac>\\l[4]NARRATOR: \\PN se retrouva une fois de plus à son point de départ. Cependant, l'ambiance cette fois était bien différente.",
   "<ac>\\l[4]Lillipup's rejection had caused something in Anju to tip over. As if she finally realized that she herself was the villain in her own story.": "<ac>\\l[4]Le rejet de Ponchiot avait fait basculer quelque chose en Anju. Comme si elle réalisait enfin qu'elle était elle-même la méchante de sa propre histoire.",
   "<ac>\\l[4]What kept her family together would tear them apart. Anju would stop this at any cost. Even if this meant her own life.": "<ac>\\l[4]Ce qui maintenait sa famille unie allait la déchirer. Anju arrêterait cela à tout prix. Même au prix de sa propre vie.",
@@ -189,5 +188,6 @@
   "I can't be trapped.": "Je ne peux pas être piégé.",
   "It won't work on me.": "Ça ne marchera pas sur moi.",
   "You can't keep doing this.": "Tu ne peux pas continuer comme ça.",
-  "Your suffering must end.": "Ta souffrance doit prendre fin."
+  "Your suffering must end.": "Ta souffrance doit prendre fin.",
+  "<ac>\\l[4]What will \\PN do to calm the rage within her heart?": "<ac>\\l[4]Que fera \\PN pour apaiser la rage qui l'habite ?\""
 }

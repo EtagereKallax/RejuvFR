@@ -263,7 +263,6 @@
   "NEVED: You got it.": "NEVED: C'est fait.",
   "REN: \\PN, Melia, and the others have gotten really strong, haven't they?": "REN: \\PN, Melia et les autres sont devenus vraiment forts, pas vrai ?",
   "NASTASIA: Strong enough to push back, at least.": "NASTASIA: Assez forts pour résister, en tout cas.",
-  "REN: Meanwhile I'm wasting away in this place doing nothing of importance.": "REN: Pendant ce temps, je dépéris ici à ne rien faire d'important.",
   "NASTASIA: Nonsense, you've been hitting the training space daily.": "NASTASIA: N'importe quoi, tu vas à l'espace d'entraînement tous les jours.",
   "REN: Sure, but going out and gaining experience as a trainer is more valuable.": "REN: C'est sûr, mais sortir et acquérir de l'expérience comme dresseur, c'est plus précieux.",
   "NASTASIA: Perhaps it is, but it's still something.": "NASTASIA: C'est peut-être vrai, mais c'est toujours quelque chose.",
@@ -560,5 +559,6 @@
   "Ms. Katsu?": "Mme Katsu ?",
   "Annie Mae?": "Annie Mae ?",
   "Stop shooting!!": "Arrêtez de tirer !!",
-  "Let's battle!": "Combattons !"
+  "Let's battle!": "Combattons !",
+  "REN: Meanwhile I'm wasting away in this place, doing nothing of importance.": "REN: Pendant ce temps, je dépéris ici à ne rien faire d'important."
 }

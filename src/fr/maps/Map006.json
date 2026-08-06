@@ -25,7 +25,6 @@
   "MELIA: I'm tired of dragging other people into my problems.": "MELIA: J'en ai marre d'entraîner les autres dans mes problèmes.",
   "VENAM: ...": "VENAM: ...",
   "MELIA: I've fought my way up to this point of the mountain. I can keep going.": "MELIA: J'ai combattu jusqu'à ce point de la montagne. Je peux continuer.",
-  "VENAM: Oh yeah? Then why haven't you then?": "VENAM: Ah ouais ? Alors pourquoi t'as pas continué ?",
   "Eli and Sharon said you got past them a while ago.": "Eli et Sharon ont dit que tu les avais dépassés il y a un moment.",
   "I'd imagine you'd already be up there at the Summit by now... WEIRD, huh?": "J'aurais imaginé que tu serais déjà là-haut au Sommet... BIZARRE, non ?",
   "I thought I could convince myself that I could do this if I made it all the way up here on my own.": "Je pensais pouvoir me convaincre que j'en étais capable si j'arrivais ici toute seule.",
@@ -59,7 +58,6 @@
   "MELIA: Nim... We're going to save you. I promise.": "MELIA: Nim...On va te sauver. Promis.",
   "GRUNT: Wow... Can you believe that? \\PN is here and actually fell for this!": "SBIRE: Waouh... Tu y crois, toi ? \\PN est là et est tombé(e) dans le panneau !",
   "You were so like... \"That's not gonna work, Becky!\" and \"\\PN won't just walk through a base willy-nilly!\"": "T'étais genre... \"Ça va pas marcher, Becky !\" et \"\\PN ne va pas juste débarquer dans une base comme ça !\"",
-  "GRUNT2: Yeah well, you got lucky. Either way, we caught \\PN here.": "SBIRE 2: Ouais bon, t'as eu de la chance. Quoi qu'il en soit, on a chopé \\PN.",
   "GRUNT: Ohhhh my god. OOOHHH my GOD.\\| This is just too funny. I'm having so much fun!": "SBIRE: Ohhhh mon dieu. OOOHHH mon DIEU.\\| C'est trop drôle. Je m'amuse tellement !",
   "This is what it feels like to win, Becky.": "C'est ça, gagner, Becky.",
   "There I was, sleeping the day away, when I got a call from Geara...": "J'étais en train de dormir tranquillement quand j'ai reçu un appel de Geara...",
@@ -116,7 +114,6 @@
   "MELIA: What plan?": "MELIA: Quel plan ?",
   "Neved was right. We're walking failures...": "Neved avait raison. On est des ratés ambulants...",
   "No, that's not even true. They believe in US.": "Non, c'est même pas vrai. Ils croient en NOUS.",
-  "GRUNT2: So guess what \\PN? You get to sit here and think about your life.": "GRUNT2: Alors devine quoi, \\PN ? Tu vas pouvoir rester là à méditer sur ta vie.",
   "GRUNT: Wh-What the...?!": "GRUNT: Qu-Quoi... ?!",
   "SAKI: THIS SHIT TOO DAMN EASY SOMETIMES, BRO!": "SAKI: C'EST TROP FACILE CE BORDEL PARFOIS, FRÉRO !",
   "Batabing, bataboom. I do the thing real good!": "Batabing, bataboum. Je fais le truc trop bien !",
@@ -156,5 +153,8 @@
   "Let's take a peek and see for ourselves.": "Jetons un coup d'oeil pour voir par nous-mêmes.",
   "\"This is a peaceful floor! No Pokémon will cause trouble for you!\"": "\"Cet étage est paisible ! Aucun Pokémon ne vous causera d'ennuis !\"",
   "Another giant door.": "Encore une porte géante.",
-  "[Type a Guess]": "[Saisir une réponse]"
+  "[Type a Guess]": "[Saisir une réponse]",
+  "GRUNT2: So guess what, \\PN? You get to sit here and think about your life.": "GRUNT2: Alors devine quoi, \\PN ? Tu vas pouvoir rester là à méditer sur ta vie.",
+  "GRUNT2: Yeah, well, you got lucky. Either way, we caught \\PN here.": "SBIRE 2: Ouais bon, t'as eu de la chance. Quoi qu'il en soit, on a chopé \\PN.",
+  "VENAM: Oh yeah? Then why haven't you, then?": "VENAM: Ah ouais ? Alors pourquoi t'as pas continué ?"
 }

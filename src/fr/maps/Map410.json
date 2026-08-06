@@ -32,7 +32,6 @@
   "CRAWLI: Well, that's all done then.": "CRAWLI: Bon, c'est terminé alors.",
   "\\PN, if I'm honest... This Gym battle was also a bit of a test.": "\\PN, pour être honnête... Ce combat d'Arène était aussi un peu un test.",
   "Originally I was apprehensive about you guys taking the Terajuma Trial.": "Au départ j'avais des réserves à l'idée que vous passiez l'Épreuve de Terajuma.",
-  "But after this battle I actually think you may be able to pull it off.": "Mais après ce combat, je pense vraiment que tu pourrais y arriver.",
   "So, give me a couple of days to do some research and I'll send you guys on your next task.": "Alors, donne-moi quelques jours pour faire des recherches et je vous enverrai sur votre prochaine mission.",
   "HOLLY: You heard the Head Ranger. Go on and get out of here!": "HOLLY: Vous avez entendu le Ranger en Chef. Allez, partez d'ici !",
   "And don't start sleeping cause you won against Crawli.": "Et ne commencez pas à vous reposer sur vos lauriers parce que vous avez battu Crawli.",
@@ -81,7 +80,6 @@
   "I won't be an easy opponent!": "Je ne serai pas un adversaire facile !",
   "RORIM: Darling, that was a battle with purpose. I could feel your conviction.": "RORIM: Chéri(e), c'était un combat avec une intention. Je pouvais sentir ta conviction.",
   "HOLLY: You even beat this oldie? That's even greater of a feat...": "HOLLY: Tu as même battu ce vieux ? C'est encore plus impressionnant...",
-  "RORIM: Oh Holly you silly woman. You can cut the act now.": "RORIM: Oh Holly, tu es ridicule. Tu peux arrêter de jouer la comédie.",
   "\\PN is a friend! They're here to help.": "\\PN est un(e) ami(e) ! {M:Il|F:Elle} est là pour aider.",
   "HOLLY: I know...": "HOLLY: Je sais...",
   "That's precisely why I'm being tough with them.": "C'est précisément pour ça que je suis sévère.",
@@ -89,7 +87,6 @@
   "And it's Crawli's job to settle all of this.": "Et c'est le rôle de Crawli de régler tout ça.",
   "I am Crawli's surrogate mother.": "Je suis la mère adoptive de Crawli.",
   "There is a part of me that cannot help but worry for his mental health.": "Il y a une partie de moi qui ne peut s'empêcher de s'inquiéter pour sa santé mentale.",
-  "RORIM: Oh Holly, always the drama queen. I already said you could call him your son.": "RORIM: Oh Holly, toujours à faire du théâtre. Je t'ai déjà dit que tu pouvais l'appeler ton fils.",
   "He has no problem seeing you as his mother, so what's the big deal?": "Il n'a aucun problème à te voir comme sa mère, alors c'est quoi le problème ?",
   "HOLLY: ...": "HOLLY: ...",
   "In that case, please...": "Dans ce cas, s'il te plaît...",
@@ -142,5 +139,8 @@
   "HOLLY: If we fall, it's going to be up to you, Crawli, and your friends.": "HOLLY : Si nous tombons, ce sera à toi, Crawli, et à tes amis, de prendre le relais.",
   "Besides, Crawli has his friends to look after him. Like you said, darling.": "D'ailleurs, Crawli a ses amis pour veiller sur lui. Comme tu l'as dit, chéri.",
   "ALEX: You'll do great!\\nBelieve in yourself.": "ALEX : Tu vas assurer !\\nCrois en toi.",
-  "SAM: Crawli's tough...\\nLet's see if you can manage to win this one.": "SAM : Crawli est coriace...\\nVoyons si tu peux gagner celui-là."
+  "SAM: Crawli's tough...\\nLet's see if you can manage to win this one.": "SAM : Crawli est coriace...\\nVoyons si tu peux gagner celui-là.",
+  "But after this battle, I actually think you may be able to pull it off.": "Mais après ce combat, je pense vraiment que tu pourrais y arriver.",
+  "RORIM: Oh, Holly, always the drama queen. I already said you could call him your son.": "RORIM: Oh Holly, toujours à faire du théâtre. Je t'ai déjà dit que tu pouvais l'appeler ton fils.",
+  "RORIM: Oh, Holly, you silly woman. You can cut the act now.": "RORIM: Oh Holly, tu es ridicule. Tu peux arrêter de jouer la comédie."
 }

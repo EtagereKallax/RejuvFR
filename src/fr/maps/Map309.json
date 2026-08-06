@@ -19,7 +19,6 @@
   "VALARIE: Gotta keep an eye out for Saki around this place.": "VALARIE: Il faut garder un oeil ouvert pour trouver Saki par ici.",
   "...": "...",
   "Okay, but this place is gorgeous. I never knew this cave existed...": "Bon, mais cet endroit est magnifique. Je ne savais pas que cette grotte existait...",
-  "ADAM: Aw come on Braixen. Will you just move your stupid little feet?": "ADAM: Allez Roussil. Tu peux bouger tes petits pieds stupides ?",
   "BRAIXEN: Adam. I am a FIRE TYPE. This place is full of WATER.": "BRAIXEN: Adam. Je suis un TYPE FEU. Cet endroit est plein d'EAU.",
   "ADAM: So dramatic...": "ADAM: Si dramatique...",
   "Unless you bother them, of course.": "À moins de les déranger, bien sûr.",
@@ -27,7 +26,6 @@
   "I'd fall in and I'd probably be fine, but you'd be melted down to nothing!": "Je tomberais dedans et je m'en sortirais sûrement, mais toi tu te dissoudrais en rien !",
   "You're fire resistant, not proof.": "T'es résistant au feu, pas immunisé.",
   "You'd melt just like any of us here!": "Tu fondrais comme n'importe lequel d'entre nous ici !",
-  "BRAIXEN: Well I wouldn't know. Hmph. I've never fallen into magma before...": "BRAIXEN: Bah je saurais pas. Hmph. Je suis jamais tombé dans du magma...",
   "ADAM: Let's keep it that way.": "ADAM: Gardons-le ainsi.",
   "MELIA: Aquamarine Cave...": "MELIA: La Grotte Aigue-Marine...",
   "This is a place to keep in the books!": "Un endroit à retenir dans les livres !",
@@ -36,7 +34,6 @@
   "\\sh\\c[7]BRAIXEN: I won't do it!!": "\\sh\\c[7]BRAIXEN: Je ne le ferai pas !!",
   "ADAM: Oh for the love of...": "ADAM: Oh, pour l'amour de...",
   "BRAIXEN: If I don't make the jump it's over for me!": "BRAIXEN: Si je rate le saut c'est fini pour moi !",
-  "ADAM: There's barely a jump... If you screw this up its on you.": "ADAM: Il y a à peine un saut...Si tu te plantes, c'est ta faute.",
   "BRAIXEN: I won't go!": "BRAIXEN: J'y vais pas !",
   "ADAM: We're waiting for you to pass...": "ADAM: On attend que tu passes...",
   "BRAIXEN: I can't!": "BRAIXEN: Je peux pas !",
@@ -45,7 +42,6 @@
   "ADAM: Giving you the push you need to succeed!": "ADAM: Je te donne l'élan dont tu as besoin pour réussir !",
   "BRAIXEN: If you're going to throw me then do it in the direction of the exit!": "BRAIXEN: Si tu vas me lancer, fais-le en direction de la sortie !",
   "ADAM: Sorry, but I don't swing that way!": "ADAM: Désolé, mais c'est pas ma spécialité !",
-  "So long you stupid fox!": "Adieu, stupide renard !",
   "ADAM: Now that's a throwin' arm!": "ADAM: Voilà ce qu'on appelle un bon bras !",
   "ADAM: ...Braixen latched onto a stalactite.": "ADAM: ...Roussil s'est accroché à une stalactite.",
   "BRAIXEN: SCREW YOU ADAM!": "BRAIXEN: VA TE FAIRE VOIR ADAM !",
@@ -134,5 +130,9 @@
   "How different would my life be if I actually got into Axis High...?": "À quel point ma vie serait différente si j'étais vraiment entrée à Axis High...?",
   "Would you like to reminisce now?": "Souhaites-tu te remémorer maintenant ?",
   "\\PN looks back to another time...": "\\PN se remémore une autre époque...",
-  "Check requirements.": "Vérifier les conditions."
+  "Check requirements.": "Vérifier les conditions.",
+  "ADAM: Aw come on, Braixen. Will you just move your stupid little feet?": "ADAM: Allez Roussil. Tu peux bouger tes petits pieds stupides ?",
+  "ADAM: There's barely a jump... If you screw this up it's on you.": "ADAM: Il y a à peine un saut...Si tu te plantes, c'est ta faute.",
+  "BRAIXEN: Well, I wouldn't know. Hmph. I've never fallen into magma before...": "BRAIXEN: Bah je saurais pas. Hmph. Je suis jamais tombé dans du magma...",
+  "So long, you stupid fox!": "Adieu, stupide renard !"
 }

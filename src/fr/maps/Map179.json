@@ -40,7 +40,6 @@
   "FLORIN: Bahah, sorry buddy. You know I can't resist a little jab here and there.": "FLORIN: Bahah, désolé vieux. Tu sais que je peux pas résister à un petit coup de pied de temps en temps.",
   "\\sh\\c[7]FLORA: WAIT!!": "\\sh\\c[7]FLORA: ATTENDEZ !!",
   "It's tea time.": "C'est l'heure du thé.",
-  "FLORA: Alright everyone. It's done. Please have some.": "FLORA: Bien, tout le monde. C'est prêt. Servez-vous.",
   "FLORA: I think I'll have some myself.": "FLORA: Je crois que j'en prendrai aussi.",
   "FLORIN: This is a really strange place to have tea, Flora.": "FLORIN: C'est vraiment un drôle d'endroit pour prendre le thé, Flora.",
   "FLORA: So you're saying you don't want any?": "FLORA: Donc tu es en train de dire que tu n'en veux pas ?",
@@ -92,7 +91,6 @@
   "This mural seems to be depicting the deity Thundurus.": "Cette fresque semble représenter la divinité Fulguris.",
   "This picture has an inscription too.": "Cette image a une inscription aussi.",
   "Allow me to read it.": "Permettez-moi de la lire.",
-  "\"Oh almighty ruler of thunder and storms. Please forgive our trespasses.": "\"Oh tout-puissant maitre du tonnerre et des tempêtes. Veuillez pardonner nos offenses.",
   "With your almighty power, please bring fruit and prosperity to our lands once again.\"": "Avec votre tout-puissant pouvoir, veuillez apporter de nouveau des fruits et la prospérité sur nos terres.\"",
   "FLORIN: This mural is also about people asking for forgiveness...": "FLORIN: Cette fresque parle aussi de gens qui demandent pardon...",
   "TALON: Considering the depiction, I don't think Thundurus gives a bloody damn for their pleas either.": "TALON: Vu la représentation, je crois pas que Fulguris s'en fiche de leurs supplications non plus.",
@@ -144,7 +142,6 @@
   "TALON: This book. I merely touched it and after that I could...": "TALON: Ce livre. Je l'ai juste touché et après ça je pouvais...",
   "Amazing...": "Incroyable...",
   "FLORIN: Well, what does it say then?": "FLORIN: Alors, qu'est-ce que ça dit ?",
-  "TALON: \"Oh master of winds. Forgive our trespasses.": "TALON: \"Oh maître des vents. Pardonne nos offenses.",
   "With your almighty wind, bring upon fruit and prosperity to our lands once again.\"": "Avec ton tout-puissant vent, apporte de nouveau des fruits et la prospérité sur nos terres.\"",
   "That's what it says.": "C'est ce que ça dit.",
   "FLORIN: I don't think Tornadus is giving a damn about their plea for forgiveness...": "FLORIN: Je crois pas que Boréas s'en fiche de leur appel à la clémence...",
@@ -339,5 +336,8 @@
   "A treasure chest appeared!": "Un coffre au trésor est apparu !",
   "\\PN opened the chest!": "\\PN a ouvert le coffre !",
   "<fn=Garufan>Defeat the Guardian when it matches the Fourth Force.</fn>": "<fn=Garufan>Vainquez le Gardien lorsqu'il correspond à la Quatrième Force.</fn>",
-  "\"Defeat the Guardian when it matches the Fourth Force.\"": "\"Vainquez le Gardien lorsqu'il correspond à la Quatrième Force.\""
+  "\"Defeat the Guardian when it matches the Fourth Force.\"": "\"Vainquez le Gardien lorsqu'il correspond à la Quatrième Force.\"",
+  "\"Oh, almighty ruler of thunder and storms. Please forgive our trespasses.": "\"Oh tout-puissant maitre du tonnerre et des tempêtes. Veuillez pardonner nos offenses.",
+  "FLORA: Alright, everyone. It's done. Please have some.": "FLORA: Bien, tout le monde. C'est prêt. Servez-vous.",
+  "TALON: \"Oh, master of winds. Forgive our trespasses.": "TALON: \"Oh maître des vents. Pardonne nos offenses."
 }

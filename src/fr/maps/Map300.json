@@ -424,13 +424,10 @@
   "???: Those Xen Grunts were easy pickings.": "???: Ces Sbires Xen étaient une proie facile.",
   "I expected a greater show, but what we got was nothing special.": "Je m'attendais à un plus grand spectacle, mais ce qu'on a eu n'avait rien de spécial.",
   "AMBER: Okay, we're finally here. It's been a while since I've driven that thing.": "AMBER : Bon, on est enfin arrivés. Ça faisait un bail que j'avais pas conduit ce truc.",
-  "And YES I know I could've just put it in autopilot, but where's the fun in that?": "Et OUI je sais que j'aurais pu juste mettre le pilote auto, mais où est le plaisir dans ça ?",
   "You go on ahead. I'll make sure no creeps try to sneak up on us.": "Passe devant. Je vais m'assurer qu'aucun malade essaie de nous prendre par surprise.",
   "And if any creep does try it, I'll burn them to nothing but ash.": "Et si un malade essaie, je le réduirai en cendres.",
   "AMBER: I'll be on the lookout. You can count on me.": "AMBER : Je fais le guet. Tu peux compter sur moi.",
-  "Cuz we're friends right? That's what friends do.": "Parce qu'on est amis pas vrai ? C'est ce que font les amis.",
   "The statue won't respond because you are not chosen by it.": "La statue ne répond pas parce qu'elle ne t'a pas choisi.",
-  "HOLLY: This is the place. It wasn't easy getting here, but then again what in life is?": "HOLLY : C'est l'endroit. Ça n'a pas été facile d'arriver ici, mais bon, qu'est-ce qui l'est dans la vie ?",
   "We have a warrant so we're busting this door down!": "Nous avons un mandat alors on enfonce cette porte !",
   "HOLLY: Nidoking, bust down this door with a nice Skull Bash!": "HOLLY : Nidoking, défonce cette porte avec un bon Coud'Krâne !",
   "\"Kachunk!\"": "\"Clac !\"",
@@ -446,7 +443,6 @@
   "I'm going to need to head back down to the training grounds myself.": "Je vais devoir retourner moi-même au terrain d'entraînement.",
   "HOLLY: I'm going to report what we found back to Crawli.": "HOLLY : Je vais rapporter à Crawli ce qu'on a trouvé.",
   "But you said that crook gave you some sort of \"hint\"?": "Mais tu as dit que cet escroc t'a donné une sorte d'\"indice\" ?",
-  "We have no other leads so perhaps following it is the best course of action.": "On n'a pas d'autres pistes alors le suivre est peut-être la meilleure marche à suivre.",
   "Besides, I believe you are on good terms with Princess Odessa these days?": "D'ailleurs, je crois que tu es en bons termes avec la Princesse Odessa ces temps-ci ?",
   "Now excuse me as I drown my embarrassment with... water.": "Maintenant excuse-moi pendant que je noie ma honte dans... de l'eau.",
   "GRUNT: Not you again! Give up already!": "SBIRE : Pas encore toi ! Abandonne déjà !",
@@ -477,5 +473,9 @@
   "We win and save Nim.": "On gagne et on sauve Nim.",
   "You guys have it wrong...": "Vous vous trompez...",
   "Personal grudge?": "Rancune personnelle ?",
-  "Watch": "Regarder"
+  "Watch": "Regarder",
+  "And YES, I know I could've just put it in autopilot, but where's the fun in that?": "Et OUI je sais que j'aurais pu juste mettre le pilote auto, mais où est le plaisir dans ça ?",
+  "Cuz we're friends, right? That's what friends do.": "Parce qu'on est amis pas vrai ? C'est ce que font les amis.",
+  "HOLLY: This is the place. It wasn't easy getting here, but, then again, what in life is?": "HOLLY : C'est l'endroit. Ça n'a pas été facile d'arriver ici, mais bon, qu'est-ce qui l'est dans la vie ?",
+  "We have no other leads, so perhaps following it is the best course of action.": "On n'a pas d'autres pistes alors le suivre est peut-être la meilleure marche à suivre."
 }

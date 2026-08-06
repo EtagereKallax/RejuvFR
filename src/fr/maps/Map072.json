@@ -124,7 +124,6 @@
   "REINA: Naive, naive Aelita...": "REINA: Naïve, naïve Aelita...",
   "I'm a girl on a mission! It's dangerous to be alone at night as a girl!": "Je suis une fille en mission ! C'est dangereux d'être seule la nuit quand on est une fille !",
   "I'm glad I'm here to teach you this lesson!": "Heureusement que je suis là pour te donner cette leçon !",
-  "ELDEST: Fair enough I suppose...": "ELDEST: Je suppose que c'est juste...",
   "REINA: Now. Let's get goin.": "REINA: Bon. On y va.",
   "ELDEST: Getting involved with Garufan civilization is asking for trouble.": "ELDEST: Se mêler de la civilisation garufane, c'est chercher les ennuis.",
   "I don't think we should be here...": "Je ne pense pas qu'on devrait être ici...",
@@ -432,13 +431,10 @@
   "AELITA: Eldest?! What are you doing here?!": "AELITA: L'Ancienne ?! Que faites-vous ici ?!",
   "ELDEST: I've had it up to here with that stupid little boy!": "ELDEST: J'en ai par-dessus la tête de ce petit crétin !",
   "I'd rather suffocate down here than be up there with him.": "Je préfère suffoquer ici qu'être là-haut avec lui.",
-  "I tried catching up to you but I'm pretty sure that fall broke everything in me...": "J'ai essayé de vous rattraper mais je suis quasi sûre que cette chute m'a tout brisé...",
   "Including my spirit...": "Y compris mon moral...",
   "KREISS: Can we really justify bringing an old woman with us?": "KREISS: Peut-on vraiment justifier d'emmener une vieille dame avec nous ?",
   "ELDEST: Well I never... I'll have you know I'm stronger than I look.": "ELDEST: Alors ça... Sachez que je suis plus solide que j'en ai l'air.",
   "I made it all this way without a Pokémon under my belt, thank you.": "J'ai fait tout ce chemin sans un seul Pokémon à ma ceinture, merci bien.",
-  "KREISS: We shall see then?": "KREISS: On verra bien alors ?",
-  "BRAIXEN: Wow it is a party in here! But of course we have room for one more~!": "ROUSSIL: Wow, c'est une vraie fête ici ! Mais bien sûr qu'on a de la place pour une de plus ~!",
   "REINA: You know this chick, Aelita?": "REINA: Tu connais cette meuf, Aelita ?",
   "ELDEST: This \"chick\" has practically raised Aelita from when she was young!": "ELDEST: Cette \"meuf\" a pratiquement élevé Aelita depuis toute petite !",
   "AELITA: Okay, you can come with, but please don't push yourself!": "AELITA: D'accord, vous pouvez venir, mais s'il vous plaît, ne vous forcez pas !",
@@ -620,5 +616,9 @@
   "It's the best for Aelita.": "C'est le mieux pour Aelita.",
   "It's better down here.": "C'est mieux ici en bas.",
   "We won't leave you.": "On ne vous laisse pas.",
-  "Maybe we should...": "Peut-être qu'on devrait..."
+  "Maybe we should...": "Peut-être qu'on devrait...",
+  "BRAIXEN: Wow, it is a party in here! But of course we have room for one more~!": "ROUSSIL: Wow, c'est une vraie fête ici ! Mais bien sûr qu'on a de la place pour une de plus ~!",
+  "ELDEST: Fair enough, I suppose...": "ELDEST: Je suppose que c'est juste...",
+  "I tried catching up to you, but I'm pretty sure that fall broke everything in me...": "J'ai essayé de vous rattraper mais je suis quasi sûre que cette chute m'a tout brisé...",
+  "KREISS: We shall see, then?": "KREISS: On verra bien alors ?"
 }

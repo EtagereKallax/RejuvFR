@@ -12,7 +12,6 @@
   "TALON: There, now my anxiety has been temporarily quelled.": "TALON: Voilà, mon anxiété est temporairement apaisée.",
   "Let's keep the dangerous game for those with wings, mate.": "Laissons les jeux dangereux à ceux qui ont des ailes, mon pote.",
   "FLORIN: Haha, yeah. Thanks.": "FLORIN: Haha, ouais. Merci.",
-  "FLORA: Oh brother.": "FLORA: Oh, mon frère.",
   "FLORIN: Flora!": "FLORIN: Flora !",
   "FLORA: Tch... Are you kidding me?": "FLORA: Tch...Tu plaisantes ?",
   "TALON: There's something in the grass, mates...": "TALON: Il y a quelque chose dans l'herbe, les amis...",
@@ -24,7 +23,6 @@
   "TALON: Not a kind fella. Fine, alright. Then we'll just have to teach you a lesson.": "TALON: Pas un gars aimable. Bien, d'accord. On va juste devoir lui apprendre une leçon alors.",
   "FLORA: It ran off.": "FLORA: Il a fui.",
   "TALON: Hahaha! Just as I expected it to. This is the best case scenario.": "TALON: Hahaha ! Exactement comme je m'y attendais. C'est le meilleur scénario possible.",
-  "Technically we are the ones walking into its home uninvited.": "Techniquement, c'est nous qui entrons chez lui sans invitation.",
   "It'd be impolite to walk into its own house and pick a fight.": "Ce serait impoli de débarquer chez lui et de chercher la bagarre.",
   "Now then, back to adventure.": "Bon, retour à l'aventure.",
   "???: Tch... What a setback.": "???: Tch... Quel contretemps.",
@@ -115,5 +113,7 @@
   "\\v[2]'s memories make it feel calm... It learned a new Flying technique!": "Les souvenirs de \\v[2] l'apaisent... Il a appris une nouvelle technique Vol !",
   "\\v[2] resonated with the orb!": "\\v[2] est entré en résonance avec l'orbe !",
   "\\v[2] learned a new technique!": "\\v[2] a appris une nouvelle technique !",
-  "Let's go back to the HQ...)": "Retournons au QG...)"
+  "Let's go back to the HQ...)": "Retournons au QG...)",
+  "FLORA: Oh, brother.": "FLORA: Oh, mon frère.",
+  "Technically, we are the ones walking into its home uninvited.": "Techniquement, c'est nous qui entrons chez lui sans invitation."
 }

@@ -97,7 +97,6 @@
   "Not so good...": "Pas trop bien...",
   "That was my question...": "C'était ma question...",
   "I'm not okay.": "Je ne vais pas bien.",
-  "Are you and Anastasia okay": "Anastasia et toi, ça va",
   "Wait for the end.": "Attendre la fin.",
   "Are you there?": "Tu es là ?",
   "I want to apologize.": "Je veux m'excuser.",
@@ -603,5 +602,6 @@
   "Head to Alice and Allen's Gym?\\|": "Se rendre à l'Arène d'Alice et Allen ?\\|",
   "CLOE & VERA: Greetings, \\PN.": "CLOE & VERA: Bonjour, \\PN.",
   "CLOE: We wish to speak to you\\c[6] tomorrow.": "CLOE: Nous souhaitons te parler \\c[6]demain.",
-  "VERA: Come find us then!": "VERA: Viens nous trouver alors !"
+  "VERA: Come find us then!": "VERA: Viens nous trouver alors !",
+  "Are you and Anastasia okay?": "Anastasia et toi, ça va"
 }

@@ -69,7 +69,6 @@
   "EH?!": "HEIN ?!",
   "ELI: Sharon, are you okay?!": "ELI : Sharon, ça va ?!",
   "SHARON:\\st[Eli... you... said... my name...]": "SHARON :\\st[Eli... tu... as dit... mon nom...]",
-  "VENAM: Man! Saki, I never thought I'd say this but I'm glad to see you!": "VENAM : Mec ! Saki, j'aurais jamais cru dire ça un jour mais je suis contente de te voir !",
   "SAKI: Of course you're glad to see me!": "SAKI : Évidemment que tu es contente de me voir !",
   "But of course, I'm not alone!": "Mais bien sûr, je ne suis pas seule !",
   "SAKI: Braixen's still in the hull, there weren't enough chairs.......................": "SAKI : Roussil est encore dans la coque, il n'y avait pas assez de chaises.......................",
@@ -130,7 +129,6 @@
   "VENAM: By the way...\\nHave you run into Melia?": "VENAM : Au fait...\\nT'as croisé Melia ?",
   "VENAM: Nothing still, huh...": "VENAM : Toujours rien, hein...",
   "Well we're already so high up now.\\nShe's gotta be around here somewhere right?": "On est déjà tellement haut maintenant.\\nElle doit forcément être dans le coin, non ?",
-  "???: Hahah, no that's not the right use of that word.": "??? : Hahah, non ce n'est pas la bonne utilisation de ce mot.",
   "Try saying it like this instead...": "Essaie de le dire comme ça plutôt...",
   "VENAM: That sounds like people talking...": "VENAM : On dirait des gens qui parlent...",
   "VENAM: Sounds like someone's having a conversation, or something...": "VENAM : On dirait que quelqu'un a une conversation, ou un truc du genre...",
@@ -159,5 +157,7 @@
   "VENAM: Grrr... We don't have time for this!": "VENAM : Grrr...On n'a pas le temps pour ça !",
   "SHARON: Eli and I are going to win!": "SHARON : Eli et moi allons gagner !",
   "ELI: Yeah!": "ELI : Ouais !",
-  "Crescent and Valarie are fighting...": "Crescent et Valarie se battent..."
+  "Crescent and Valarie are fighting...": "Crescent et Valarie se battent...",
+  "???: Hahah, no that's, not the right use of that word.": "??? : Hahah, non ce n'est pas la bonne utilisation de ce mot.",
+  "VENAM: Man! Saki, I never thought I'd say this, but I'm glad to see you!": "VENAM : Mec ! Saki, j'aurais jamais cru dire ça un jour mais je suis contente de te voir !"
 }

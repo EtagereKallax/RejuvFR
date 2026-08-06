@@ -8,7 +8,6 @@
   "LADY: Growlithe looks really happy with you...! Please play with it more, please!": "DAME: Caninos a l'air vraiment content avec vous...! Continuez à jouer avec lui, s'il vous plaît !",
   "*Warning!*": "*Avertissement !*",
   "Proceeding any further will result in you entering Terajuma Jungle!": "Continuer dans cette direction vous fera entrer dans la Jungle de Terajuma !",
-  "The jungle is a dangerous place. Please come prepared.\"": "La jungle est un endroit dangereux. Venez bien préparé(e).\"",
   "I swear, once a day we find at least one lost arrogant trainer that tries to take on the jungle.": "Je vous jure, chaque jour on trouve au moins un dresseur arrogant qui s'est perdu en voulant traverser la jungle.",
   "The jungle is a serious and dangerous place!": "La jungle, c'est un endroit sérieux et dangereux !",
   "We make it safer, but that doesn't mean you should just waltz right in without a plan!": "On essaie de la sécuriser, mais ça ne veut pas dire qu'on peut y entrer comme ça, sans plan !",
@@ -110,5 +109,6 @@
   "You gave Growlithe a Thick Club!": "Tu as donné une Masse Os à Caninos !",
   "You have no Thick Clubs to give.": "Tu n'as pas de Masse Os à donner.",
   "Play some more!": "Continuer à jouer !",
-  "That's enough.": "Ça suffit."
+  "That's enough.": "Ça suffit.",
+  "The jungle is a dangerous place. Please come prepared.": "La jungle est un endroit dangereux. Venez bien préparé(e).\""
 }

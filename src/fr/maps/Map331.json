@@ -313,7 +313,6 @@
   "ADAM: At least we could escape Blacksteeple. This is something we can't just avoid.": "ADAM: Au moins on pouvait fuir Blacksteeple. Ça, c'est quelque chose qu'on ne peut pas juste éviter.",
   "VALARIE: Adam you always know how to hit us with the harsh truth...": "VALARIE: Adam, tu sais toujours comment nous frapper avec la dure vérité...",
   "VALARIE: So we're finally going on the move again tomorrow?": "VALARIE: Alors on repart enfin demain ?",
-  "Teila Resort is west of Mynori Sea apparently.": "Le Complexe Teila est à l'ouest de la Mer Mynori apparemment.",
   "...": "...",
   "By the way, have you seen Saki? I haven't seen her since the festival...": "Au fait, tu as vu Saki ? Je ne l'ai pas vue depuis le festival...",
   "ADAM: Team Xen never knows when to quit...": "ADAM: La Team Xen ne sait jamais quand s'arrêter...",
@@ -395,7 +394,6 @@
   "Definitely not.": "Certainement pas.",
   "Sitting can be fun.": "S'asseoir, c'est sympa.",
   "Good morning?": "Bonjour ?",
-  "AELITA: He told them that our first objective, the Sky Relic is hidden at the Great Terajuma Falls within the jungle.": "AELITA: Il leur a dit que notre premier objectif, la Relique Céleste, est cachée aux Grandes Chutes de Terajuma dans la jungle.",
   "VALARIE: Good luck finding the Sky Relic, guys!": "VALARIE: Bonne chance pour trouver la Relique Céleste, les amis !",
   "Melia and Braixen are out at Mynori Sea looking for her, but...": "Melia et Roussil sont à la Mer Mynori en train de la chercher, mais...",
   "It really isn't all that bad! It's just a wild Pokémon!": "C'est pas si terrible que ça ! C'est juste un Pokémon sauvage !",
@@ -452,5 +450,7 @@
   "\\v[2]'s started to crash out...": "\\v[2] commence à péter les plombs...",
   "\\v[2] resonated with the orb!": "\\v[2] est entré en résonance avec l'orbe !",
   "\\v[2] learned a new technique!": "\\v[2] a appris une nouvelle technique !",
-  "Does it look like I'm okay?": "J'ai l'air d'aller bien ?"
+  "Does it look like I'm okay?": "J'ai l'air d'aller bien ?",
+  "AELITA: He told them that our first objective, the Sky Relic, is hidden at the Great Terajuma Falls within the jungle.": "AELITA: Il leur a dit que notre premier objectif, la Relique Céleste, est cachée aux Grandes Chutes de Terajuma dans la jungle.",
+  "Teila Resort is west of Mynori Sea, apparently.": "Le Complexe Teila est à l'ouest de la Mer Mynori apparemment."
 }

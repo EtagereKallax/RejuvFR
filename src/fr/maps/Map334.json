@@ -53,7 +53,6 @@
   "TESLA: ...Um, thank you?": "TESLA: ...Euh, merci ?",
   "It's nice to see that you're still the same little Saki Blakeory.": "C'est bien de voir que tu es toujours la même petite Saki Blakeory.",
   "SAKI: I'm not little...": "SAKI: Je suis pas petite...",
-  "VENAM: I'm not even here for you, dumbass. I'm here for my friends \\PN, Melia and Aelita.": "VENAM: Je suis même pas la pour toi, idiote. Je suis la pour mes amis \\PN, Melia et Aelita.",
   "VALARIE: Who was the first?": "VALARIE: C'était qui le premier ?",
   "SAKI: Classified.": "SAKI: Confidentiel.",
   "TESLA: Right, well, I believe it's time for me to head on home.": "TESLA: Bon, je crois qu'il est temps pour moi de rentrer chez moi.",
@@ -77,7 +76,6 @@
   "VALARIE: \\PN? Where's Melia? Did something happen?": "VALARIE: \\PN ? Ou est Melia ? Il s'est passe quelque chose ?",
   "VENAM: Yawn... Kinda tired myself. Maybe I'll take a nap or somethin'.": "VENAM: Baille...Moi aussi je suis un peu fatiguee. Je vais peut-être faire une sieste ou un truc.",
   "VENAM: We gotta go to bed with one eye open...": "VENAM: On doit dormir avec un oeil ouvert...",
-  "If Team Xen attacked while we were off our guard it's over...": "Si la Team Xen attaquait pendant qu'on est sur nos gardes c'est fini...",
   "VENAM: That Charizard was sooo cool. I want one of my own...": "VENAM: Ce Dracaufeu était tellement cool. J'en veux un à moi...",
   "VENAM: Hm? \\PN? Why do you look freaked out?": "VENAM: Hm ?\\PN ? Pourquoi t'as l'air aussi stresse(e) ?",
   "Ah! That's exactly what I've been looking for!": "Ah ! C'est exactement ce que je cherchais !",
@@ -119,8 +117,10 @@
   "SAKI: Wooah, \\PN, you look like you've seen Amber naked.": "SAKI: Wooah, \\PN, on dirait que t'as vu Amber toute nue.",
   "Official Pokémon Trainers actually get rooms for half off as well.": "Les Dresseurs Pokémon officiels ont droit à des chambres à moitié prix, en plus.",
   "Actually, no, you're right. I am a little mad that I have to stay here with Puke-nose!": "Non, en fait, t'as raison. Ça m'énerve un peu de devoir rester ici avec Nez-Vomi !",
-  "SAKI: I never said who Puke-nose was so you have just taken the title of puke nose the 2nd!": "SAKI: J'ai jamais dit qui était Nez-Vomi alors tu viens de récupérer le titre de Nez-Vomi II !",
   "I would like to see a Psychic-type Pokémon. Would you have something like that?": "J'aimerais voir un Pokémon de type Psy. Vous en auriez un ?",
   "If you ever have a Psychic-type on you, please show it to me!": "Si vous avez un type Psy sur vous un jour, montrez-le moi, s'il vous plaît !",
-  "Thank you for showing me a Psychic-type! I am eternally grateful!": "Merci de m'avoir montré un type Psy ! Je vous suis éternellement reconnaissant !"
+  "Thank you for showing me a Psychic-type! I am eternally grateful!": "Merci de m'avoir montré un type Psy ! Je vous suis éternellement reconnaissant !",
+  "If Team Xen attacked while we were off our guard, it's over...": "Si la Team Xen attaquait pendant qu'on est sur nos gardes c'est fini...",
+  "SAKI: I never said who Puke-nose was, so you have just taken the title of puke nose the 2nd!": "SAKI: J'ai jamais dit qui était Nez-Vomi alors tu viens de récupérer le titre de Nez-Vomi II !",
+  "VENAM: I'm not even here for you, dumbass. I'm here for my friends, \\PN, Melia, and Aelita.": "VENAM: Je suis même pas la pour toi, idiote. Je suis la pour mes amis \\PN, Melia et Aelita."
 }

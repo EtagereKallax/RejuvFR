@@ -88,7 +88,6 @@
   "Gothitelle warped away!": "Sidérella s'est téléportée !",
   "The Grass Sigil was activated!": "Le Sigil Plante a été active !",
   "Sounds like the lift has appeared in the main room!": "On dirait que l'ascenseur est apparu dans la salle principale !",
-  "HOLLY: Welcome you stupid Wurmples! This is a rescue mission!": "HOLLY: Bienvenue, especes de Chenipotte ! C'est une mission de sauvetage !",
   "HOLLY: Alas!": "HOLLY: Helas !",
   "The poor son of Dartreaux is lost and stranded on a deserted island!": "Le pauvre fils de Dartreaux est perdu et echoue sur une ile deserte !",
   "Bring back Dartreaux's son ALIVE and activate the Water Sigil.": "Ramenez le fils de Dartreaux VIVANT et activez le Sceau de l'Eau.",
@@ -174,5 +173,6 @@
   "\"Kakori Warp Maze!\"": "\"Labyrinthe de Téléportation de Kakori !\"",
   "\"Kakori Obstacle Course!\"": "\"Parcours d'Obstacles de Kakori !\"",
   "\"Kakori Rescue Simulation!\"": "\"Simulation de Sauvetage de Kakori !\"",
-  "It could be true!": "Ça pourrait être vrai !"
+  "It could be true!": "Ça pourrait être vrai !",
+  "HOLLY: Welcome, you stupid Wurmples! This is a rescue mission!": "HOLLY: Bienvenue, especes de Chenipotte ! C'est une mission de sauvetage !"
 }

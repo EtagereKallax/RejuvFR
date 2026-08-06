@@ -60,7 +60,6 @@
   "REINA: Oh hell yeah!! Strike!!!": "REINA: Oh ouais !! Strike !!!",
   "You win now, right? I don't know a damn thing about bowling, but that was hype!!": "Tu gagnes là, non ? Je ne connais rien au bowling, mais c'était de l'ambiance !!",
   "Aww c'mon... This club is bangin! Don't you love it here, baby?": "Allez...Ce club est trop bien ! T'adore pas ça ici, bébé ?",
-  "PIANOLADY: Hello \\PN! How are you doing on this fine day?": "PIANOLADY: Bonjour \\PN ! Comment tu vas en ce beau jour ?",
   "This party is wonderful, isn't it? I'm just having a drink and a chat with Tesla here.": "Cette soirée est merveilleuse, n'est-ce pas ? Je prends juste un verre et je discute avec Tesla ici.",
   "It's a great time. I prefer more classical music, but everyone once in a while you just have to let loose!": "C'est un super moment. Je préfère la musique classique, mais de temps en temps il faut juste se lâcher !",
   "Strike, strike, strike, strike! Strike 'em all down!!": "Strike, strike, strike, strike ! Frappez-les tous !!",
@@ -81,7 +80,6 @@
   "CRAWLI: T'was a fun battle, but next time I won't be so hesitant!": "CRAWLI: C'était un combat sympa, mais la prochaine fois je n'hésiterai pas autant !",
   "HOLLY: This is the only time I'll let my Rangers slack off without punishment!": "HOLLY: C'est la seule fois que je laisserai mes Rangers se la couler douce sans punition !",
   "They're going to be in a world of training after this party is done!": "Ils vont vivre un enfer à l'entraînement une fois cette soirée terminée !",
-  "KAREN: Oh look... It's little dove. How are you little dove? Little dove, little dove~...": "KAREN: Oh regardez... C'est petite colombe. Comment tu vas, petite colombe ? Petite colombe, petite colombe~...",
   "You know, I'm not usually the partying type. They haunt me.": "Tu sais, je ne suis habituellement pas du genre à faire la fête. Les soirées me hantent.",
   "I threw a party once. Then everyone disappeared before the night was done.": "J'ai organisé une soirée une fois. Et puis tout le monde a disparu avant la fin de la nuit.",
   "I truly loved that party. People talk, though. They talk a lot. More than they should!": "J'ai vraiment adoré cette soirée. Mais les gens parlent. Ils parlent beaucoup. Plus qu'ils ne le devraient !",
@@ -121,7 +119,6 @@
   "Let me hear you shout!": "Faites-vous entendre !",
   "AMBER: You heard them, \\PN! That was an awesome battle!": "AMBER: Tu les as entendus, \\PN ! C'était un combat incroyable !",
   "You deserve these wonderful prizes!": "Tu mérites ces superbes récompenses !",
-  "AMBER: The battle may be over, but the party ain't stoppin until we drop!": "AMBER: Le combat est peut-être terminé, mais la soirée s'arrête pas tant qu'on tient debout !",
   "MELIA: ...": "MELIA: ...",
   "AMANDA: ...": "AMANDA: ...",
   "Contact Jan?": "Contacter Jan ?",
@@ -185,7 +182,6 @@
   "ALEX: Yes! We win! Take that, \\PN!": "ALEX: Ouais ! On gagne ! Prends ça, \\PN !",
   "SAM: Enjoy the party, \\PN!": "SAM: Profite bien de la soirée, \\PN !",
   "CRAWLI: Looks like I win this round! That was fun, \\PN!": "CRAWLI: On dirait que je gagne cette manche ! C'était sympa, \\PN !",
-  "BREEDER: Music, dance and party food. Now the Party is rockin'.": "BREEDER: Musique, danse et bouffe de soirée. Voilà, ça déchire enfin.",
   "AMBER: Really? You're using Shadow Pokémon here?": "AMBER: Sérieusement ? Tu utilises des Pokémon Ombre ici ?",
   "Somehow I just wasn't feeling it... I don't think my Pokémon were really into it either.": "J'étais pas trop dedans... Et je pense que mes Pokémon non plus.",
   "I'm so sorry, \\PN, but I'm just not in the mood to talk right now.": "Je suis vraiment désolée, \\PN, mais je n'ai pas envie de parler là.",
@@ -219,5 +215,9 @@
   "Cheers to our victory, \\PN.": "À notre victoire, \\PN.",
   "[Hidden scene [Calling Home] unlocked!] View this scene?\\|": "[Scène cachée [Appel à la Maison] débloquée !] Voir cette scène ?\\|",
   "Concert Venue": "Salle de Concert",
-  "Watch": "Regarder"
+  "Watch": "Regarder",
+  "AMBER: The battle may be over, but the party ain't stoppin' until we drop!": "AMBER: Le combat est peut-être terminé, mais la soirée s'arrête pas tant qu'on tient debout !",
+  "BREEDER: Music, dance, and party food. Now the Party is rockin'.": "BREEDER: Musique, danse et bouffe de soirée. Voilà, ça déchire enfin.",
+  "KAREN: Oh, look... It's little dove. How are you, little dove? Little dove, little dove~...": "KAREN: Oh regardez... C'est petite colombe. Comment tu vas, petite colombe ? Petite colombe, petite colombe~...",
+  "PIANOLADY: Hello, \\PN! How are you doing on this fine day?": "PIANOLADY: Bonjour \\PN ! Comment tu vas en ce beau jour ?"
 }
