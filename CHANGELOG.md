@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.34 (2026-08-06)
+
+Republication de la v1.1.33 sous le tag v1.1.34, uniquement pour permettre à l'auto-updater de proposer un correctif aux joueurs qui avaient récupéré la v1.1.34 originale (retirée peu après sa mise en ligne à cause d'un crash au boot).
+
+Aucun changement de code par rapport à la v1.1.33.
+
 ## v1.1.33 (2026-08-06)
 
 ### Fix F12 (soft reset) — VRAI diagnostic
