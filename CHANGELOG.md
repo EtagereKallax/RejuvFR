@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.1.30 (2026-07-24)
+
+### Fix : traduction FR perdue après F12 (soft reset)
+
+**Symptôme** : après avoir appuyé sur F12 pour reset le jeu, la traduction française n'était plus appliquée (menus/dialogues en anglais).
+
+**Cause identifiée** :
+
+* F12 fait `raise Reset` qui remonte à `ScriptLoader.rb` et déclenche un redémarrage complet du VM Ruby par mkxp-z. `patch/Init/*.rb` est ré-évalué, puis les scripts base, puis `patch/Mods/*.rb`.
+* Le mécanisme d'injection de `LANGUAGES` dans `french_translation.rb` utilisait 2 Threads avec `sleep 0.1` en poll-loop pour attendre que `pbLoadLanguage` soit défini avant de le hooker.
+* **Au premier boot cold**, ces Threads ont largement le temps de finir avant que le jeu appelle `pbLoadLanguage` (via `pbSetUpSystem` au boot).
+* **Sur F12**, tout est en cache disque → le boot est BEAUCOUP plus rapide → les Threads perdent la course → `pbLoadLanguage` est appelé AVANT que notre hook soit installé → `LANGUAGES` est vide (car Settings.rb l'a ré-écrasé après notre injection immédiate) → FR pas chargé.
+
+**Fix** :
+
+* Nouveau **Hook `pbSetUpSystem`** (au lieu de seulement `pbLoadLanguage`). `pbSetUpSystem` est le point d'entrée unique du boot qui appelle `pbLoadLanguage` en interne. En hookant ici, on garantit que `LANGUAGES` est réinjecté juste avant l'appel critique.
+* **Poll accéléré 100×** : `sleep 0.01` au lieu de `sleep 0.1` dans les Threads d'attente. Réduit drastiquement la fenêtre de course sur les F12 rapides.
+* **Fallback catch-up** : si `pbSetUpSystem` a déjà été appelé au moment où le hook s'installe (soft reset ultra-rapide), on force un `pbLoadLanguage` avec le bon `LANGUAGES` immédiatement.
+* Le catch-up de v1.1.28 est conservé et étendu.
+
+Testé : F12 → titre s'affiche → menu FR conservé, dialogues FR chargés.
+
 ## v1.1.29 (2026-07-24)
 
 **281 fixes de la deep review wave 2** — couverture des fichiers non audités en wave 1.

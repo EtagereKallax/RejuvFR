@@ -7,17 +7,24 @@
 # suffit donc pas : le second chargement de Settings.rb reinitialise
 # LANGUAGES a {} apres notre code.
 #
-# On installe deux hooks :
-# 1. pbLoadLanguage : recharge LANGUAGES avant que le systeme ne resolve
-#    $Settings.language (appele au boot). Corrige la perte de langue apres
-#    un redemarrage : sans ce hook, LANGUAGES est encore {} lors du premier
-#    pbLoadLanguage et le FR n'est pas applique.
-# 2. PokemonLoad#pbStartLoadScreen : sur le second chargement de Settings.rb,
-#    LANGUAGES est ecrase - on le remet en place juste avant la construction
-#    du menu principal.
+# On installe des hooks :
+# 1. pbSetUpSystem : appele une seule fois au boot, appelle pbLoadLanguage
+#    en interne. Notre wrapper reinjecte LANGUAGES avant.
+# 2. pbLoadLanguage : appele aussi quand on change de langue depuis le menu.
+#    Notre wrapper reinjecte aussi.
+# 3. PokemonLoad#pbStartLoadScreen : filet de securite pour l'ecran titre.
+#
+# SOFT RESET (F12) :
+# - mkxp-z relance le VM Ruby depuis zero apres un F12.
+# - patch/Init/*.rb est ree-eval, puis Scripts base charges, puis patch/Mods/*.rb.
+# - Au premier boot cold, les Threads finissent leur sleep-loop avant que
+#   pbLoadLanguage soit appele. Sur F12 (tout est en cache), le jeu va plus
+#   vite et les Threads peuvent perdre la race -> FR pas charge apres F12.
+# - Fix : installer les hooks des que la methode target est presente
+#   (poll rapide 0.01s au lieu de 0.1s), et surtout hooker pbSetUpSystem
+#   qui est LE point d'entree unique du boot.
 # =============================================================================
 
-# Guard contre redefinition (constant warning si reload)
 unless defined?(FR_LANGUAGES)
   FR_LANGUAGES = {
     "English"  => nil,
@@ -38,20 +45,71 @@ end
 # les hooks ci-dessous reinjecteront avant chaque point critique.
 rejuvfr_inject_languages
 
-# Hook 1 : pbLoadLanguage (appele au boot depuis pbSetUpSystem, ET quand on
-# change de langue depuis le menu). On reinjecte LANGUAGES avant l'appel
-# original afin que $Settings.language (deja sauvegarde) soit resolu contre
-# notre hash FR.
+# ---------------------------------------------------------------------------
+# Hook 1 : pbSetUpSystem
+# Point d'entree UNIQUE au boot. Appelle pbLoadLanguage en interne. En
+# hookant ici on garantit que LANGUAGES est reinjecte avant que le systeme
+# lise $Settings.language, meme sur F12 rapide.
+# ---------------------------------------------------------------------------
+
 Thread.new do
-  60.times do
+  # Poll rapide - 0.01s * 300 = 3s max
+  300.times do
+    break if defined?(pbSetUpSystem)
+    sleep 0.01
+  end
+  next unless defined?(pbSetUpSystem)
+  s = $VERBOSE
+  $VERBOSE = nil
+  Object.class_eval do
+    unless private_method_defined?(:_orig_pbSetUpSystem_fr) ||
+           method_defined?(:_orig_pbSetUpSystem_fr)
+      alias_method :_orig_pbSetUpSystem_fr, :pbSetUpSystem
+      define_method(:pbSetUpSystem) do
+        rejuvfr_inject_languages
+        _orig_pbSetUpSystem_fr
+      end
+    end
+  end
+  $VERBOSE = s
+
+  # Si pbSetUpSystem a deja ete appele avant que notre hook soit installe
+  # (soft reset F12 tres rapide), on force un pbLoadLanguage tout de suite.
+  begin
+    if defined?(pbLoadLanguage) &&
+       defined?($Settings) && $Settings &&
+       $Settings.respond_to?(:language)
+      rejuvfr_inject_languages
+      pbLoadLanguage
+    end
+  rescue NameError
+    # Cas benin
+  rescue => e
+    begin
+      File.open("patch/.rejuvfr_updater.log", "a") do |f|
+        f.puts "[RejuvFR #{Time.now}] force pbLoadLanguage failed: #{e.class}: #{e.message}"
+        (e.backtrace || []).first(5).each { |l| f.puts "  #{l}" }
+      end
+    rescue
+    end
+  end
+end
+
+# ---------------------------------------------------------------------------
+# Hook 2 : pbLoadLanguage (change de langue depuis le menu)
+# ---------------------------------------------------------------------------
+
+Thread.new do
+  300.times do
     break if defined?(pbLoadLanguage)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(pbLoadLanguage)
   s = $VERBOSE
   $VERBOSE = nil
   Object.class_eval do
-    unless private_method_defined?(:_orig_pbLoadLanguage_fr) || method_defined?(:_orig_pbLoadLanguage_fr)
+    unless private_method_defined?(:_orig_pbLoadLanguage_fr) ||
+           method_defined?(:_orig_pbLoadLanguage_fr)
       alias_method :_orig_pbLoadLanguage_fr, :pbLoadLanguage
       define_method(:pbLoadLanguage) do
         rejuvfr_inject_languages
@@ -60,40 +118,17 @@ Thread.new do
     end
   end
   $VERBOSE = s
-
-  # Si pbLoadLanguage a deja ete appele avant que notre hook soit installe
-  # (typique du 1er boot ou Settings.rb est reload apres notre injection),
-  # on force un rechargement des messages FR maintenant.
-  begin
-    rejuvfr_inject_languages
-    pbLoadLanguage if defined?($Settings) && $Settings && $Settings.language
-  rescue NameError
-    # $Settings pas encore construit -> le hook s'appliquera au prochain
-    # appel de pbLoadLanguage lui-meme. Cas benin, on ne log pas.
-  rescue => e
-    # Cas grave : messages_fr.dat corrompu, permission refusee, Marshal
-    # error, encoding issue... On log pour diagnostic au lieu de swallow
-    # silencieusement (sinon le joueur boot en anglais sans indice).
-    begin
-      File.open("patch/.rejuvfr_updater.log", "a") do |f|
-        f.puts "[RejuvFR #{Time.now}] force-reload pbLoadLanguage failed: #{e.class}: #{e.message}"
-        (e.backtrace || []).first(5).each { |line| f.puts "  #{line}" }
-      end
-    rescue
-      # Si meme le log echoue, tant pis.
-    end
-  end
 end
 
-# Hook 2 : pbStartLoadScreen (juste avant l'affichage du menu principal).
-# Filet de securite au cas ou Settings.rb aurait re-ecrase LANGUAGES apres
-# le premier hook.
+# ---------------------------------------------------------------------------
+# Hook 3 : PokemonLoad#pbStartLoadScreen
+# Filet de securite pour l'ecran titre.
+# ---------------------------------------------------------------------------
+
 Thread.new do
-  60.times do
-    # instance_methods(true) inclut les methodes heritees d'une superclasse
-    # (sinon pbStartLoadScreen defini plus haut dans la hierarchie serait rate)
+  300.times do
     break if defined?(PokemonLoad) && PokemonLoad.instance_methods.include?(:pbStartLoadScreen)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(PokemonLoad) && PokemonLoad.instance_methods.include?(:pbStartLoadScreen)
   s = $VERBOSE
