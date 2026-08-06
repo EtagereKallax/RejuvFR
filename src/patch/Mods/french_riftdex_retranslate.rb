@@ -70,13 +70,13 @@ end
 # doit exister ET LANGUAGES doit avoir plus qu'une entree).
 
 Thread.new do
-  120.times do
+  1200.times do
     ready = defined?(RIFTDATA) &&
             defined?($Settings) && $Settings &&
             defined?(_INTL) &&
             defined?(LANGUAGES) && !LANGUAGES.empty?
     break if ready
-    sleep 0.1
+    sleep 0.01
   end
   begin
     rejuvfr_retranslate_riftdex
@@ -88,28 +88,30 @@ end
 # ---- Trigger 2 : hook pbLoadLanguage pour re-translate au changement ----
 # Quand l'utilisateur switch EN <-> FR depuis le menu, messages_fr.dat est
 # rechargee (ou videe). On refait le pass sur RIFTDATA.
+# F12-safe : force reinstall (Scripts re-eval efface notre wrapper).
 
 Thread.new do
-  60.times do
+  600.times do
     break if defined?(pbLoadLanguage)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(pbLoadLanguage)
   s = $VERBOSE
   $VERBOSE = nil
   Object.class_eval do
-    unless private_method_defined?(:_orig_pbLoadLanguage_fr_riftdex) ||
-           method_defined?(:_orig_pbLoadLanguage_fr_riftdex)
-      alias_method :_orig_pbLoadLanguage_fr_riftdex, :pbLoadLanguage
-      define_method(:pbLoadLanguage) do
-        result = _orig_pbLoadLanguage_fr_riftdex
-        begin
-          rejuvfr_retranslate_riftdex
-        rescue
-          # silent
-        end
-        result
+    if method_defined?(:_orig_pbLoadLanguage_fr_riftdex) ||
+       private_method_defined?(:_orig_pbLoadLanguage_fr_riftdex)
+      remove_method(:_orig_pbLoadLanguage_fr_riftdex) rescue nil
+    end
+    alias_method :_orig_pbLoadLanguage_fr_riftdex, :pbLoadLanguage
+    define_method(:pbLoadLanguage) do
+      result = _orig_pbLoadLanguage_fr_riftdex
+      begin
+        rejuvfr_retranslate_riftdex
+      rescue
+        # silent
       end
+      result
     end
   end
   $VERBOSE = s

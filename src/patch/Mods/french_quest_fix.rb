@@ -16,21 +16,24 @@
 # Aucune modif de fichier de base : simple wrapper defensif.
 
 Thread.new do
-  60.times do
+  600.times do
     break if defined?(pbGetMessageFromHash)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(pbGetMessageFromHash)
   s = $VERBOSE
   $VERBOSE = nil
+  # F12-safe : force re-install, meme apres F12 (le re-eval de Scripts
+  # redefinit pbGetMessageFromHash et efface notre wrapper).
   Object.class_eval do
-    unless private_method_defined?(:_orig_pbGetMessageFromHash_frfix) ||
-           method_defined?(:_orig_pbGetMessageFromHash_frfix)
-      alias_method :_orig_pbGetMessageFromHash_frfix, :pbGetMessageFromHash
-      define_method(:pbGetMessageFromHash) do |type, id|
-        return "" if id.nil?
-        _orig_pbGetMessageFromHash_frfix(type, id)
-      end
+    if method_defined?(:_orig_pbGetMessageFromHash_frfix) ||
+       private_method_defined?(:_orig_pbGetMessageFromHash_frfix)
+      remove_method(:_orig_pbGetMessageFromHash_frfix) rescue nil
+    end
+    alias_method :_orig_pbGetMessageFromHash_frfix, :pbGetMessageFromHash
+    define_method(:pbGetMessageFromHash) do |type, id|
+      return "" if id.nil?
+      _orig_pbGetMessageFromHash_frfix(type, id)
     end
   end
   $VERBOSE = s

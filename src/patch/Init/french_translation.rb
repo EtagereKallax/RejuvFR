@@ -14,15 +14,20 @@
 #    Notre wrapper reinjecte aussi.
 # 3. PokemonLoad#pbStartLoadScreen : filet de securite pour l'ecran titre.
 #
-# SOFT RESET (F12) :
-# - mkxp-z relance le VM Ruby depuis zero apres un F12.
-# - patch/Init/*.rb est ree-eval, puis Scripts base charges, puis patch/Mods/*.rb.
-# - Au premier boot cold, les Threads finissent leur sleep-loop avant que
-#   pbLoadLanguage soit appele. Sur F12 (tout est en cache), le jeu va plus
-#   vite et les Threads peuvent perdre la race -> FR pas charge apres F12.
-# - Fix : installer les hooks des que la methode target est presente
-#   (poll rapide 0.01s au lieu de 0.1s), et surtout hooker pbSetUpSystem
-#   qui est LE point d'entree unique du boot.
+# SOFT RESET (F12) - VRAI DIAGNOSTIC :
+# mkxp-z ne redemarre PAS le VM Ruby sur F12. Il re-eval Scripts.rxdata dans
+# le meme process. Consequences :
+# - Toutes les classes/methodes definies precedemment restent en memoire.
+# - Le re-eval de Scripts.rb re-execute `def pbLoadLanguage ... end`, ce qui
+#   ECRASE notre define_method precedent. Notre wrapper est perdu.
+# - Notre alias `_orig_pbLoadLanguage_fr` existe encore (pointant vers la
+#   version originale de la session 1).
+# - Si on skip la reinstallation via `unless method_defined?(:_orig...)`,
+#   le hook n'est PAS restaure et FR n'est pas charge apres F12.
+#
+# Fix : a chaque installation, on retire d'abord l'alias existant puis on
+# reinstalle. Cela permet au F12 de reconstruire un hook frais autour de
+# la version fraichement redefinie de la methode.
 # =============================================================================
 
 unless defined?(FR_LANGUAGES)
@@ -41,6 +46,25 @@ def rejuvfr_inject_languages
   $VERBOSE = s
 end
 
+# Helper generique : reinstalle un hook fresh, meme apres F12.
+# Retire l'alias precedent (qui pointe vers l'ancienne methode) avant de
+# re-aliaser sur la methode courante fraichement redefinie.
+def rejuvfr_reinstall_hook(mod, method_name, alias_name, &wrapper_body)
+  s = $VERBOSE
+  $VERBOSE = nil
+  begin
+    mod.module_eval do
+      if method_defined?(alias_name) || private_method_defined?(alias_name)
+        remove_method(alias_name) rescue nil
+      end
+      alias_method(alias_name, method_name)
+      define_method(method_name, &wrapper_body)
+    end
+  ensure
+    $VERBOSE = s
+  end
+end
+
 # Injection immediate. Si Settings.rb est charge ensuite, il ecrasera, mais
 # les hooks ci-dessous reinjecteront avant chaque point critique.
 rejuvfr_inject_languages
@@ -53,25 +77,25 @@ rejuvfr_inject_languages
 # ---------------------------------------------------------------------------
 
 Thread.new do
-  # Poll rapide - 0.01s * 300 = 3s max
-  300.times do
+  # Poll rapide - 0.01s * 600 = 6s max
+  600.times do
     break if defined?(pbSetUpSystem)
     sleep 0.01
   end
   next unless defined?(pbSetUpSystem)
-  s = $VERBOSE
-  $VERBOSE = nil
-  Object.class_eval do
-    unless private_method_defined?(:_orig_pbSetUpSystem_fr) ||
-           method_defined?(:_orig_pbSetUpSystem_fr)
-      alias_method :_orig_pbSetUpSystem_fr, :pbSetUpSystem
-      define_method(:pbSetUpSystem) do
-        rejuvfr_inject_languages
-        _orig_pbSetUpSystem_fr
+  begin
+    rejuvfr_reinstall_hook(Object, :pbSetUpSystem, :_orig_pbSetUpSystem_fr) do
+      rejuvfr_inject_languages
+      _orig_pbSetUpSystem_fr
+    end
+  rescue => e
+    begin
+      File.open("patch/.rejuvfr_updater.log", "a") do |f|
+        f.puts "[RejuvFR #{Time.now}] pbSetUpSystem hook install failed: #{e.class}: #{e.message}"
       end
+    rescue
     end
   end
-  $VERBOSE = s
 
   # Si pbSetUpSystem a deja ete appele avant que notre hook soit installe
   # (soft reset F12 tres rapide), on force un pbLoadLanguage tout de suite.
@@ -100,24 +124,24 @@ end
 # ---------------------------------------------------------------------------
 
 Thread.new do
-  300.times do
+  600.times do
     break if defined?(pbLoadLanguage)
     sleep 0.01
   end
   next unless defined?(pbLoadLanguage)
-  s = $VERBOSE
-  $VERBOSE = nil
-  Object.class_eval do
-    unless private_method_defined?(:_orig_pbLoadLanguage_fr) ||
-           method_defined?(:_orig_pbLoadLanguage_fr)
-      alias_method :_orig_pbLoadLanguage_fr, :pbLoadLanguage
-      define_method(:pbLoadLanguage) do
-        rejuvfr_inject_languages
-        _orig_pbLoadLanguage_fr
+  begin
+    rejuvfr_reinstall_hook(Object, :pbLoadLanguage, :_orig_pbLoadLanguage_fr) do
+      rejuvfr_inject_languages
+      _orig_pbLoadLanguage_fr
+    end
+  rescue => e
+    begin
+      File.open("patch/.rejuvfr_updater.log", "a") do |f|
+        f.puts "[RejuvFR #{Time.now}] pbLoadLanguage hook install failed: #{e.class}: #{e.message}"
       end
+    rescue
     end
   end
-  $VERBOSE = s
 end
 
 # ---------------------------------------------------------------------------
@@ -126,21 +150,22 @@ end
 # ---------------------------------------------------------------------------
 
 Thread.new do
-  300.times do
-    break if defined?(PokemonLoad) && PokemonLoad.instance_methods.include?(:pbStartLoadScreen)
+  600.times do
+    break if defined?(PokemonLoad) && PokemonLoad.method_defined?(:pbStartLoadScreen)
     sleep 0.01
   end
-  next unless defined?(PokemonLoad) && PokemonLoad.instance_methods.include?(:pbStartLoadScreen)
-  s = $VERBOSE
-  $VERBOSE = nil
-  PokemonLoad.class_eval do
-    unless instance_methods(false).include?(:_original_pbStartLoadScreen_fr)
-      alias_method :_original_pbStartLoadScreen_fr, :pbStartLoadScreen
-      define_method(:pbStartLoadScreen) do
-        rejuvfr_inject_languages
-        _original_pbStartLoadScreen_fr
+  next unless defined?(PokemonLoad) && PokemonLoad.method_defined?(:pbStartLoadScreen)
+  begin
+    rejuvfr_reinstall_hook(PokemonLoad, :pbStartLoadScreen, :_original_pbStartLoadScreen_fr) do
+      rejuvfr_inject_languages
+      _original_pbStartLoadScreen_fr
+    end
+  rescue => e
+    begin
+      File.open("patch/.rejuvfr_updater.log", "a") do |f|
+        f.puts "[RejuvFR #{Time.now}] pbStartLoadScreen hook install failed: #{e.class}: #{e.message}"
       end
+    rescue
     end
   end
-  $VERBOSE = s
 end

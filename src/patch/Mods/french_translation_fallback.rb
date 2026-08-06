@@ -14,13 +14,17 @@
 # direct, on cherche dans un index canonique (whitespace toutes formes
 # collapsees en un espace simple). L'index est bati LAZY a la premiere miss
 # puis cache pour toute la session (rebuild sur reload de messages).
+#
+# F12-safe : le re-eval de Scripts sur soft reset redefinit Messages#*, ce
+# qui ECRASE nos wrappers. On force le remove_method de l'alias avant
+# re-install pour toujours envelopper la version courante des methodes.
 
 Thread.new do
-  60.times do
+  600.times do
     break if defined?(Messages) && Messages.method_defined?(:getFromMapHash)
-    sleep 0.1
+    sleep 0.01
   end
-  next unless defined?(Messages)
+  next unless defined?(Messages) && Messages.method_defined?(:getFromMapHash)
 
   s = $VERBOSE
   $VERBOSE = nil
@@ -92,52 +96,54 @@ Thread.new do
       v
     end
 
-    # ---- fallback pour getFromMapHash ----
+    # ---- (Re-)install fallback pour getFromMapHash ----
     #
     # IMPORTANT : pbGetMessageFromHash et autres callers non-_INTL passent
     # DIRECTEMENT par ces methodes et bypassent le hook _INTL de
     # french_gender.rb. On applique donc rejuvfr_apply_gender sur les
     # resultats pour eviter que des (e) ou {M:|F:} bruts s'affichent dans
     # les messages de combat / quete.
-    unless method_defined?(:_orig_getFromMapHash_frfb)
-      alias_method :_orig_getFromMapHash_frfb, :getFromMapHash
-      def getFromMapHash(type, key)
-        result = _orig_getFromMapHash_frfb(type, key)
-        if result != key
-          return _rejuvfr_gender_wrap(result)
-        end
-        return result unless key.is_a?(String) && !key.empty?
-        return result unless @messages
-        c = _rejuvfr_canon(key)
-        return result if c.nil? || c.empty?
-        idx = _rejuvfr_ensure_index
-        v = idx[c]
-        if v.is_a?(String) && !v.empty? && v != key
-          return _rejuvfr_gender_wrap(v)
-        end
-        result
+    if method_defined?(:_orig_getFromMapHash_frfb) || private_method_defined?(:_orig_getFromMapHash_frfb)
+      remove_method(:_orig_getFromMapHash_frfb) rescue nil
+    end
+    alias_method :_orig_getFromMapHash_frfb, :getFromMapHash
+    def getFromMapHash(type, key)
+      result = _orig_getFromMapHash_frfb(type, key)
+      if result != key
+        return _rejuvfr_gender_wrap(result)
       end
+      return result unless key.is_a?(String) && !key.empty?
+      return result unless @messages
+      c = _rejuvfr_canon(key)
+      return result if c.nil? || c.empty?
+      idx = _rejuvfr_ensure_index
+      v = idx[c]
+      if v.is_a?(String) && !v.empty? && v != key
+        return _rejuvfr_gender_wrap(v)
+      end
+      result
     end
 
-    # ---- fallback pour getFromHash ----
-    unless method_defined?(:_orig_getFromHash_frfb)
-      alias_method :_orig_getFromHash_frfb, :getFromHash
-      def getFromHash(type, key)
-        result = _orig_getFromHash_frfb(type, key)
-        if result != key
-          return _rejuvfr_gender_wrap(result)
-        end
-        return result unless key.is_a?(String) && !key.empty?
-        return result unless @messages
-        c = _rejuvfr_canon(key)
-        return result if c.nil? || c.empty?
-        idx = _rejuvfr_ensure_index
-        v = idx[c]
-        if v.is_a?(String) && !v.empty? && v != key
-          return _rejuvfr_gender_wrap(v)
-        end
-        result
+    # ---- (Re-)install fallback pour getFromHash ----
+    if method_defined?(:_orig_getFromHash_frfb) || private_method_defined?(:_orig_getFromHash_frfb)
+      remove_method(:_orig_getFromHash_frfb) rescue nil
+    end
+    alias_method :_orig_getFromHash_frfb, :getFromHash
+    def getFromHash(type, key)
+      result = _orig_getFromHash_frfb(type, key)
+      if result != key
+        return _rejuvfr_gender_wrap(result)
       end
+      return result unless key.is_a?(String) && !key.empty?
+      return result unless @messages
+      c = _rejuvfr_canon(key)
+      return result if c.nil? || c.empty?
+      idx = _rejuvfr_ensure_index
+      v = idx[c]
+      if v.is_a?(String) && !v.empty? && v != key
+        return _rejuvfr_gender_wrap(v)
+      end
+      result
     end
   end
 

@@ -117,45 +117,49 @@ end
 
 Thread.new do
   # Attente : achievementText doit etre definie
-  120.times do
+  1200.times do
     break if defined?(achievementText)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(achievementText)
 
   s = $VERBOSE
   $VERBOSE = nil
 
-  # Snapshot de la version EN
-  $_rejuvfr_achievements_en = achievementText.dup
+  # Snapshot de la version EN (on preserve la 1re version vue,
+  # meme apres F12 - c'est la source de verite anglaise)
+  $_rejuvfr_achievements_en ||= achievementText.dup
 
+  # F12-safe : force re-install (le re-eval de Scripts redefinit
+  # achievementText et efface notre wrapper).
   Object.class_eval do
-    unless private_method_defined?(:_orig_achievementText_fr) ||
-           method_defined?(:_orig_achievementText_fr)
-      alias_method :_orig_achievementText_fr, :achievementText
-      define_method(:achievementText) do
-        # Selection selon la langue courante
+    if method_defined?(:_orig_achievementText_fr) ||
+       private_method_defined?(:_orig_achievementText_fr)
+      remove_method(:_orig_achievementText_fr) rescue nil
+    end
+    alias_method :_orig_achievementText_fr, :achievementText
+    define_method(:achievementText) do
+      # Selection selon la langue courante
+      is_fr = false
+      begin
+        if defined?(LANGUAGES) && defined?($Settings) && $Settings
+          langname = LANGUAGES.keys[$Settings.language]
+          is_fr = langname && langname.to_s.downcase.start_with?("franc")
+        end
+      rescue
         is_fr = false
-        begin
-          if defined?(LANGUAGES) && defined?($Settings) && $Settings
-            langname = LANGUAGES.keys[$Settings.language]
-            is_fr = langname && langname.to_s.downcase.start_with?("franc")
-          end
-        rescue
-          is_fr = false
-        end
-        return _orig_achievementText_fr unless is_fr
-
-        # Merge : on part de l'EN puis on override name+description en FR
-        merged = _orig_achievementText_fr.dup
-        REJUVFR_ACHIEVEMENTS_FR.each do |key, fr_vals|
-          if merged[key].is_a?(Hash)
-            en = merged[key]
-            merged[key] = en.merge(fr_vals)
-          end
-        end
-        merged
       end
+      return _orig_achievementText_fr unless is_fr
+
+      # Merge : on part de l'EN puis on override name+description en FR
+      merged = _orig_achievementText_fr.dup
+      REJUVFR_ACHIEVEMENTS_FR.each do |key, fr_vals|
+        if merged[key].is_a?(Hash)
+          en = merged[key]
+          merged[key] = en.merge(fr_vals)
+        end
+      end
+      merged
     end
   end
 
@@ -171,20 +175,21 @@ end
 
 
 Thread.new do
-  120.times do
+  1200.times do
     break if defined?(LocationWindow) && LocationWindow.respond_to?(:new)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(LocationWindow)
   s = $VERBOSE
   $VERBOSE = nil
   LocationWindow.singleton_class.class_eval do
-    unless method_defined?(:_orig_new_frach)
-      alias_method :_orig_new_frach, :new
-      define_method(:new) do |*args, &block|
-        args = args.map { |a| a.is_a?(String) ? rejuvfr_translate_achievement_popup(a) : a }
-        _orig_new_frach(*args, &block)
-      end
+    if method_defined?(:_orig_new_frach) || private_method_defined?(:_orig_new_frach)
+      remove_method(:_orig_new_frach) rescue nil
+    end
+    alias_method :_orig_new_frach, :new
+    define_method(:new) do |*args, &block|
+      args = args.map { |a| a.is_a?(String) ? rejuvfr_translate_achievement_popup(a) : a }
+      _orig_new_frach(*args, &block)
     end
   end
   $VERBOSE = s

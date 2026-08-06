@@ -38,42 +38,51 @@ def _INTL_fr_lookup(msg)
   msg
 end
 
-# Hook PokeBattle_Battle avec guard contre double-alias : si le mod est
-# reevalue (hot-reload ou double load), on skip pour eviter d'aliaser une
-# version deja hookee (recursion infinie sinon).
+# Hook PokeBattle_Battle. F12-safe : le re-eval de Scripts redefinit ces
+# methodes et ecrase nos wrappers. On force remove_method sur l'alias avant
+# re-install pour toujours envelopper la version courante.
 
 Thread.new do
-  60.times do
+  600.times do
     break if defined?(PokeBattle_Battle) &&
              PokeBattle_Battle.method_defined?(:setField) &&
              PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
-    sleep 0.1
+    sleep 0.01
   end
-  next unless defined?(PokeBattle_Battle)
+  next unless defined?(PokeBattle_Battle) &&
+              PokeBattle_Battle.method_defined?(:setField) &&
+              PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
   s = $VERBOSE
   $VERBOSE = nil
   PokeBattle_Battle.class_eval do
-    unless method_defined?(:_orig_setField_fr)
-      alias_method :_orig_setField_fr, :setField
-      define_method(:setField) do |fieldeffect, temp, message, **kwargs|
-        message = _INTL_fr_lookup(message)
-        _orig_setField_fr(fieldeffect, temp, message, **kwargs)
-      end
+    if method_defined?(:_orig_setField_fr) || private_method_defined?(:_orig_setField_fr)
+      remove_method(:_orig_setField_fr) rescue nil
     end
-    unless method_defined?(:_orig_pbDisplayAutoPaused_fr)
-      alias_method :_orig_pbDisplayAutoPaused_fr, :pbDisplayAutoPaused
-      define_method(:pbDisplayAutoPaused) do |msg|
-        msg = _INTL_fr_lookup(msg)
-        _orig_pbDisplayAutoPaused_fr(msg)
-      end
+    alias_method :_orig_setField_fr, :setField
+    define_method(:setField) do |fieldeffect, temp, message, **kwargs|
+      message = _INTL_fr_lookup(message)
+      _orig_setField_fr(fieldeffect, temp, message, **kwargs)
     end
+
+    if method_defined?(:_orig_pbDisplayAutoPaused_fr) || private_method_defined?(:_orig_pbDisplayAutoPaused_fr)
+      remove_method(:_orig_pbDisplayAutoPaused_fr) rescue nil
+    end
+    alias_method :_orig_pbDisplayAutoPaused_fr, :pbDisplayAutoPaused
+    define_method(:pbDisplayAutoPaused) do |msg|
+      msg = _INTL_fr_lookup(msg)
+      _orig_pbDisplayAutoPaused_fr(msg)
+    end
+
     # pbDisplayTrainerMessage substitue \PN par le nom du joueur AVANT
     # d'appeler pbDisplayAutoPaused. Donc si on ne traduit qu'a partir de
     # pbDisplayAutoPaused, on voit "You beat me Alice!" au lieu du
     # template "You beat me \PN!" et le lookup rate. On hook aussi ici
     # pour traduire le template brut.
-    if method_defined?(:pbDisplayTrainerMessage) &&
-       !method_defined?(:_orig_pbDisplayTrainerMessage_fr)
+    if method_defined?(:pbDisplayTrainerMessage)
+      if method_defined?(:_orig_pbDisplayTrainerMessage_fr) ||
+         private_method_defined?(:_orig_pbDisplayTrainerMessage_fr)
+        remove_method(:_orig_pbDisplayTrainerMessage_fr) rescue nil
+      end
       alias_method :_orig_pbDisplayTrainerMessage_fr, :pbDisplayTrainerMessage
       define_method(:pbDisplayTrainerMessage) do |msg, index|
         msg = _INTL_fr_lookup(msg) if msg.is_a?(String)

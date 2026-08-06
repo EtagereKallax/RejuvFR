@@ -1,5 +1,32 @@
 # Changelog
 
+## v1.1.33 (2026-08-06)
+
+### Fix F12 (soft reset) — VRAI diagnostic
+
+Le fix v1.1.30 était incomplet : il partait du principe que `patch/Init/*.rb` n'était pas ré-évalué au F12. En réalité mkxp-z ré-exécute tous les scripts dans **le même VM Ruby**, et le re-eval de `Scripts/*.rb` **écrase** nos `define_method` — nos wrappers étaient perdus. La garde `unless method_defined?(:_orig_..._fr)` sautait la ré-installation parce que l'alias, lui, existait encore de la session précédente.
+
+**Correctif** : à chaque installation, on retire d'abord l'alias existant (`remove_method`) puis on ré-alias sur la version courante de la méthode. Ainsi le F12 reconstruit un hook frais autour de la nouvelle définition.
+
+Le pattern est appliqué à **tous** les hooks concernés :
+
+* `patch/Init/french_translation.rb` : `pbSetUpSystem`, `pbLoadLanguage`, `PokemonLoad#pbStartLoadScreen`
+* `patch/Mods/french_gender.rb` : `_INTL`, `_MAPINTL`, `pbChooseLanguage`
+* `patch/Mods/french_translation_fallback.rb` : `Messages#getFromHash`, `Messages#getFromMapHash`
+* `patch/Mods/french_battle_messages.rb` : `PokeBattle_Battle#setField`, `#pbDisplayAutoPaused`, `#pbDisplayTrainerMessage`
+* `patch/Mods/french_bosstext.rb` : `bossEntryText`
+* `patch/Mods/french_quest_fix.rb` : `pbGetMessageFromHash`
+* `patch/Mods/french_riftdex_retranslate.rb` : `pbLoadLanguage` (retranslate au switch de langue)
+* `patch/Mods/french_achievements_retranslate.rb` : `achievementText`, `LocationWindow.new`
+
+### Fix hook `Scene_Map#update` (updater)
+
+L'auto-updater vérifiait `defined?(Scene_Map)` mais pas `Scene_Map.method_defined?(:update)`. Scene\_Map est ré-ouvert plusieurs fois par les scripts Rejuvenation, et `#update` est défini tardivement. Résultat : `alias_method :_orig_update_rejuvfr_updater, :update` échouait au démarrage avec `NameError: undefined method 'update' for class 'Scene_Map'`. Le poll attend maintenant que la méthode elle-même soit présente.
+
+### Polling accéléré partout
+
+Tous les threads de bootstrap passent de `sleep 0.1` (100 ms) à `sleep 0.01` (10 ms), avec 10x plus d'itérations pour un même timeout total. Cela réduit la fenêtre de course sur F12 (où le boot est très rapide car tout est en cache).
+
 ## v1.1.32 (2026-07-24)
 
 ### Support Rejuvenation 14.0.17 (partie 2/2 : nouvelles traductions)

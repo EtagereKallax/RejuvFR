@@ -11,26 +11,27 @@
 # - permettre un pattern de cleanup si RejuvFR est retire
 
 Thread.new do
-  60.times do
+  600.times do
     # bossEntryText est defini au top-level (methode Object)
-    break if defined?(bossEntryText) || Object.method_defined?(:bossEntryText)
-    sleep 0.1
+    break if defined?(bossEntryText) || Object.method_defined?(:bossEntryText) ||
+             Object.private_method_defined?(:bossEntryText)
+    sleep 0.01
   end
-  target_class = if Object.method_defined?(:bossEntryText)
-                   Object
-                 elsif defined?(bossEntryText)
-                   Object
-                 else
-                   nil
-                 end
-  next unless target_class
+  next unless Object.method_defined?(:bossEntryText) ||
+              Object.private_method_defined?(:bossEntryText) ||
+              defined?(bossEntryText)
   s = $VERBOSE
   $VERBOSE = nil
-  target_class.class_eval do
-    unless method_defined?(:_orig_bossEntryText_fr) ||
-           private_method_defined?(:_orig_bossEntryText_fr)
-      alias_method :_orig_bossEntryText_fr, :bossEntryText
-      define_method(:bossEntryText) do |boss|
+  Object.class_eval do
+    # F12-safe : le re-eval de Scripts/Rejuv/Definitions/bosstext*.rb
+    # redefinit bossEntryText et efface notre wrapper. On retire l'alias
+    # precedent avant de re-aliaser sur la version courante.
+    if method_defined?(:_orig_bossEntryText_fr) ||
+       private_method_defined?(:_orig_bossEntryText_fr)
+      remove_method(:_orig_bossEntryText_fr) rescue nil
+    end
+    alias_method :_orig_bossEntryText_fr, :bossEntryText
+    define_method(:bossEntryText) do |boss|
         entrytext = boss.entryText
         bossPartyIndex = @battle.pbGetOwnerIndex(boss.index)
 
@@ -47,7 +48,6 @@ Thread.new do
           pbDisplayPaused(entrytext)
         end
         @entry_message_handled[bossPartyIndex][boss.pokemonIndex] = true
-      end
     end
   end
   $VERBOSE = s

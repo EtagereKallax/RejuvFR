@@ -12,7 +12,7 @@
 # Le staging dans un dossier temporaire evite les locks fichiers qui
 # empechent d'ecraser messages_fr.dat pendant l'execution.
 
-REJUVFR_VERSION = "1.1.32"
+REJUVFR_VERSION = "1.1.33"
 REJUVFR_REPO = "bss3m/RejuvFR"
 REJUVFR_API = "https://api.github.com/repos/#{REJUVFR_REPO}/releases/latest"
 REJUVFR_URL = "https://github.com/#{REJUVFR_REPO}/releases/latest"
@@ -631,47 +631,56 @@ end
 $rejuvfr_frames_before_prompt = 60  # ~1 seconde a 60 fps
 
 Thread.new do
-  60.times do
-    break if defined?(Scene_Map)
-    sleep 0.1
+  # Attendre que Scene_Map SOIT defini ET que sa methode #update existe.
+  # Scene_Map est reouvert plusieurs fois par les scripts Rejuv qui ajoutent
+  # #update tard : polling sur defined?(Scene_Map) seul cause un NameError
+  # (undefined method 'update' for class 'Scene_Map') lors de l'alias_method.
+  600.times do
+    break if defined?(Scene_Map) && Scene_Map.method_defined?(:update)
+    sleep 0.05
   end
-  next unless defined?(Scene_Map)
+  next unless defined?(Scene_Map) && Scene_Map.method_defined?(:update)
   s = $VERBOSE
   $VERBOSE = nil
   begin
     Scene_Map.class_eval do
-      unless method_defined?(:_orig_update_rejuvfr_updater)
-        alias_method :_orig_update_rejuvfr_updater, :update
-        define_method(:update) do
-          _orig_update_rejuvfr_updater
-          begin
-            if $rejuvfr_update_info && defined?($Trainer) && $Trainer && !@_rejuvfr_notified
-              # Ne pas afficher pendant qu'un autre message est deja en cours,
-              # ni pendant une transition/transfer, ni pendant un event.
-              busy = false
-              begin
-                busy ||= $game_temp && $game_temp.message_window_showing
-                busy ||= $game_temp && $game_temp.player_transferring
-                busy ||= $game_temp && $game_temp.transition_processing
-                busy ||= $game_system && $game_system.map_interpreter && $game_system.map_interpreter.running?
-              rescue
-              end
-              unless busy
-                @_rejuvfr_wait_frames ||= $rejuvfr_frames_before_prompt
-                if @_rejuvfr_wait_frames > 0
-                  @_rejuvfr_wait_frames -= 1
-                else
-                  @_rejuvfr_notified = true
-                  info = $rejuvfr_update_info
-                  $rejuvfr_update_info = nil
-                  rejuvfr_prompt_and_apply(info)
-                end
+      # Si un alias precedent existe (F12 : nouvelle session, meme VM),
+      # le retirer d'abord pour que le nouveau hook enveloppe la nouvelle
+      # methode :update fraichement redefinie par le re-eval de Scripts.
+      if method_defined?(:_orig_update_rejuvfr_updater) ||
+         private_method_defined?(:_orig_update_rejuvfr_updater)
+        remove_method(:_orig_update_rejuvfr_updater) rescue nil
+      end
+      alias_method :_orig_update_rejuvfr_updater, :update
+      define_method(:update) do
+        _orig_update_rejuvfr_updater
+        begin
+          if $rejuvfr_update_info && defined?($Trainer) && $Trainer && !@_rejuvfr_notified
+            # Ne pas afficher pendant qu'un autre message est deja en cours,
+            # ni pendant une transition/transfer, ni pendant un event.
+            busy = false
+            begin
+              busy ||= $game_temp && $game_temp.message_window_showing
+              busy ||= $game_temp && $game_temp.player_transferring
+              busy ||= $game_temp && $game_temp.transition_processing
+              busy ||= $game_system && $game_system.map_interpreter && $game_system.map_interpreter.running?
+            rescue
+            end
+            unless busy
+              @_rejuvfr_wait_frames ||= $rejuvfr_frames_before_prompt
+              if @_rejuvfr_wait_frames > 0
+                @_rejuvfr_wait_frames -= 1
+              else
+                @_rejuvfr_notified = true
+                info = $rejuvfr_update_info
+                $rejuvfr_update_info = nil
+                rejuvfr_prompt_and_apply(info)
               end
             end
-          rescue => e
-            rejuvfr_log("Scene_Map update hook failed: #{e.class}: #{e.message}")
-            @_rejuvfr_notified = true  # eviter boucle infinie sur erreur
           end
+        rescue => e
+          rejuvfr_log("Scene_Map update hook failed: #{e.class}: #{e.message}")
+          @_rejuvfr_notified = true  # eviter boucle infinie sur erreur
         end
       end
     end

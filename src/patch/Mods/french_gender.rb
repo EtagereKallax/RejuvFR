@@ -103,59 +103,67 @@ def rejuvfr_apply_gender(text)
   end
 end
 
+# Helper F12-safe : remove_method sur l'alias existant avant re-install.
+# Sans ca, apres un F12 le re-eval de Scripts redefinit la methode originale
+# et notre wrapper est perdu ; comme l'alias existe encore, la garde
+# "unless method_defined?" skippait la reinstallation.
+def rejuvfr_gender_reinstall(mod, method_name, alias_name, &wrapper_body)
+  s = $VERBOSE
+  $VERBOSE = nil
+  begin
+    mod.module_eval do
+      if method_defined?(alias_name) || private_method_defined?(alias_name)
+        remove_method(alias_name) rescue nil
+      end
+      alias_method(alias_name, method_name)
+      define_method(method_name, &wrapper_body)
+    end
+  ensure
+    $VERBOSE = s
+  end
+end
+
 # Hook sur _INTL et _MAPINTL : applique la resolution genre sur tout le texte
 # final. _MAPINTL est utilise pour tous les dialogues d'events RPG Maker XP
 # (donc la grande majorite des textes affiches en jeu).
 Thread.new do
-  60.times do
+  600.times do
     break if defined?(_INTL) && defined?(_MAPINTL)
-    sleep 0.1
+    sleep 0.01
   end
-  s = $VERBOSE
-  $VERBOSE = nil
-  Object.class_eval do
-    unless private_method_defined?(:_orig_INTL_fr_gender) || method_defined?(:_orig_INTL_fr_gender)
-      alias_method :_orig_INTL_fr_gender, :_INTL
-      define_method(:_INTL) do |*args|
-        rejuvfr_apply_gender(_orig_INTL_fr_gender(*args))
-      end
+  next unless defined?(_INTL) && defined?(_MAPINTL)
+  begin
+    rejuvfr_gender_reinstall(Object, :_INTL, :_orig_INTL_fr_gender) do |*args|
+      rejuvfr_apply_gender(_orig_INTL_fr_gender(*args))
     end
-    unless private_method_defined?(:_orig_MAPINTL_fr_gender) || method_defined?(:_orig_MAPINTL_fr_gender)
-      alias_method :_orig_MAPINTL_fr_gender, :_MAPINTL
-      define_method(:_MAPINTL) do |*args|
-        rejuvfr_apply_gender(_orig_MAPINTL_fr_gender(*args))
-      end
+    rejuvfr_gender_reinstall(Object, :_MAPINTL, :_orig_MAPINTL_fr_gender) do |*args|
+      rejuvfr_apply_gender(_orig_MAPINTL_fr_gender(*args))
     end
+  rescue
   end
-  $VERBOSE = s
 end
 
 # Hook sur pbChooseLanguage : apres selection, si Francais, prompt M/F.
 Thread.new do
-  60.times do
+  600.times do
     break if defined?(pbChooseLanguage)
-    sleep 0.1
+    sleep 0.01
   end
   next unless defined?(pbChooseLanguage)
-  s = $VERBOSE
-  $VERBOSE = nil
-  Object.class_eval do
-    unless private_method_defined?(:_orig_pbChooseLanguage_fr) || method_defined?(:_orig_pbChooseLanguage_fr)
-      alias_method :_orig_pbChooseLanguage_fr, :pbChooseLanguage
-      define_method(:pbChooseLanguage) do
-        idx = _orig_pbChooseLanguage_fr
-        begin
-          langname = LANGUAGES.keys[idx]
-          if langname && langname.downcase.start_with?("franc")
-            rejuvfr_prompt_gender
-          end
-        rescue
+  begin
+    rejuvfr_gender_reinstall(Object, :pbChooseLanguage, :_orig_pbChooseLanguage_fr) do
+      idx = _orig_pbChooseLanguage_fr
+      begin
+        langname = LANGUAGES.keys[idx]
+        if langname && langname.downcase.start_with?("franc")
+          rejuvfr_prompt_gender
         end
-        idx
+      rescue
       end
+      idx
     end
+  rescue
   end
-  $VERBOSE = s
 end
 
 # Boot-time prompt : si FR est deja selectionne mais aucune preference genre
@@ -166,17 +174,18 @@ end
 
 Thread.new do
   # Attente que LANGUAGES + $Settings + pbMessage soient prets
-  120.times do
+  1200.times do
     ready = defined?(LANGUAGES) && LANGUAGES.is_a?(Hash) && !LANGUAGES.empty? &&
             defined?($Settings) && $Settings &&
             $Settings.respond_to?(:language) &&
             Kernel.respond_to?(:pbMessage)
     break if ready
-    sleep 0.1
+    sleep 0.01
   end
   begin
-    return unless defined?(LANGUAGES) && LANGUAGES.is_a?(Hash) &&
-                  defined?($Settings) && $Settings && $Settings.respond_to?(:language)
+    ok = defined?(LANGUAGES) && LANGUAGES.is_a?(Hash) &&
+         defined?($Settings) && $Settings && $Settings.respond_to?(:language)
+    next unless ok
     langname = LANGUAGES.keys[$Settings.language]
     if langname && langname.to_s.downcase.start_with?("franc") && $genre_fr.nil?
       # Delai supplementaire pour laisser Graphics/Scene demarrer
