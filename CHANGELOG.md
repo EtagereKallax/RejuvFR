@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.1.37 (2026-08-06)
+
+### Traduction : status flinch en combat
+
+Signalé par un joueur : le message de flinch en combat affichait `{Pokémon} a reculé et ne peut plus bouger !`. Le canon RejuvFR utilise plutôt `a la trouille`, plus expressif et cohérent avec les autres dialogues du mod.
+
+Changements :
+
+* `{1} flinched and couldn't move!` → `{1} a la trouille et ne peut plus bouger !`
+* `{1} won't flinch because of its bolstered Defenses!` → `{1} n'a pas la trouille grâce à ses Défenses renforcées !`
+* `{1} won't flinch because of its {2}!` → `{1} n'a pas la trouille grâce à {2} !` (variante utilisée pour d'autres talents)
+
 ## v1.1.36 (2026-08-06)
 
 ### Hardening exhaustif suite à audit adversarial
