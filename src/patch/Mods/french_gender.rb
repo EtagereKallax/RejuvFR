@@ -215,23 +215,8 @@ end
 # double-fire si update est call plusieurs fois avant que pbMessage
 # retourne.
 
-unless defined?(RejuvFRSceneMapGenderPatch)
-  module RejuvFRSceneMapGenderPatch
-    def update
-      super
-      if $rejuvfr_pending_gender_prompt && !@_rejuvfr_gender_prompted
-        @_rejuvfr_gender_prompted = true
-        $rejuvfr_pending_gender_prompt = false
-        begin
-          rejuvfr_prompt_gender
-        rescue
-          # silent : mieux vaut pas de prompt qu'un crash
-        end
-      end
-    end
-  end
-end
-
+# NOTE v1.1.37 : REVERT vers alias_method. Le mix prepend+alias_method
+# entre les 2 hooks Scene_Map#update (updater + gender) creait recursion.
 Thread.new do
   600.times do
     break if defined?(Scene_Map) && Scene_Map.method_defined?(:update)
@@ -241,8 +226,24 @@ Thread.new do
   s = $VERBOSE
   $VERBOSE = nil
   begin
-    unless Scene_Map.include?(RejuvFRSceneMapGenderPatch)
-      Scene_Map.prepend(RejuvFRSceneMapGenderPatch)
+    Scene_Map.class_eval do
+      if method_defined?(:_orig_update_rejuvfr_gender_boot) ||
+         private_method_defined?(:_orig_update_rejuvfr_gender_boot)
+        remove_method(:_orig_update_rejuvfr_gender_boot) rescue nil
+      end
+      alias_method :_orig_update_rejuvfr_gender_boot, :update
+      define_method(:update) do
+        _orig_update_rejuvfr_gender_boot
+        if $rejuvfr_pending_gender_prompt && !@_rejuvfr_gender_prompted
+          @_rejuvfr_gender_prompted = true
+          $rejuvfr_pending_gender_prompt = false
+          begin
+            rejuvfr_prompt_gender
+          rescue
+            # silent
+          end
+        end
+      end
     end
   ensure
     $VERBOSE = s

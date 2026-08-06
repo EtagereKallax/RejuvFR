@@ -1,5 +1,17 @@
 # Fallback global de traduction pour RejuvFR.
 #
+# Overrides runtime : quelques strings du dat sont patchees en runtime pour
+# ajuster la formulation sans recompiler messages_fr.dat. Pratique pour les
+# corrections stylistiques signalees par les joueurs sans redeployer 16 Mo.
+unless defined?(REJUVFR_STRING_OVERRIDES)
+  REJUVFR_STRING_OVERRIDES = {
+    "{1} flinched and couldn't move!" => "{1} a la trouille et ne peut plus bouger !",
+    "{1} won't flinch because of its bolstered Defenses!" => "{1} n'a pas la trouille grâce à ses Défenses renforcées !",
+    "{1} won't flinch because of its {2}!" => "{1} n'a pas la trouille grâce à {2} !",
+  }.freeze
+end
+
+#
 # Deux problemes distincts corriges :
 #
 # 1. Le hash @messages contient parfois la traduction dans un mapid /
@@ -109,6 +121,10 @@ Thread.new do
     end
     alias_method :_orig_getFromMapHash_frfb, :getFromMapHash
     def getFromMapHash(type, key)
+      # Override runtime : force la trad specifique pour certaines cles.
+      if key.is_a?(String) && REJUVFR_STRING_OVERRIDES.key?(key)
+        return _rejuvfr_gender_wrap(REJUVFR_STRING_OVERRIDES[key])
+      end
       result = _orig_getFromMapHash_frfb(type, key)
       if result != key
         return _rejuvfr_gender_wrap(result)
@@ -133,6 +149,10 @@ Thread.new do
     end
     alias_method :_orig_getFromHash_frfb, :getFromHash
     def getFromHash(type, key)
+      # Override runtime : force la trad specifique pour certaines cles.
+      if key.is_a?(String) && REJUVFR_STRING_OVERRIDES.key?(key)
+        return _rejuvfr_gender_wrap(REJUVFR_STRING_OVERRIDES[key])
+      end
       result = _orig_getFromHash_frfb(type, key)
       if result != key
         return _rejuvfr_gender_wrap(result)

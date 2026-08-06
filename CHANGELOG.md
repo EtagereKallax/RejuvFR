@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.1.38 (2026-08-06)
+
+### Fix SystemStackError — revert des migrations `Module#prepend` de v1.1.36
+
+v1.1.36 migrait trois hooks (`pbLoadLanguage` riftdex, `Scene_Map#update` updater, `Scene_Map#update` gender) de `alias_method` vers `Module#prepend`. En pratique, sur la même méthode, mixer les deux patterns (`prepend` d'un côté, `alias_method` de l'autre côté par ex. dans `french_translation.rb` qui hooke aussi `pbLoadLanguage`) provoquait une **récursion infinie** : le `alias_method` capturait le wrapper `prepend` comme "original", puis le `super` du `prepend` remontait dans la chaîne d'ancêtres et retombait sur le wrapper `alias_method` → boucle → stack overflow.
+
+Retour au pattern `alias_method + remove_method` uniforme sur ces trois hooks. `LocationWindow.new` reste en `prepend` (le seul cas où c'est nécessaire car `Class#new` est héritée et pas explicitement redéfinie par Scripts).
+
+### Fix : le patch binaire de v1.1.37 sur `messages_fr.dat` causait une régression silencieuse
+
+v1.1.37 modifiait directement le Marshal de `messages_fr.dat` pour changer 3 strings. Comportement inattendu chez certains joueurs : le français ne s'activait plus (menu Language sans effet). Restauration du dat d'origine ; l'override est désormais fait **en runtime** via une table `REJUVFR_STRING_OVERRIDES` consommée par `french_translation_fallback.rb` (interception dans `Messages#getFromHash` / `Messages#getFromMapHash`). Résultat visible identique côté joueur, mais aucune manipulation binaire du dat.
+
 ## v1.1.37 (2026-08-06)
 
 ### Traduction : status flinch en combat

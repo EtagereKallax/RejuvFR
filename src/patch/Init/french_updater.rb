@@ -12,7 +12,7 @@
 # Le staging dans un dossier temporaire evite les locks fichiers qui
 # empechent d'ecraser messages_fr.dat pendant l'execution.
 
-REJUVFR_VERSION = "1.1.37"
+REJUVFR_VERSION = "1.1.38"
 REJUVFR_REPO = "bss3m/RejuvFR"
 REJUVFR_API = "https://api.github.com/repos/#{REJUVFR_REPO}/releases/latest"
 REJUVFR_URL = "https://github.com/#{REJUVFR_REPO}/releases/latest"
@@ -642,17 +642,19 @@ Thread.new do
   next unless defined?(Scene_Map) && Scene_Map.method_defined?(:update)
   s = $VERBOSE
   $VERBOSE = nil
-  # Migration Module#prepend (v1.1.36) : elimine la race avec les autres
-  # hooks Scene_Map#update (french_gender.rb notamment) et evite tout
-  # probleme d'auto-reference apres F12 sur les classes reouvertes.
-  unless defined?(RejuvFRSceneMapUpdaterPatch)
-    module RejuvFRSceneMapUpdaterPatch
-      def update
-        super
+  # NOTE v1.1.37 : REVERT vers alias_method. Le mix prepend+alias_method
+  # entre les 2 hooks Scene_Map#update (updater + gender) creait recursion.
+  begin
+    Scene_Map.class_eval do
+      if method_defined?(:_orig_update_rejuvfr_updater) ||
+         private_method_defined?(:_orig_update_rejuvfr_updater)
+        remove_method(:_orig_update_rejuvfr_updater) rescue nil
+      end
+      alias_method :_orig_update_rejuvfr_updater, :update
+      define_method(:update) do
+        _orig_update_rejuvfr_updater
         begin
           if $rejuvfr_update_info && defined?($Trainer) && $Trainer && !@_rejuvfr_notified
-            # Ne pas afficher pendant qu'un autre message est deja en cours,
-            # ni pendant une transition/transfer, ni pendant un event.
             busy = false
             begin
               busy ||= $game_temp && $game_temp.message_window_showing
@@ -678,11 +680,6 @@ Thread.new do
           @_rejuvfr_notified = true
         end
       end
-    end
-  end
-  begin
-    unless Scene_Map.include?(RejuvFRSceneMapUpdaterPatch)
-      Scene_Map.prepend(RejuvFRSceneMapUpdaterPatch)
     end
   rescue => e
     rejuvfr_log("Hook install failed: #{e.class}: #{e.message}")
