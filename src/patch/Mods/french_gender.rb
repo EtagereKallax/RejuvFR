@@ -126,6 +126,20 @@ end
 # Hook sur _INTL et _MAPINTL : applique la resolution genre sur tout le texte
 # final. _MAPINTL est utilise pour tous les dialogues d'events RPG Maker XP
 # (donc la grande majorite des textes affiches en jeu).
+# Install synchrone d'abord (patch/Mods est charge apres Scripts, donc _INTL
+# existe deja normalement), Thread.new comme filet de secours.
+if defined?(_INTL) && defined?(_MAPINTL)
+  begin
+    rejuvfr_gender_reinstall(Object, :_INTL, :_orig_INTL_fr_gender) do |*args|
+      rejuvfr_apply_gender(_orig_INTL_fr_gender(*args))
+    end
+    rejuvfr_gender_reinstall(Object, :_MAPINTL, :_orig_MAPINTL_fr_gender) do |*args|
+      rejuvfr_apply_gender(_orig_MAPINTL_fr_gender(*args))
+    end
+  rescue
+  end
+end
+
 Thread.new do
   600.times do
     break if defined?(_INTL) && defined?(_MAPINTL)
@@ -144,6 +158,23 @@ Thread.new do
 end
 
 # Hook sur pbChooseLanguage : apres selection, si Francais, prompt M/F.
+if defined?(pbChooseLanguage)
+  begin
+    rejuvfr_gender_reinstall(Object, :pbChooseLanguage, :_orig_pbChooseLanguage_fr) do
+      idx = _orig_pbChooseLanguage_fr
+      begin
+        langname = LANGUAGES.keys[idx]
+        if langname && langname.downcase.start_with?("franc")
+          rejuvfr_prompt_gender
+        end
+      rescue
+      end
+      idx
+    end
+  rescue
+  end
+end
+
 Thread.new do
   600.times do
     break if defined?(pbChooseLanguage)

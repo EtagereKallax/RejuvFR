@@ -90,12 +90,8 @@ end
 # rechargee (ou videe). On refait le pass sur RIFTDATA.
 # F12-safe : force reinstall (Scripts re-eval efface notre wrapper).
 
-Thread.new do
-  600.times do
-    break if defined?(pbLoadLanguage)
-    sleep 0.01
-  end
-  next unless defined?(pbLoadLanguage)
+def rejuvfr_install_riftdex_hook
+  return unless defined?(pbLoadLanguage)
   s = $VERBOSE
   $VERBOSE = nil
   Object.class_eval do
@@ -115,4 +111,14 @@ Thread.new do
     end
   end
   $VERBOSE = s
+end
+
+rejuvfr_install_riftdex_hook rescue nil
+
+Thread.new do
+  600.times do
+    break if defined?(pbLoadLanguage)
+    sleep 0.01
+  end
+  rejuvfr_install_riftdex_hook rescue nil
 end

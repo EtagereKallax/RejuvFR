@@ -69,12 +69,33 @@ end
 # les hooks ci-dessous reinjecteront avant chaque point critique.
 rejuvfr_inject_languages
 
+# Helper : log erreur silencieux
+def rejuvfr_hook_log(msg)
+  File.open("patch/.rejuvfr_updater.log", "a") { |f| f.puts "[RejuvFR #{Time.now}] #{msg}" }
+rescue
+end
+
 # ---------------------------------------------------------------------------
 # Hook 1 : pbSetUpSystem
 # Point d'entree UNIQUE au boot. Appelle pbLoadLanguage en interne. En
 # hookant ici on garantit que LANGUAGES est reinjecte avant que le systeme
 # lise $Settings.language, meme sur F12 rapide.
+#
+# STRATEGIE HYBRIDE : install synchrone si la methode existe deja (cas F12
+# ou reload : Scripts a deja ete evalue), sinon Thread.new + poll (cold boot).
+# Le sync install elimine la race F12 completement.
 # ---------------------------------------------------------------------------
+
+if defined?(pbSetUpSystem)
+  begin
+    rejuvfr_reinstall_hook(Object, :pbSetUpSystem, :_orig_pbSetUpSystem_fr) do
+      rejuvfr_inject_languages
+      _orig_pbSetUpSystem_fr
+    end
+  rescue => e
+    rejuvfr_hook_log("pbSetUpSystem sync install failed: #{e.class}: #{e.message}")
+  end
+end
 
 Thread.new do
   # Poll rapide - 0.01s * 600 = 6s max
@@ -83,45 +104,33 @@ Thread.new do
     sleep 0.01
   end
   next unless defined?(pbSetUpSystem)
+  # Meme si sync install au-dessus a reussi, on refait (idempotent : le helper
+  # remove_method + alias_method assure qu'on wrappe la version la plus recente
+  # de la methode, au cas ou un autre script redefinirait pbSetUpSystem apres).
   begin
     rejuvfr_reinstall_hook(Object, :pbSetUpSystem, :_orig_pbSetUpSystem_fr) do
       rejuvfr_inject_languages
       _orig_pbSetUpSystem_fr
     end
   rescue => e
-    begin
-      File.open("patch/.rejuvfr_updater.log", "a") do |f|
-        f.puts "[RejuvFR #{Time.now}] pbSetUpSystem hook install failed: #{e.class}: #{e.message}"
-      end
-    rescue
-    end
-  end
-
-  # Si pbSetUpSystem a deja ete appele avant que notre hook soit installe
-  # (soft reset F12 tres rapide), on force un pbLoadLanguage tout de suite.
-  begin
-    if defined?(pbLoadLanguage) &&
-       defined?($Settings) && $Settings &&
-       $Settings.respond_to?(:language)
-      rejuvfr_inject_languages
-      pbLoadLanguage
-    end
-  rescue NameError
-    # Cas benin
-  rescue => e
-    begin
-      File.open("patch/.rejuvfr_updater.log", "a") do |f|
-        f.puts "[RejuvFR #{Time.now}] force pbLoadLanguage failed: #{e.class}: #{e.message}"
-        (e.backtrace || []).first(5).each { |l| f.puts "  #{l}" }
-      end
-    rescue
-    end
+    rejuvfr_hook_log("pbSetUpSystem async install failed: #{e.class}: #{e.message}")
   end
 end
 
 # ---------------------------------------------------------------------------
 # Hook 2 : pbLoadLanguage (change de langue depuis le menu)
 # ---------------------------------------------------------------------------
+
+if defined?(pbLoadLanguage)
+  begin
+    rejuvfr_reinstall_hook(Object, :pbLoadLanguage, :_orig_pbLoadLanguage_fr) do
+      rejuvfr_inject_languages
+      _orig_pbLoadLanguage_fr
+    end
+  rescue => e
+    rejuvfr_hook_log("pbLoadLanguage sync install failed: #{e.class}: #{e.message}")
+  end
+end
 
 Thread.new do
   600.times do
@@ -135,12 +144,7 @@ Thread.new do
       _orig_pbLoadLanguage_fr
     end
   rescue => e
-    begin
-      File.open("patch/.rejuvfr_updater.log", "a") do |f|
-        f.puts "[RejuvFR #{Time.now}] pbLoadLanguage hook install failed: #{e.class}: #{e.message}"
-      end
-    rescue
-    end
+    rejuvfr_hook_log("pbLoadLanguage async install failed: #{e.class}: #{e.message}")
   end
 end
 
@@ -148,6 +152,17 @@ end
 # Hook 3 : PokemonLoad#pbStartLoadScreen
 # Filet de securite pour l'ecran titre.
 # ---------------------------------------------------------------------------
+
+if defined?(PokemonLoad) && PokemonLoad.method_defined?(:pbStartLoadScreen)
+  begin
+    rejuvfr_reinstall_hook(PokemonLoad, :pbStartLoadScreen, :_original_pbStartLoadScreen_fr) do
+      rejuvfr_inject_languages
+      _original_pbStartLoadScreen_fr
+    end
+  rescue => e
+    rejuvfr_hook_log("pbStartLoadScreen sync install failed: #{e.class}: #{e.message}")
+  end
+end
 
 Thread.new do
   600.times do
@@ -161,11 +176,6 @@ Thread.new do
       _original_pbStartLoadScreen_fr
     end
   rescue => e
-    begin
-      File.open("patch/.rejuvfr_updater.log", "a") do |f|
-        f.puts "[RejuvFR #{Time.now}] pbStartLoadScreen hook install failed: #{e.class}: #{e.message}"
-      end
-    rescue
-    end
+    rejuvfr_hook_log("pbStartLoadScreen async install failed: #{e.class}: #{e.message}")
   end
 end

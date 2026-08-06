@@ -42,16 +42,10 @@ end
 # methodes et ecrase nos wrappers. On force remove_method sur l'alias avant
 # re-install pour toujours envelopper la version courante.
 
-Thread.new do
-  600.times do
-    break if defined?(PokeBattle_Battle) &&
-             PokeBattle_Battle.method_defined?(:setField) &&
-             PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
-    sleep 0.01
-  end
-  next unless defined?(PokeBattle_Battle) &&
-              PokeBattle_Battle.method_defined?(:setField) &&
-              PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
+def rejuvfr_install_battle_hooks
+  return unless defined?(PokeBattle_Battle) &&
+                PokeBattle_Battle.method_defined?(:setField) &&
+                PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
   s = $VERBOSE
   $VERBOSE = nil
   PokeBattle_Battle.class_eval do
@@ -91,4 +85,16 @@ Thread.new do
     end
   end
   $VERBOSE = s
+end
+
+rejuvfr_install_battle_hooks rescue nil
+
+Thread.new do
+  600.times do
+    break if defined?(PokeBattle_Battle) &&
+             PokeBattle_Battle.method_defined?(:setField) &&
+             PokeBattle_Battle.method_defined?(:pbDisplayAutoPaused)
+    sleep 0.01
+  end
+  rejuvfr_install_battle_hooks rescue nil
 end
