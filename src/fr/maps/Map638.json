@@ -455,5 +455,8 @@
   "And I'm definitely not going to go with you children to go do whatever it is you are going to do.": "Et je vais certainement pas partir avec vous, les mômes, faire ce que vous allez faire.",
   "Knowing you all, you're probably going to go and help the world. Holding hands and all that garbage.": "Vous connaissant, vous allez sûrement aller aider le monde. Main dans la main et toutes ces conneries.",
   "What's going to happen if I tried to take part in that?": "Qu'est-ce qui se passerait si j'essayais de participer à ça ?",
-  "That's right, handcuffs on my wrists.": "Exact, des menottes aux poignets."
+  "That's right, handcuffs on my wrists.": "Exact, des menottes aux poignets.",
+  "Teleport?\\ch[1,4,Entrance,148 Station,Holding Cell,Central Park,Cathedral,None]": "Téléporter ?\\ch[1,4,Entrée,Station 148,Cellule de Détention,Parc Central,Cathédrale,Aucun]",
+  "Teleport?\\ch[1,4,Entrance,148 Station,Holding Cell,Central Park,None]": "Téléporter ?\\ch[1,4,Entrée,Station 148,Cellule de Détention,Parc Central,Aucun]",
+  "Teleport?\\ch[1,4,Entrance,148 Station,Holding Cell,Shibuya,None]": "Téléporter ?\\ch[1,4,Entrée,Station 148,Cellule de Détention,Shibuya,Aucun]"
 }

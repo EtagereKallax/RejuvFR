@@ -948,5 +948,12 @@
   "A battered old key found in the depths of Zone Zero. The worn inscription on its side reads 'Ny...'": "Une vieille clé cabossée trouvée dans les profondeurs de la Zone Zéro. L'inscription usée sur son côté indique 'Ny...'",
   "The Alola region's local specialty—fried bread. It can be used once to heal all the status conditions of a Pokémon.": "Spécialité d'Alola : du pain frit. Soigne toutes les altérations d'un Pokémon en un usage.",
   "Drains 1/16th of Max HP from statused Pokémon at end of turn. Draining effects and Sp. Def are boosted by 30%. Applies Spotlight on partner on entry.": "Draine 1/16 PV Max des Pokémon avec altération en fin de tour. Draines et Déf.Spé. +30%. Coup d'Projo à l'entrée.",
-  "This herb will allow the holder to mirror an opponent's stat increases to boost its own stats—but only once.": "Objet à tenir. Quand un adversaire booste ses stats, permet une fois au porteur d'en bénéficier aussi."
+  "This herb will allow the holder to mirror an opponent's stat increases to boost its own stats—but only once.": "Objet à tenir. Quand un adversaire booste ses stats, permet une fois au porteur d'en bénéficier aussi.",
+  "All single target moves turn into multi-hit moves (2-5 hits at 40% the BP).": "Toutes les capacites a cible unique deviennent multi-coups (2-5 coups a 40% de la Puissance).",
+  "Empoleon's Ice-type moves are boosted by 50%, and Speed is doubled in Hail, Snow and on Ice Fields.": "Les capacites Glace de Pingoleon sont augmentees de 50%, et la Vitesse est doublee sous Grele, Neige et sur Terrains Glace.",
+  "Has a special effect for each held Memory. Attack and SpAtk. increase by 20%.": "A un effet special pour chaque Memoire tenue. Attaque et Atq.Spe augmentent de 20%.",
+  "Holder ignores the negative effects of status conditions and sets a 1 Turn Tailwind on entry.": "Le porteur ignore les effets negatifs des alterations de statut et lance Vent Arriere pour 1 tour a l'entree.",
+  "Move changes user to a Physical Fighting or Special Psychic. First move determines initial form. SpATK -> 1.25x.": "La capacite change l'utilisateur en Combat Physique ou Psy Special. La premiere capacite determine la forme initiale. Atq.Spe -> 1,25x.",
+  "When a Pokémon smells this mint, its Defense will grow more easily, but its Sp. Attack will grow more slowly.": "Quand un Pokémon sent cette menthe, sa Defense augmentera plus facilement, mais son Attaque Speciale augmentera plus lentement.",
+  "When a Pokémon smells this mint, its Speed will grow more easily, but its Sp. Attack will grow more slowly.": "Quand un Pokémon sent cette menthe, sa Vitesse augmentera plus facilement, mais son Attaque Speciale augmentera plus lentement."
 }

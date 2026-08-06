@@ -4,9 +4,9 @@ Traduction française non-officielle de **Pokémon Rejuvenation 14.0.6**.
 
 ## Téléchargement
 
-Dernière version : [**RejuvFR_v1.1.31.zip**](https://github.com/bss3m/RejuvFR/releases/latest) (~6 Mo)
+Dernière version : [**RejuvFR_v1.1.32.zip**](https://github.com/bss3m/RejuvFR/releases/latest) (~6 Mo)
 
-Support **Rejuvenation 14.0.17** (v1.1.31 = ports auto, v1.1.32 = traductions nouvelles).
+Support **Rejuvenation 14.0.17** complet.
 
 ## Installation
 

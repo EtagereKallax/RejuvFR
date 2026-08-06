@@ -1,9 +1,20 @@
 {
- "Buy": "Acheter",
- "Scents Shop": "Boutique Parfums",
- "Red Essence Shop": "Boutique Essence Rouge",
- "Fragment Shop": "Boutique Fragments",
- "General Items": "Objets divers",
- "Mints": "Menthes",
- "Travel Items": "Objets de voyage"
+  "Buy": "Acheter",
+  "Scents Shop": "Boutique Parfums",
+  "Red Essence Shop": "Boutique Essence Rouge",
+  "Fragment Shop": "Boutique Fragments",
+  "General Items": "Objets divers",
+  "Mints": "Menthes",
+  "Travel Items": "Objets de voyage",
+  "Balls": "Balls",
+  "Balls (What he said)": "Balls (C'est ce qu'il a dit)",
+  "Battle Items": "Objets de Combat",
+  "Candy": "Bonbons",
+  "Fancy Rocks": "Cailloux Classe",
+  "General": "General",
+  "Mega Stones": "Mega-Gemmes",
+  "Other Oddities": "Autres Bizarreries",
+  "Shards 'n Shrooms": "Tessons et Champi",
+  "Stat Items": "Objets de Stats",
+  "TMs": "CT"
 }

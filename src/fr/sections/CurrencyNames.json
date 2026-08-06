@@ -1,10 +1,12 @@
 {
- "Money": "Argent",
- "Battle Point": "Point de Combat",
- "Achievement Point": "Point de Succès",
- "Coin": "Jeton",
- "Puppet Coin": "Pièce Marionnette",
- "Red Essence": "Essence Rouge",
- "Tiny Shroom": "Petit Champi",
- "Balm Shroom": "Champi Baume"
+  "Money": "Argent",
+  "Battle Point": "Point de Combat",
+  "Achievement Point": "Point de Succès",
+  "Coin": "Jeton",
+  "Puppet Coin": "Pièce Marionnette",
+  "Red Essence": "Essence Rouge",
+  "Tiny Shroom": "Petit Champi",
+  "Balm Shroom": "Champi Baume",
+  "Amp. Rock": "Roche Amp.",
+  "O. Keystone": "Gemme Clé O."
 }

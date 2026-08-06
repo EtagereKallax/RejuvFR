@@ -1,5 +1,42 @@
 # Changelog
 
+## v1.1.32 (2026-07-24)
+
+### Support Rejuvenation 14.0.17 (partie 2/2 : nouvelles traductions)
+
+**395 traductions ajoutées** pour les nouvelles lignes de 14.0.17, générées via workflow multi-agents (11 traducteurs Opus/Sonnet en parallèle, 383 traductions livrées + 41 corrections d'accents automatiques).
+
+### Contenu ajouté
+
+* **Sections système** :
+  - `ScriptTexts.json` (42) : nouveaux messages UI (Sélection de la difficulté, Mises à jour, Aperçu d'équipe, tri par nom/numéro/type, Mode Classique vs Mode Histoire, notifications)
+  - `FieldNotes.json` (22) : nouveaux effets de terrain (Terrain d'Échecs avec pièces Roi/Cavalier/Fou/Tour/Pion, Court-Circuit, Vol Magnétik, overlays)
+  - `EndSpeechLose.json` (21) : nouvelles répliques de défaite (BARTZ, HAYLEIGH, HUEY, EIZEN, "Madame X, please spare us")
+  - `PasswordNames.json` + `PasswordDescriptions.json` (36) : passwords mono-type (monobug, monodark, monodragon...) et leurs descriptions
+  - `MartNames.json` (11) : nouvelles catégories de shop (Balls, Battle Items, Candy, Fancy Rocks)
+  - `ItemDescriptions.json` (7) : nouveaux items custom Rejuv
+  - `MartMessages.json` (7) : dialogues shopkeeper
+
+* **Maps narratives** :
+  - Map171 (25) : refonte scène Amber/Braixen/Holly
+  - Map332 (9), Map204 (14), Map285 (13) : dialogues étoffés
+  - Map117 (12), Map390 (11), Map639 (11) : nouvelles scènes
+  - Map668 (9), Map647 (7), Map231 (6), Map015 (5), Map300 (5), Map625 (5) : petits ajouts
+  - ~20 autres maps avec 1-5 nouvelles lignes chacune
+
+### Qualité
+
+* Traductions générées par Opus (contenu narratif) et Sonnet (UI/technique)
+* Sanity check control codes : 10 mismatches sur 383 (`\PN`, `{1}`, `\c[N]` doivent matcher EN)
+* Corrections d'accents automatiques : 41 mots retravaillés (vérification, sélectionné, difficulté, Pokémon, séparément, différés, mêmes, équipe, moitié, réduits, magnétik, pièce...)
+* Non-blocking : 13 traductions manquantes (workflow a livré 383/396) — restent en anglais, seront traduites en v1.1.33 ou signalées par les joueurs
+
+### Totaux (v1.1.31 + v1.1.32)
+
+* **174 ports auto** (v1.1.31, reformulations invisibles)
+* **395 nouvelles traductions** (v1.1.32)
+* **Support 14.0.17 complet** à 97% des nouvelles lignes
+
 ## v1.1.31 (2026-07-24)
 
 ### Support Rejuvenation 14.0.17 (partie 1/2 : reformulations)

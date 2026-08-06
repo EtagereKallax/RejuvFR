@@ -90,5 +90,16 @@
   "Yes": "Oui",
   "No": "Non",
   "LENNY: Impossible, I've been through this very same door many times before. It's supposed to just lead to a back room storage.": "LENNY : Impossible, j'ai franchi cette même porte de nombreuses fois. Elle est censée mener juste à un débarras à l'arrière.",
-  "VENAM: Cool. Creepy manor, here we come!": "VENAM : Cool. Manoir flippant, nous voilà !"
+  "VENAM: Cool. Creepy manor, here we come!": "VENAM : Cool. Manoir flippant, nous voilà !",
+  "Happy trial going!!": "Bonne chance pour l'epreuve !!",
+  "I put a secret switch there!\\nJust press it and you should complete the trial!": "J'ai mis un interrupteur secret la-bas !\\nAppuie dessus et tu devrais valider l'epreuve !",
+  "MAID: Hey... I hear you're doing those trial thingies with Master Indriad.": "MAID : Hey... J'ai entendu dire que tu faisais ces trucs d'epreuves avec Maitre Indriad.",
+  "MAID: Kay, so when you enter the room with the \\c[6]giant pit of magma...": "MAID : Bon, alors quand tu entres dans la salle avec le \\c[6]gigantesque puits de magma...",
+  "MAID: Oh, I'm not a trial Servant, but I do have something interesting for you if you wanna hear...": "MAID : Oh, je ne suis pas une Servante des epreuves, mais j'ai quelque chose d'interessant pour toi si tu veux ecouter...",
+  "MAID: Sorry, you don't have enough cash.": "MAID : Desole, tu n'as pas assez d'argent.",
+  "MAID: Your loss.": "MAID : Tant pis pour toi.",
+  "Now just give me one second...": "Maintenant, donne-moi juste une seconde...",
+  "There's one trial that's going to be particularly nasty for the both of you.": "Il y a une epreuve qui va être particulierement mechante pour vous deux.",
+  "\\gBuuut, if you pay me something I may just rig it for you in your favor! [$2,000]": "\\gMaaais, si tu me paies quelque chose, je pourrais bien la truquer en ta faveur ! [2 000 $]",
+  "\\gMAID: Pleasure doing business with you!": "\\gMAID : Ravie de faire affaire avec toi !"
 }

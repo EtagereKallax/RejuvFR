@@ -603,5 +603,6 @@
   "CLOE & VERA: Greetings, \\PN.": "CLOE & VERA: Bonjour, \\PN.",
   "CLOE: We wish to speak to you\\c[6] tomorrow.": "CLOE: Nous souhaitons te parler \\c[6]demain.",
   "VERA: Come find us then!": "VERA: Viens nous trouver alors !",
-  "Are you and Anastasia okay?": "Anastasia et toi, ça va"
+  "Are you and Anastasia okay?": "Anastasia et toi, ça va",
+  "There's only time for one.\\ch[1,4,Crescent, <gr=F7E423BC911A>Erin</gr>, Aelita, Ren, Venam, Alexandra, Done for now]": "Il n'y a de temps que pour un(e).\\ch[1,4,Crescent, <gr=F7E423BC911A>Erin</gr>, Aelita, Ren, Venam, Alexandra, Terminé pour l'instant]"
 }
