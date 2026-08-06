@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.1.35 (2026-08-06)
+
+### Fix crash SystemStackError après F12 + chargement de save
+
+Un joueur signalait un crash `SystemStackError: stack level too deep` (stack trace vide) après avoir fait F12 puis cliqué sur "Continuer". Le crash se produisait **même sans aucun mod tiers**, dans un dossier de jeu propre. Diagnostic exhaustif par audit adversarial multi-agents.
+
+**Cause identifiée** : le hook `LocationWindow.new` (utilisé pour traduire le popup "Achievement Reached!") créait une auto-référence après F12.
+
+* `LocationWindow` n'a **pas** de `def self.new` explicite dans les scripts de Rejuvenation : elle hérite de `Class#new`.
+* Au F12, `class LocationWindow ... end` **rouvre** la classe sans redéfinir `:new` sur son singleton_class.
+* Notre wrapper `LocationWindow.new` installé en session 1 **survivait** au F12 (contrairement à tous les autres hooks : `_INTL`, `pbLoadLanguage`, `achievementText`, etc., dont les méthodes de base sont explicitement redéfinies au F12).
+* Notre code faisait alors `remove_method(:_orig_new_frach)` puis `alias_method(:_orig_new_frach, :new)` — mais `:new` valait **notre propre wrapper** de session 1, pas `Class#new`. L'alias devenait auto-référent. Premier appel à `LocationWindow.new` (popup de zone à l'entrée sur la map après un load) → récursion infinie → stack overflow.
+
+**Fix** : remplacement du pattern `alias_method + define_method` par `Module#prepend`. Le module utilise `super`, qui résout via la chaîne d'ancêtres et trouve **toujours** le vrai `Class#new`, sans jamais pouvoir se référencer lui-même. `include?` fournit l'idempotence naturelle.
+
+Testé : cold boot OK, F12 x1 OK, F12 x2 OK, load save après F12 OK.
+
+Les autres hooks du mod restent avec leur pattern actuel (safe car les scripts base redéfinissent bien leurs méthodes à chaque F12).
+
 ## v1.1.34 (2026-08-06)
 
 Republication de la v1.1.33 sous le tag v1.1.34, uniquement pour permettre à l'auto-updater de proposer un correctif aux joueurs qui avaient récupéré la v1.1.34 originale (retirée peu après sa mise en ligne à cause d'un crash au boot).

@@ -168,11 +168,31 @@ end
 
 # Hook LocationWindow.new (utilise pour l'affichage in-game du popup)
 # Le popup "Achievement Reached!" passe TOUJOURS par LocationWindow.new
-# lorsque le spriteset est actif, et par pbMessage sinon. On evite
-# de hooker pbMessage globalement (trop invasif) : le popup fallback
-# pbMessage n'est declenche que quand le spriteset est nil ce qui
-# est rare. On accepte cette limite.
+# lorsque le spriteset est actif, et par pbMessage sinon.
+#
+# F12-SAFE PAR PREPEND (v1.1.35) :
+# LocationWindow n'a PAS de "def self.new" explicite dans Scripts : elle
+# herite de Class#new. Au F12, "class LocationWindow ... end" rouvre la
+# classe SANS redefinir :new sur son singleton_class. Un wrapper installe
+# via alias_method+define_method SURVIT au F12, et un 2eme install
+# alias_method(:_orig_new_frach, :new) capturerait notre PROPRE wrapper
+# comme "orig" -> auto-reference -> SystemStackError (stack trace vide car
+# pile trop profonde) au 1er appel (typiquement au clic "Continuer" sur
+# une save : le popup LocationWindow s'affiche a l'entree sur la map).
+#
+# Solution : Module#prepend. `super` resout via la chaine d'ancetres et
+# trouve TOUJOURS le vrai Class#new sans jamais pouvoir se referencer
+# lui-meme. `include?` = idempotent = safe au F12 sans manipulation
+# d'alias.
 
+unless defined?(RejuvFRLocationWindowNewPatch)
+  module RejuvFRLocationWindowNewPatch
+    def new(*args, &block)
+      args = args.map { |a| a.is_a?(String) ? rejuvfr_translate_achievement_popup(a) : a }
+      super(*args, &block)
+    end
+  end
+end
 
 Thread.new do
   1200.times do
@@ -182,15 +202,11 @@ Thread.new do
   next unless defined?(LocationWindow)
   s = $VERBOSE
   $VERBOSE = nil
-  LocationWindow.singleton_class.class_eval do
-    if method_defined?(:_orig_new_frach) || private_method_defined?(:_orig_new_frach)
-      remove_method(:_orig_new_frach) rescue nil
+  begin
+    unless LocationWindow.singleton_class.include?(RejuvFRLocationWindowNewPatch)
+      LocationWindow.singleton_class.prepend(RejuvFRLocationWindowNewPatch)
     end
-    alias_method :_orig_new_frach, :new
-    define_method(:new) do |*args, &block|
-      args = args.map { |a| a.is_a?(String) ? rejuvfr_translate_achievement_popup(a) : a }
-      _orig_new_frach(*args, &block)
-    end
+  ensure
+    $VERBOSE = s
   end
-  $VERBOSE = s
 end

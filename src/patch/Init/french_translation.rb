@@ -145,27 +145,14 @@ Thread.new do
 end
 
 # ---------------------------------------------------------------------------
-# Hook 3 : PokemonLoad#pbStartLoadScreen
-# Filet de securite pour l'ecran titre.
+# Ancien Hook 3 (PokemonLoad#pbStartLoadScreen) RETIRE en v1.1.35.
+#
+# Raison : d'autres mods communautaires (ex: SWM - SharedPC) hookent aussi
+# pbStartLoadScreen. Au F12, notre remove_method sur l'alias de session 1
+# cassait le chainage : SWM appelait son "_orig_pbStartLoadScreen" qui
+# pointait vers notre wrapper aliase, qui appelait l'original... qui appelait
+# SWM... boucle infinie -> SystemStackError.
+#
+# Le hook etait redondant : pbSetUpSystem et pbLoadLanguage (Hooks 1 et 2)
+# suffisent a reinjecter LANGUAGES au bon moment.
 # ---------------------------------------------------------------------------
-
-Thread.new do
-  600.times do
-    break if defined?(PokemonLoad) && PokemonLoad.method_defined?(:pbStartLoadScreen)
-    sleep 0.01
-  end
-  next unless defined?(PokemonLoad) && PokemonLoad.method_defined?(:pbStartLoadScreen)
-  begin
-    rejuvfr_reinstall_hook(PokemonLoad, :pbStartLoadScreen, :_original_pbStartLoadScreen_fr) do
-      rejuvfr_inject_languages
-      _original_pbStartLoadScreen_fr
-    end
-  rescue => e
-    begin
-      File.open("patch/.rejuvfr_updater.log", "a") do |f|
-        f.puts "[RejuvFR #{Time.now}] pbStartLoadScreen hook install failed: #{e.class}: #{e.message}"
-      end
-    rescue
-    end
-  end
-end
