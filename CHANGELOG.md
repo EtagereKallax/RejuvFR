@@ -1,5 +1,78 @@
 # Changelog
 
+## v1.1.40 (2026-09-22)
+
+### Fix crash sur TOUS les combats de boss en 14.0.24 (cause principale des signalements)
+
+Des joueurs signalaient des crashs apres la mise a jour du jeu en 14.0.24, sans pouvoir fournir de log. Cause trouvee et corrigee.
+
+`french_bosstext.rb` ne deleguait pas a la methode d'origine : il recopiait le corps complet de `bossEntryText` tel qu'il etait en 14.0.17, uniquement pour glisser un appel a `_INTL` au milieu. Cette copie manipulait directement l'etat interne du combat via `@entry_message_handled[bossPartyIndex][boss.pokemonIndex]`.
+
+En 14.0.24 le jeu a restructure ce suivi. `Scripts/PokemonBossBattle.rb:48` utilise desormais `@handled_opp_messages[bossPartyIndex][:boss]` (initialise dans `Scripts/Battle.rb:257-259`). La variable `@entry_message_handled` **n'existe plus nulle part** dans le jeu : un grep recursif sur `Scripts/` ne renvoie aucune occurrence. Elle valait donc `nil`, et `nil[bossPartyIndex]` levait `NoMethodError` des qu'un texte d'entree devait s'afficher, soit **a chaque combat de boss**.
+
+**Pourquoi ce n'etait pas reproductible en test** : Ruby court-circuite le `||`. Sur un Pokemon sauvage `boss.entryText` vaut `nil` (`Scripts/Battler.rb:623`), donc `return if entrytext.nil? || ...` sortait sur le premier operande et la ligne cassee n'etait jamais evaluee. Un test en combat sauvage passe, un combat de boss plante.
+
+**Correctif de fond** : plus aucune reimplementation. On traduit la donnee d'entree, on delegue a l'original, puis on restaure la valeur anglaise. Le mod ne touche plus jamais a l'etat interne du moteur, et une future restructuration du jeu ne peut plus casser ce hook. La restauration n'est pas cosmetique : `Scripts/Battle.rb:4399` et `:4453` comparent `@battlers[1].entryText != @battlers[3].entryText`, et `:4379` / `:4512` testent `entryText != nil` ; laisser une valeur traduite en place modifierait ces comparaisons.
+
+Verifie en jeu : `bossEntryText` pointe bien sur le wrapper, `_orig_bossEntryText_fr` pointe sur `PokemonBossBattle.rb:44`, la traduction est appliquee et l'etat restaure pour une entree traduite, inconnue, `nil` et vide, sans aucune exception.
+
+### Fix `SystemStackError` apres un F12 : capture croisee des deux hooks `Scene_Map#update`
+
+Mecanisme distinct de celui corrige en v1.1.38 (qui portait sur le melange `prepend` / `alias_method`). Ici les deux hooks sont en `alias_method` pur, et c'est la **chaine entre eux** qui se refermait.
+
+`french_updater.rb` (dans `patch/Init`) et `french_gender.rb` (dans `patch/Mods`) enveloppent tous les deux `Scene_Map#update`. L'ordre reel, lisible dans `Scripts/ScriptLoader.rb`, est : evaluation de `ScriptLoader.rb`, puis la liste `INIT`, puis `patch/Init`, puis la liste `SCRIPTS`, puis `patch/Mods`. Au F12 tout est re-evalue dans la **meme VM Ruby** : les `alias_method` survivent, les `define_method` sont ecrases.
+
+`Scene_Map.rb` est dans `SCRIPTS`, donc re-evalue **apres** `patch/Init`. Quand `patch/Init` est re-evalue, `Scene_Map#update` est donc encore le wrapper de la session precedente, et l'alias capturait un wrapper du mod au lieu de la vraie methode :
+
+```
+update -> wrapper_updater_2 -> _orig_updater (= wrapper_gender_1)
+       -> _orig_gender (= wrapper_updater_1) -> _orig_updater
+       -> wrapper_gender_1 -> ... a l'infini
+```
+
+D'ou `SystemStackError: stack level too deep`. Le declenchement depend de l'ordonnancement des threads, ce qui explique le caractere intermittent et la difficulte a le reproduire.
+
+**Correctif** : les deux hooks refusent desormais de capturer une methode dont le `source_location` appartient deja a un fichier du mod. Dans ce cas l'alias existant pointe deja vers la vraie methode sous le wrapper, donc on le conserve tel quel et on se contente de redefinir `update`. La chaine ne peut plus se refermer, quel que soit l'ordre d'execution des threads. Le meme garde-fou est applique au hook `bossEntryText`, qui delegue desormais a son alias et herite donc du meme risque si deux threads d'installation s'entrelacent.
+
+Verifie par un banc de test qui rejoue quatre ordonnancements de F12 sur trois generations, avec et sans le garde-fou. Sans garde-fou, l'ordonnancement sans re-evaluation de `SCRIPTS` part en recursion infinie a une profondeur de 1609 appels. Avec le garde-fou, les quatre ordonnancements resolvent la chaine complete jusqu'a la methode d'origine. En configuration publiee, la chaine reelle mesuree en jeu est `french_gender.rb` -> `french_updater.rb` -> `Scripts/Scene_Map.rb:103`.
+
+Les autres chaines a deux hooks ont ete verifiees saines et n'ont pas besoin du garde-fou : `pbLoadLanguage` est enveloppe par `french_translation.rb` (dans `patch/Init`) puis `french_riftdex_retranslate.rb` (dans `patch/Mods`), mais `PBIntl.rb` est dans la liste `INIT`, donc re-evalue **avant** `patch/Init`. La chaine se reconstruit proprement a chaque F12. Meme raisonnement pour `pbSetUpSystem` (`System.rb`, dans `INIT`) et pour `logError` (`ScriptLoader.rb`, dont le `def` s'execute dans le fichier meme, avant le chargement de `patch/Init`).
+
+**Limite connue restante** : apres un F12, le wrapper de `french_updater.rb` reste orphelin, parce que `patch/Init` s'execute avant la re-evaluation de `SCRIPTS` et que sa redefinition de `update` est ensuite ecrasee. Consequence : la proposition de mise a jour ne s'affiche plus jusqu'au prochain lancement complet du jeu. Ce n'est pas un crash et ca se repare tout seul au redemarrage. Deplacer ce hook vers `patch/Mods` corrigerait le point, mais cette restructuration ne peut pas etre testee sans un F12 interactif, donc elle est reportee.
+
+### Fix installateur de mise a jour : chemins absolus et encodage des scripts generes
+
+Regression reintroduite par inadvertance. Le commit `4766e10` (v1.1.34) avait corrige ce bug exact, signale par un joueur sous la forme d'une erreur `80070002`, mais le commit `ecdf429` a fait un revert complet a cause d'un crash au boot present dans le meme commit, et la partie installateur n'a jamais ete restauree.
+
+`rejuvfr_write_apply_bat` et `rejuvfr_write_apply_vbs` ecrivaient des chemins **absolus** dans les fichiers `.bat` et `.vbs` generes, encodes en UTF-8. Or `cmd.exe` lit un `.bat` dans la page de code OEM (437 ou 850) et `wscript.exe` lit un `.vbs` en ANSI (CP1252 sur un Windows francais) en l'absence de BOM UTF-16. Tout joueur dont le chemin de jeu contient un accent voyait donc le chemin corrompu et l'installation echouer.
+
+Correctif : les deux scripts sont desormais **auto-localisants** et entierement ASCII. Le `.bat` fait `cd /d "%~dp0"` et n'utilise plus que des chemins relatifs. Le `.vbs` se localise via `objFSO.GetParentFolderName(WScript.ScriptFullName)` et est ecrit avec un BOM UTF-16LE. Plus aucun chemin du joueur n'est embarque dans un fichier soumis a une page de code.
+
+Verifie de bout en bout sur un chemin reellement accentue : le `.bat` genere ne contient aucun octet non-ASCII et le `.vbs` commence bien par le BOM `fffe`.
+
+### Fix installateur : copie robocopy incomplete
+
+`robocopy` fait par defaut une copie **conditionnelle** et saute les fichiers qu'il juge identiques. Un scenario reproduit en test laissait un fichier non ecrase, donc une installation partielle melangeant deux versions du mod. Ajout de `/IS /IT` pour rendre la copie inconditionnelle. Le scenario en echec a ete rejoue apres correctif : le fichier est desormais bien ecrase.
+
+### Nouveau : rapport de diagnostic `RejuvFR_rapport.txt`
+
+Le point de blocage sur ces signalements n'etait pas technique, c'etait l'absence d'information : `errorlog.txt` donne une classe d'exception et une backtrace tronquee a 25 frames, mais rien sur la version du mod, l'etat de la traduction ou la chaine de hooks reellement installee.
+
+Nouveau fichier `patch/Init/french_crashlog.rb`. Il est place dans `patch/Init` pour se charger avant tous les autres fichiers du mod et pouvoir ainsi rapporter leurs propres echecs de chargement. Il enveloppe `logError` et ecrit un rapport lisible dans `RejuvFR_rapport.txt`, a cote de `errorlog.txt` dans le dossier de sauvegarde. Le rapport contient :
+
+* version du mod, version et plateforme du jeu, version de Ruby et du moteur, mode portable, dossiers courant et de sauvegarde ;
+* contenu de `LANGUAGES`, index de langue, genre choisi, verification de coherence ;
+* etat du catalogue de traduction : nombre de sections et d'entrees reellement chargees, ou detection explicite d'un **echec silencieux** de `loadMessageFile` (cette fonction avale toutes ses erreurs et laisse `@messages` a `nil`, ce qui etait jusqu'ici totalement invisible) ;
+* taille et date de chaque fichier du mod, et liste des scripts tiers presents dans `patch/` ;
+* la chaine de hooks vivante : pour chaque methode enveloppee, le fichier et la ligne du proprietaire courant et de chaque alias `_orig_` survivant, avec son arite ;
+* la backtrace complete, sans troncature, avec compression des repetitions (une recursion de 10081 frames tient en deux lignes).
+
+Un instantane de demarrage est egalement ecrit 15 secondes apres le lancement, meme sans erreur, pour disposer d'un etat de reference sain. Le fichier est plafonne a 1,5 Mo par rotation.
+
+L'introspection du catalogue est volontairement en **lecture seule** (`class_variable_get` / `instance_variable_get`) et n'appelle ni `getCount` ni `get`, car ces methodes declenchent `delayedLoad` et forceraient le chargement du dat de 26 Mo, ce qui modifierait le timing du jeu et risquerait de provoquer le crash meme qu'on cherche a observer.
+
+**Pour les joueurs** : en cas de crash, joindre `RejuvFR_rapport.txt` en plus de `errorlog.txt`.
+
 ## v1.1.39 (2026-08-06)
 
 ### Correction massive d'accents manquants

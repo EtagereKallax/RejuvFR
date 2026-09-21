@@ -227,11 +227,41 @@ Thread.new do
   $VERBOSE = nil
   begin
     Scene_Map.class_eval do
-      if method_defined?(:_orig_update_rejuvfr_gender_boot) ||
-         private_method_defined?(:_orig_update_rejuvfr_gender_boot)
-        remove_method(:_orig_update_rejuvfr_gender_boot) rescue nil
+      # CORRECTIF v1.1.40 - recursion infinie apres un F12 (SystemStackError).
+      #
+      # Deux fichiers du mod enveloppent Scene_Map#update : french_updater.rb
+      # (dans patch/Init) et french_gender.rb (dans patch/Mods). L'ordre de
+      # chargement est INIT -> patch/Init -> SCRIPTS -> patch/Mods. Au F12 tout
+      # est re-evalue dans la MEME VM Ruby : les alias_method survivent, les
+      # define_method sont ecrases.
+      #
+      # Consequence : quand patch/Init est re-evalue, Scene_Map#update est
+      # encore le wrapper de la session precedente (Scripts n'a pas encore ete
+      # re-evalue). L'alias capturait donc un wrapper du mod au lieu de la
+      # vraie methode, et la chaine se refermait sur elle-meme :
+      #
+      #   update -> wrapper_updater_2 -> _orig_updater (= wrapper_gender_1)
+      #          -> _orig_gender (= wrapper_updater_1) -> _orig_updater
+      #          -> wrapper_gender_1 -> ... a l'infini
+      #
+      # d'ou "SystemStackError: stack level too deep". C'est exactement la
+      # signature des 10 entrees d'errorlog.txt de la 14.0.17, et ca depend de
+      # l'ordonnancement des threads, ce qui explique le caractere intermittent.
+      #
+      # Garde-fou : on refuse de capturer une methode qui vient deja d'un
+      # fichier du mod. Dans ce cas l'alias existant pointe deja vers la vraie
+      # methode sous notre wrapper, donc on le conserve tel quel et on se
+      # contente de redefinir update. La chaine ne peut plus se refermer, quel
+      # que soit l'ordre d'execution des threads.
+      _rejuvfr_a = method_defined?(:_orig_update_rejuvfr_gender_boot) ||
+                   private_method_defined?(:_orig_update_rejuvfr_gender_boot)
+      _rejuvfr_loc = (instance_method(:update).source_location rescue nil)
+      _rejuvfr_mine = !_rejuvfr_loc.nil? &&
+                      !(_rejuvfr_loc[0].to_s =~ /french_|rejuvfr/i).nil?
+      unless _rejuvfr_a && _rejuvfr_mine
+        remove_method(:_orig_update_rejuvfr_gender_boot) rescue nil if _rejuvfr_a
+        alias_method :_orig_update_rejuvfr_gender_boot, :update
       end
-      alias_method :_orig_update_rejuvfr_gender_boot, :update
       define_method(:update) do
         _orig_update_rejuvfr_gender_boot
         if $rejuvfr_pending_gender_prompt && !@_rejuvfr_gender_prompted

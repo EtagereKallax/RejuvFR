@@ -1,12 +1,12 @@
 # RejuvFR
 
-Traduction française non-officielle de **Pokémon Rejuvenation 14.0.6**.
+Traduction française non-officielle de **Pokémon Rejuvenation 14.0.24**.
 
 ## Téléchargement
 
-Dernière version : [**RejuvFR_v1.1.39.zip**](https://github.com/bss3m/RejuvFR/releases/latest) (~9 Mo)
+Dernière version : [**RejuvFR_v1.1.40.zip**](https://github.com/bss3m/RejuvFR/releases/latest) (~9 Mo)
 
-Support **Rejuvenation 14.0.17** complet.
+Support **Rejuvenation 14.0.24** complet.
 
 ## Installation
 
@@ -27,7 +27,7 @@ Le mod vérifie discrètement si une nouvelle version est disponible au chargeme
 
 ## Compatibilité
 
-* Testé sur **Rejuvenation 14.0.6 (Windows)**.
+* Testé sur **Rejuvenation 14.0.24 (Windows)**.
 * Compatible **JoiPlay et Kirin** (Android). L'auto-updater est désactivé sur ces environnements, les mises à jour doivent être installées manuellement.
 * Incompatible avec 13.5 (format interne différent).
 * Entièrement conforme au système de mods officiel décrit dans `Modding.txt` et `Scripts/.translation.txt` du jeu : aucun fichier de base n'est modifié. Tout est dans `patch/`.
@@ -39,14 +39,19 @@ Le zip contient un dossier `patch/` avec :
 
 ```
 patch/
-├── messages_fr.dat                  (~16 Mo, table de messages française)
+├── messages_fr.dat                           (table de messages française)
 ├── Init/
-│   ├── french_translation.rb        (ajoute "Français" à LANGUAGES)
-│   └── french_updater.rb            (vérifie GitHub pour les nouvelles versions)
+│   ├── french_crashlog.rb                    (rapport de diagnostic en cas de crash)
+│   ├── french_translation.rb                 (ajoute "Français" à LANGUAGES)
+│   └── french_updater.rb                     (vérifie GitHub pour les nouvelles versions)
 └── Mods/
-    ├── french_bosstext.rb           (traduit les phrases hardcodées des boss)
-    ├── french_battle_messages.rb    (traduit les messages de champ de combat)
-    └── french_gender.rb             (choix du genre + accords automatiques)
+    ├── french_achievements_retranslate.rb    (traduit les succès)
+    ├── french_battle_messages.rb             (traduit les messages de champ de combat)
+    ├── french_bosstext.rb                    (traduit les phrases hardcodées des boss)
+    ├── french_gender.rb                      (choix du genre + accords automatiques)
+    ├── french_quest_fix.rb                   (corrige l'affichage des quêtes)
+    ├── french_riftdex_retranslate.rb         (traduit le Riftdex)
+    └── french_translation_fallback.rb        (repli et corrections de chaînes)
 ```
 
 ## Désinstallation
@@ -81,10 +86,17 @@ Les sources de traduction sont dans `src/fr/` (un JSON par carte, plus un JSON p
 
 Ouvre une issue sur ce dépôt.
 
+En cas de crash, joins **deux** fichiers, tous les deux dans ton dossier de sauvegarde :
+
+* `errorlog.txt` — le log d'erreur du jeu ;
+* `RejuvFR_rapport.txt` — le rapport du mod, qui ajoute la version installée, l'état de la traduction, la liste des fichiers du mod et la backtrace complète.
+
+Sous Windows le dossier de sauvegarde est `%USERPROFILE%` puis `Saved Games\Rejuv`. Le raccourci `Save Folder Shortcut` à la racine du jeu y mène directement.
+
 ---
 
 ## English
 
-Unofficial French translation mod for **Pokémon Rejuvenation 14.0.6**.
+Unofficial French translation mod for **Pokémon Rejuvenation 14.0.24**.
 
 Download the latest zip from the [Releases page](https://github.com/bss3m/RejuvFR/releases/latest), extract at the root of your game folder (the one with `Rejuvenation.exe`), launch the game and pick **Français** in the main menu, then select your character's gender. Save files are unaffected. Fully compliant with the official modding system (nothing overwrites base game files). The mod also ships an in-game auto-updater that pulls new releases from this repository. See [CONTRIBUTING.md](CONTRIBUTING.md) for translation contribution rules.

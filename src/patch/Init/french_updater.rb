@@ -12,7 +12,7 @@
 # Le staging dans un dossier temporaire evite les locks fichiers qui
 # empechent d'ecraser messages_fr.dat pendant l'execution.
 
-REJUVFR_VERSION = "1.1.39"
+REJUVFR_VERSION = "1.1.40"
 REJUVFR_REPO = "bss3m/RejuvFR"
 REJUVFR_API = "https://api.github.com/repos/#{REJUVFR_REPO}/releases/latest"
 REJUVFR_URL = "https://github.com/#{REJUVFR_REPO}/releases/latest"
@@ -353,46 +353,76 @@ end
 # Ce script attend que le jeu se ferme, deplace les fichiers du staging vers
 # patch/, puis se supprime. Sur Windows uniquement.
 
+# CORRECTIF v1.1.40 - chemins d'installation accentues.
+#
+# Jusqu'en v1.1.39 ce generateur incrustait des chemins ABSOLUS dans le corps
+# du .bat (cd /d "C:\Users\...", robocopy "...", start "...\Rejuvenation.exe").
+# Le fichier etait ecrit par File.write, donc en UTF-8, alors que cmd.exe
+# decode un .bat avec la page de code OEM (850/437) et wscript.exe un .vbs en
+# ANSI (CP1252 sur Windows FR). Sur un chemin contenant un accent les octets ne
+# se relisaient pas : "Telechargement" devenait "TA(c)lA(c)chargement", le bat
+# etait introuvable, l'installation echouait avec l'erreur 0x80070002 et le
+# jeu, deja ferme par exit!, ne se relancait jamais.
+#
+# Ce bug a deja ete signale par un joueur et corrige par le commit 4766e10
+# ("fix updater sur chemins accentues"), mais ce commit a ete annule en bloc
+# par ecdf429 a cause d'un crash au boot provenant de son AUTRE moitie
+# (installation synchrone des hooks). Le correctif d'encodage a disparu avec,
+# et n'avait jamais ete restaure : v1.1.39 reecrivait encore en UTF-8.
+#
+# Correctif definitif, sans rien reintroduire de la partie risquee : le .bat ne
+# contient plus AUCUN chemin absolu. Il se localise lui-meme via %~dp0 et
+# n'utilise que des chemins relatifs. Comme les constantes REJUVFR_* sont
+# toutes en ASCII pur, le corps du fichier est garanti 100 % ASCII quel que
+# soit le dossier d'installation : plus aucune page de code ne peut le casser.
 def rejuvfr_write_apply_bat(staging_dir, bat_path)
-  # Absolutiser les chemins pour ne pas dependre du CWD au moment de
-  # l'execution du bat (Ruby et le bat detache ne partagent pas le meme).
-  game_dir = File.expand_path(".")
-  staging_abs = File.expand_path(staging_dir)
-  zip_abs = File.expand_path(REJUVFR_ZIP_TMP)
-  patch_abs = File.expand_path("patch")
-  vbs_abs = File.expand_path(REJUVFR_APPLY_VBS)
+  # Chemins RELATIFS uniquement. %~dp0 = dossier du .bat, c'est-a-dire la
+  # racine du jeu (bat_path = REJUVFR_APPLY_BAT, ecrit a la racine).
+  staging_rel = staging_dir.tr("/", "\\")
+  zip_rel = REJUVFR_ZIP_TMP.tr("/", "\\")
 
   content = <<~BAT
     @echo off
     setlocal
 
-    cd /d "#{game_dir}"
+    rem Se placer dans le dossier du script lui-meme. Aucun chemin absolu
+    rem n'est incruste ici : c'est ce qui rend le bat insensible aux accents
+    rem et a la page de code de cmd.exe.
+    cd /d "%~dp0"
 
     rem Attendre que le jeu se ferme pour liberer les locks sur patch/
     timeout /t 3 /nobreak >nul 2>&1
 
-    if not exist "#{staging_abs}\\patch" goto :end
+    if not exist "#{staging_rel}\\patch" goto :end
 
-    rem Copier les fichiers du staging vers patch/ (ecrase les existants)
-    robocopy "#{staging_abs}\\patch" "#{patch_abs}" /E /R:5 /W:2 /NFL /NDL /NJH /NJS >nul 2>&1
+    rem Copier les fichiers du staging vers patch/.
+    rem /IS /IT : robocopy ne copie PAS par defaut un fichier qu'il juge
+    rem identique (meme taille et meme horodatage). Pour un installeur
+    rem c'est le mauvais defaut : la version du staging doit toujours
+    rem gagner. Un fichier saute laisse le mod dans un etat mixte,
+    rem impossible a diagnostiquer. /IS /IT rend la copie inconditionnelle.
+    robocopy "#{staging_rel}\\patch" "patch" /E /IS /IT /R:5 /W:2 /NFL /NDL /NJH /NJS >nul 2>&1
 
     rem Nettoyer le dossier de staging
-    rmdir /S /Q "#{staging_abs}" 2>nul
+    rmdir /S /Q "#{staging_rel}" 2>nul
 
     rem Supprimer le zip temporaire
-    if exist "#{zip_abs}" del /Q "#{zip_abs}" 2>nul
+    if exist "#{zip_rel}" del /Q "#{zip_rel}" 2>nul
 
     :end
     rem Relancer Rejuvenation
-    if exist "#{game_dir}\\Rejuvenation.exe" (
-      start "" "#{game_dir}\\Rejuvenation.exe"
+    if exist "Rejuvenation.exe" (
+      start "" "Rejuvenation.exe"
     )
     rem Supprimer le vbs wrapper puis se supprimer soi-meme
-    if exist "#{vbs_abs}" del /Q "#{vbs_abs}" 2>nul
+    if exist "#{REJUVFR_APPLY_VBS}" del /Q "#{REJUVFR_APPLY_VBS}" 2>nul
     del "%~f0"
   BAT
-  File.write(bat_path, content)
-  true
+  # binwrite + CRLF explicite : on ecrit les octets tels quels sans laisser la
+  # couche texte de Ruby choisir une conversion.
+  File.binwrite(bat_path, content.gsub(/\r?\n/, "\r\n"))
+  # Garde-fou : un fichier vide ou absent ferait exit! dans le vide.
+  File.exist?(bat_path) && File.size(bat_path) > 0
 rescue => e
   rejuvfr_log("Write bat failed: #{e.class}: #{e.message}")
   false
@@ -405,17 +435,29 @@ end
 # console. Compatible Windows XP a Windows 11.
 
 def rejuvfr_write_apply_vbs(bat_path, vbs_path)
-  bat_abs = File.expand_path(bat_path)
-  # WScript.Shell.Run(command, intWindowStyle, bWaitOnReturn)
-  # intWindowStyle = 0 -> fenetre cachee
-  # bWaitOnReturn = False -> ne pas attendre la fin
+  # Meme principe que pour le .bat : aucun chemin absolu incruste. Le VBS
+  # retrouve son propre dossier a l'execution via WScript.ScriptFullName, que
+  # WSH fournit deja correctement encode. Le corps du fichier reste donc ASCII
+  # pur meme si le jeu est installe dans un dossier accentue.
+  #
+  # Chr(34) plutot que des guillemets echappes : le quadruple guillemet de
+  # VBScript etait illisible et c'est la qu'on perdait la citation du chemin.
+  bat_name = File.basename(bat_path)
   content = <<~VBS
+    Set objFSO = CreateObject("Scripting.FileSystemObject")
     Set objShell = CreateObject("WScript.Shell")
-    objShell.Run """#{bat_abs}""", 0, False
+    strDir = objFSO.GetParentFolderName(WScript.ScriptFullName)
+    objShell.CurrentDirectory = strDir
+    strBat = objFSO.BuildPath(strDir, "#{bat_name}")
+    objShell.Run Chr(34) & strBat & Chr(34), 0, False
     Set objShell = Nothing
+    Set objFSO = Nothing
   VBS
-  File.write(vbs_path, content)
-  true
+  # UTF-16 LE avec BOM : format Unicode natif de Windows Script Host. Avec le
+  # BOM, WSH ne devine plus la page de code, il lit de l'Unicode. C'est la
+  # partie du commit 4766e10 qui avait ete perdue dans le revert.
+  File.binwrite(vbs_path, "\xFF\xFE".b + content.encode("UTF-16LE").b)
+  File.exist?(vbs_path) && File.size(vbs_path) > 0
 rescue => e
   rejuvfr_log("Write vbs failed: #{e.class}: #{e.message}")
   false
@@ -646,11 +688,41 @@ Thread.new do
   # entre les 2 hooks Scene_Map#update (updater + gender) creait recursion.
   begin
     Scene_Map.class_eval do
-      if method_defined?(:_orig_update_rejuvfr_updater) ||
-         private_method_defined?(:_orig_update_rejuvfr_updater)
-        remove_method(:_orig_update_rejuvfr_updater) rescue nil
+      # CORRECTIF v1.1.40 - recursion infinie apres un F12 (SystemStackError).
+      #
+      # Deux fichiers du mod enveloppent Scene_Map#update : french_updater.rb
+      # (dans patch/Init) et french_gender.rb (dans patch/Mods). L'ordre de
+      # chargement est INIT -> patch/Init -> SCRIPTS -> patch/Mods. Au F12 tout
+      # est re-evalue dans la MEME VM Ruby : les alias_method survivent, les
+      # define_method sont ecrases.
+      #
+      # Consequence : quand patch/Init est re-evalue, Scene_Map#update est
+      # encore le wrapper de la session precedente (Scripts n'a pas encore ete
+      # re-evalue). L'alias capturait donc un wrapper du mod au lieu de la
+      # vraie methode, et la chaine se refermait sur elle-meme :
+      #
+      #   update -> wrapper_updater_2 -> _orig_updater (= wrapper_gender_1)
+      #          -> _orig_gender (= wrapper_updater_1) -> _orig_updater
+      #          -> wrapper_gender_1 -> ... a l'infini
+      #
+      # d'ou "SystemStackError: stack level too deep". C'est exactement la
+      # signature des 10 entrees d'errorlog.txt de la 14.0.17, et ca depend de
+      # l'ordonnancement des threads, ce qui explique le caractere intermittent.
+      #
+      # Garde-fou : on refuse de capturer une methode qui vient deja d'un
+      # fichier du mod. Dans ce cas l'alias existant pointe deja vers la vraie
+      # methode sous notre wrapper, donc on le conserve tel quel et on se
+      # contente de redefinir update. La chaine ne peut plus se refermer, quel
+      # que soit l'ordre d'execution des threads.
+      _rejuvfr_a = method_defined?(:_orig_update_rejuvfr_updater) ||
+                   private_method_defined?(:_orig_update_rejuvfr_updater)
+      _rejuvfr_loc = (instance_method(:update).source_location rescue nil)
+      _rejuvfr_mine = !_rejuvfr_loc.nil? &&
+                      !(_rejuvfr_loc[0].to_s =~ /french_|rejuvfr/i).nil?
+      unless _rejuvfr_a && _rejuvfr_mine
+        remove_method(:_orig_update_rejuvfr_updater) rescue nil if _rejuvfr_a
+        alias_method :_orig_update_rejuvfr_updater, :update
       end
-      alias_method :_orig_update_rejuvfr_updater, :update
       define_method(:update) do
         _orig_update_rejuvfr_updater
         begin
