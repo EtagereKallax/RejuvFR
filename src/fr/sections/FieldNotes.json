@@ -1341,5 +1341,7 @@
   "Special <icon=typeNORMAL> attacks <icon=fieldUp> <c=green>x1.3</c>": "Les attaques speciales <icon=typeNORMAL> <icon=fieldUp> <c=green>x1.3</c>",
   "Steadfast <icon=fieldPlus> <c=green>boosts</c> Speed <c=green>x1.5</c>": "Impassible <icon=fieldPlus> <c=green>augmente</c> la Vitesse <c=green>x1.5</c>",
   "Telepathy <icon=fieldPlus> <c=green>boosts</c> Speed <c=green>x2</c>": "Telepathe <icon=fieldPlus> <c=green>augmente</c> la Vitesse <c=green>x2</c>",
-  "{abilitiesAnd} boost Special Attack by one stage upon switching in.": "{abilitiesAnd} augmentent l'Attaque Speciale d'un niveau a l'entree en combat."
+  "{abilitiesAnd} boost Special Attack by one stage upon switching in.": "{abilitiesAnd} augmentent l'Attaque Speciale d'un niveau a l'entree en combat.",
+  "": "",
+  "Misty Terrain overlay <c=red>can't</c> generate.": "Misty Terrain overlay <c=red>can't</c> generate."
 }
