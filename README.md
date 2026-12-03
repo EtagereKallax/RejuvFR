@@ -1,5 +1,13 @@
 # RejuvFR
 
+> **Fork de [bss3m/RejuvFR](https://github.com/bss3m/RejuvFR).** Les mises à jour automatiques du mod viennent de ce fork.
+>
+> Outils (Ruby, sans dépendance) :
+> - `ruby tools/build_messages.rb` compile `src/fr/` en `build/patch/messages_fr.dat`.
+> - `ruby tools/import_dat.rb <messages_fr.dat>` fusionne un `.dat` publié (ex. une release amont) dans `src/fr/`.
+> - `ruby tools/lignes_manquantes.rb <jeu>/Data/messages.dat build/patch/messages_fr.dat sortie.csv` liste les textes d'une version du jeu encore sans traduction.
+
+
 Traduction française non-officielle de **Pokémon Rejuvenation 14.0.24**.
 
 ## Téléchargement
