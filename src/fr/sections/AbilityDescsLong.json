@@ -335,5 +335,12 @@
   "The power of the Pokémon's ruinous sword lowers the Speed stats of all Pokémon except those possessing this Ability.": "Le pouvoir de l'épée funeste du Pokémon baisse la Vitesse de tous les Pokémon sauf ceux possédant ce talent.",
   "Berry effects are inversed and applied to the opponent.": "Les effets des Baies sont inversés et appliqués à l'adversaire.",
   "Halves the damage done by Ground-type moves to the user and its allies.": "Divise par deux les dégâts infligés par les capacités de type Sol au lanceur et à ses alliés.",
-  "Amplifies the healing effects of allies by 20%.": "Amplifie les effets de soin des alliés de 20 %."
+  "Amplifies the healing effects of allies by 20%.": "Amplifie les effets de soin des alliés de 20 %.",
+  "The Pokémon takes no damage from sandstorms and hail, and is immune to moves and Abilities involving powder.": "Le Pokémon ne subit pas les dégâts des tempêtes de sable et de la grêle, et est immunisé contre les capacités et talents à base de poudre.",
+  "Boosts the power of the Pokémon's contact moves by 30%.": "Augmente de 30 % la puissance des capacités de contact du Pokémon.",
+  "Boosts the power of the Pokémon's slicing moves by 50%.": "Augmente de 50 % la puissance des capacités tranchantes du Pokémon.",
+  "Halves damage taken from contact moves.": "Divise par deux les dégâts des capacités de contact.",
+  "Hex is automatically used every turn, dealing damage in 3 turns.": "Châtiment est utilisé automatiquement à chaque tour et inflige ses dégâts 3 tours plus tard.",
+  "After the Pokémon uses a sound-based move, it summons a rime acting as Aurora Veil. The user's allies are immune to its sound-based moves.": "Après une capacité sonore, le Pokémon invoque un givre qui agit comme Voile Aurore. Les alliés du lanceur sont immunisés contre ses capacités sonores.",
+  "This Pokémon passes stat boosts incurred by itself to its partner Pokémon.": "Ce Pokémon transmet ses propres hausses de stats à son Pokémon partenaire."
 }

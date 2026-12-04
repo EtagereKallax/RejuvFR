@@ -1988,5 +1988,20 @@
   "891": "Le lanceur frappe la cible de toute sa puissance. La cible est confuse si l'attaque touche.",
   "944": "Des billets pour le concert d'Amber ! Et des places VIP en plus !",
   "950": "Le lanceur disperse de curieuses feuilles qui poursuivent la cible. Cette attaque ne rate jamais.",
-  "1051": "Un pass permettant de voyager gratuitement en train dans GDC. Apparemment valable pour les bus aussi."
+  "1051": "Un pass permettant de voyager gratuitement en train dans GDC. Apparemment valable pour les bus aussi.",
+  "When the holder summons harsh sunlight with its moves or Ability, the duration is extended by 3 turns.": "Quand le porteur déclenche un soleil intense avec ses capacités ou son talent, la durée est prolongée de 3 tours.",
+  "When the holder summons rain with its moves or Ability, the duration is extended by 3 turns.": "Quand le porteur déclenche la pluie avec ses capacités ou son talent, la durée est prolongée de 3 tours.",
+  "When the holder summons a sandstorm with its moves or Ability, the duration is extended by 3 turns.": "Quand le porteur déclenche une tempête de sable avec ses capacités ou son talent, la durée est prolongée de 3 tours.",
+  "When the holder summons snow or hail with its moves or Ability, the duration is extended by 3 turns.": "Quand le porteur déclenche la neige ou la grêle avec ses capacités ou son talent, la durée est prolongée de 3 tours.",
+  "Dedenne's Physical attacks use its Speed stat rather than Attack stat.": "Les attaques physiques de Dedenne utilisent sa Vitesse au lieu de son Attaque.",
+  "Gains Dark-type STAB and resistances. Normal-type moves become Electric-type moves and deal 20% more damage.": "Gagne le STAB et les résistances du type Ténèbres. Les capacités de type Normal deviennent de type Électrik et infligent 20 % de dégâts en plus.",
+  "Unovan Samurott gains Fighting-type STAB and resistances. Slicing moves always result in critical hit.": "Clamiral d'Unys gagne le STAB et les résistances du type Combat. Les capacités tranchantes infligent toujours un coup critique.",
+  "The target's Defense stat is halved when Kantonian Electrode is attacking. Non-Attack and Speed stats are also boosted by 10% of Speed.": "La Défense de la cible est divisée par deux quand Électrode de Kanto attaque. Ses stats autres que l'Attaque et la Vitesse sont aussi augmentées de 10 % de sa Vitesse.",
+  "Draining effects and Sp. Def boosted by 30%. Spotlight applied to Partner on entry.": "Effets de drainage et Défense Spéciale augmentés de 30 %. Projecteur est appliqué au partenaire à l'entrée.",
+  "Extremely nutritious milk. It restores the HP of one Pokémon by 130 points and restores 10 PP to a selected move.": "Un lait très nutritif. Il restaure 130 PV à un Pokémon et 10 PP à une capacité choisie.",
+  "A large, glowing gem to be held by Dialga. It boosts its Dragon and Steel moves and allows it to change form.": "Une grosse gemme brillante à faire tenir à Dialga. Elle augmente la puissance de ses capacités Dragon et Acier et lui permet de changer de forme.",
+  "A large, glowing orb to be held by Palkia. It boosts its Dragon and Water moves and allows it to change form.": "Un gros orbe brillant à faire tenir à Palkia. Il augmente la puissance de ses capacités Dragon et Eau et lui permet de changer de forme.",
+  "A large, glowing gem to be held by Giratina. It boosts its Dragon and Ghost moves and allows it to change form.": "Une grosse gemme brillante à faire tenir à Giratina. Elle augmente la puissance de ses capacités Dragon et Spectre et lui permet de changer de forme.",
+  "Fire moves become spread moves, all moves scale in BP based on how much total HP Entei has.": "Les capacités Feu touchent toutes les cibles, et la puissance de toutes les capacités dépend des PV restants d'Entei.",
+  "Holder's and any possible partners' moves act as if Rain and Electric Terrain are present.": "Les capacités du porteur et de ses éventuels partenaires agissent comme si la Pluie et le Champ Électrifié étaient actifs."
 }

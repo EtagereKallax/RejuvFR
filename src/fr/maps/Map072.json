@@ -624,5 +624,11 @@
   "ELDEST: Fair enough I suppose...": "ELDEST: Fair enough I suppose...",
   "I tried catching up to you but I'm pretty sure that fall broke everything in me...": "I tried catching up to you but I'm pretty sure that fall broke everything in me...",
   "KREISS: We shall see then?": "KREISS: We shall see then?",
-  "BRAIXEN: Wow it is a party in here! But of course we have room for one more~!": "BRAIXEN: Wow it is a party in here! But of course we have room for one more~!"
+  "BRAIXEN: Wow it is a party in here! But of course we have room for one more~!": "BRAIXEN: Wow it is a party in here! But of course we have room for one more~!",
+  "I had not wished to intervene, but my hand has been forced.": "Je n'aurais pas souhaité intervenir, mais on m'y force.",
+  "ADMIN: Allow me to enlighten you.": "ADMIN: Laisse-moi t'éclairer.",
+  "Destroy the terminal?": "Détruire le terminal ?",
+  "So, I want to ask you, \\PN. Why did you destroy the terminal?": "Alors je veux te demander, \\PN. Pourquoi as-tu détruit le terminal ?",
+  "KREISS: Good news, and bad news.": "KREISS: Bonne nouvelle, et mauvaise nouvelle.",
+  "\\ch[1,9,Lilith,Enbie,Violet,Jacob,Emil,Rudra,Beryth,Mint,Nothing]": "\\ch[1,9,Lilith,Enbie,Violet,Jacob,Emil,Rudra,Beryth,Mint,Rien]"
 }

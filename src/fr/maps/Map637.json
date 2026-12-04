@@ -932,5 +932,10 @@
   "Hey, isn't life just full of never-ending\\c[6] hope?": "Hé, la vie n'est-elle pas remplie d'un\\c[6] espoir sans fin ?",
   "Fairy type attacks also gain the property of dealing pure neutral damage. Between that, and Latios' Soul Dew weakening Ghost and Dark-type attacks you'll struggle to hit Latios for super-effective damage.": "Les attaques de type Fée gagnent aussi la propriété d'infliger des dégâts purement neutres. Entre ça et la Rosée Âme de Latios qui affaiblit les attaques de type Spectre et Ténèbres, tu auras du mal à toucher Latios avec des dégâts super efficaces.",
   "\\c[10]Maybe take some time to think out in the rain. It could be all the difference.": "\\c[10]Prends peut-être le temps de réfléchir sous la pluie. Ça pourrait tout changer.",
-  "\\sh\\c[7]MELIA: Damien!": "\\sh\\c[7]MELIA: Damien !"
+  "\\sh\\c[7]MELIA: Damien!": "\\sh\\c[7]MELIA: Damien !",
+  "MELIA: Cera, don't!": "MELIA: Cera, ne le fais pas !",
+  "There's no point in doing that, you know? I already found out who you actually are.": "Ça ne sert à rien, tu sais ? J'ai déjà découvert qui tu es vraiment.",
+  "This is awkward for me now.": "C'est gênant pour moi, maintenant.",
+  "So, what would you like to know?\\ch[2,4,Damien,Deux Finalis,Suggestions,Nothing]": "Alors, qu'est-ce que tu veux savoir ?\\ch[2,4,Damien,Deux Finalis,Suggestions,Rien]",
+  "AELITA: So what'll it be?\\ch[2,4,Damien,Deux Finalis,Suggestions,Nothing]": "AELITA: Alors, ce sera quoi ?\\ch[2,4,Damien,Deux Finalis,Suggestions,Rien]"
 }

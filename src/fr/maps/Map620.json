@@ -258,5 +258,10 @@
   "[Choose which button?]\\|": "[Choisir quel bouton ?]\\|",
   "\\ch[1,8,About Percival, Truth behind Team Xen?, Purpose of this tape?, Your role in Team Xen?, Time Capsules?,Done for now]": "\\ch[1,8,à propos de Percival, Vérité derrière la Team Xen ?, But de cette cassette ?, Votre rôle dans la Team Xen ?, Capsules Temporelles ?,Termine pour l'instant]",
   "PERCIVAL: So, you wish to know more about me?": "PERCIVAL : Ainsi, vous souhaitez en savoir plus sur moi ?",
-  "Locked, but there seems to be a panel next to the door.": "Verrouillée, mais il semble y avoir un panneau à côté de la porte."
+  "Locked, but there seems to be a panel next to the door.": "Verrouillée, mais il semble y avoir un panneau à côté de la porte.",
+  "WILBUR: Now you're THROUGH!": "WILBUR : Maintenant t'es FINI(E) !",
+  "There's a tape sticking out of the slot. It has \"Time Capsule 02\" written on it.": "Une cassette depasse de la fente. Il y a marque \"Capsule Temporelle 02\" dessus.",
+  "[Choose which button?]": "[Choisir quel bouton ?]",
+  "GRUNT: We got something new in stock now that might grab your interest!": "SBIRE: On a un nouvel article en stock qui pourrait t'intéresser !",
+  "We just got something new in stock now that might grab your interest too!": "On vient de recevoir un nouvel article qui pourrait t'intéresser aussi !"
 }

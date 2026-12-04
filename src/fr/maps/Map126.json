@@ -278,5 +278,8 @@
   "<ac>Someone...": "<ac>Que quelqu'un...",
   "<ac>Please...": "<ac>Je vous en prie...",
   "<ac>SAVE US!": "<ac>SAUVEZ-NOUS !",
-  "<ac>NIM:\\ts[1]You can't have them!": "<ac>NIM:\\ts[1]Tu ne les auras pas !"
+  "<ac>NIM:\\ts[1]You can't have them!": "<ac>NIM:\\ts[1]Tu ne les auras pas !",
+  "Well, the more the merrier, right?": "Plus on est de fous, plus on rit, non ?",
+  "Fight with?": "Se battre avec ?",
+  "<ac>NIM: \\ts[1]You can't have them!": "<ac>NIM:\\ts[1]Tu ne les auras pas !"
 }
