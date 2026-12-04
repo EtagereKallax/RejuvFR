@@ -19,7 +19,10 @@ Thread.new do
   $VERBOSE = nil
   begin
     # F12-safe : on retire l'ancien alias avant de reenvelopper la version courante.
+    mine = __FILE__
+    ours = ->(m) { m.source_location&.first == mine }  # deja enveloppee : ne pas reenvelopper
     Kernel.singleton_class.class_eval do
+      next if ours.(Kernel.method(:pbMessageDisplay))
       remove_method(:_orig_pbMessageDisplay_frhc) rescue nil
       alias_method :_orig_pbMessageDisplay_frhc, :pbMessageDisplay
       define_method(:pbMessageDisplay) do |mw, message, *args, **kw, &blk|
@@ -28,6 +31,7 @@ Thread.new do
     end
 
     Object.class_eval do
+      next if ours.(Object.instance_method(:pbDrawTextPositions))
       remove_method(:_orig_pbDrawTextPositions_frhc) rescue nil
       alias_method :_orig_pbDrawTextPositions_frhc, :pbDrawTextPositions
       define_method(:pbDrawTextPositions) do |bitmap, textpos|
@@ -39,6 +43,7 @@ Thread.new do
 
     PokeBattle_Scene.class_eval do
       [:pbDisplayMessage, :pbDisplayPausedMessage].each do |m|
+        next if ours.(instance_method(m))
         orig = :"_orig_#{m}_frhc"
         remove_method(orig) rescue nil
         alias_method orig, m
