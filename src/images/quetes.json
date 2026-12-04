@@ -1,0 +1,178 @@
+{
+ "Quest#01.png": {
+  "titre": "POKÉMON VOLÉ !",
+  "corps": "Je me promenais avec mon Étourmi près de la Jetée Oceana quand un type m'a soudain volé mon Étourmi !\nPar pitié, que quelqu'un me le ramène ! Je n'ai pas d'autre Pokémon pour le faire moi-même."
+ },
+ "Quest#02.png": {
+  "titre": "MÈRE DISPARUE",
+  "corps": "Bonjour, ici Sasha du Salon Pétale. Récemment, ma mère, Rosa, est partie pour un rendez-vous coiffure, mais... Elle n'est toujours pas revenue, et ça fait plusieurs jours... Je vous le demande du fond du cœur ! Aidez-moi !",
+  "autres": [
+   {
+    "box": [
+     136,
+     338,
+     218,
+     357
+    ],
+    "fr": "Coupe",
+    "align": "center",
+    "cap": 12,
+    "y": 340,
+    "ombre": [
+     30,
+     35,
+     45
+    ],
+    "dilate": 7
+   }
+  ]
+ },
+ "Quest#03.png": {
+  "titre": "LA BIBLIOTHÈQUE CACHÉE",
+  "corps": "La légende dit qu'une bibliothèque secrète se cache quelque part sous Gearen Est.\n\nJe cherche quelqu'un qui voudrait m'aider à trouver ce lieu ancien et fascinant !"
+ },
+ "Quest#04.png": {
+  "titre": "LETTRE D'AMOUR",
+  "corps": "Je pars bientôt, et j'ai une affaire à régler pour laquelle j'aurais peut-être besoin d'aide."
+ },
+ "Quest#05.png": {
+  "titre": "POKÉMON DANGEREUX",
+  "corps": "J'attendais l'arrivée de mon bateau quand un étrange groupe de Pokémon est apparu et s'est mis à m'attaquer !\nCes Pokémon étaient très forts ! Que quelqu'un s'en occupe, s'il vous plaît !"
+ },
+ "Quest#06.png": {
+  "titre": "DEMANDE DE COMBAT !",
+  "corps": "Bonjour ! Je cherche un dresseur pour m'entraîner. J'ai besoin de vous ! Dresseurs sérieux uniquement.\n\nNe me ménagez pas. Je serai sur le toit de l'Hôtel Chrisola."
+ },
+ "Quest#07.png": {
+  "titre": "MUSIQUE INSUPPORTABLE !",
+  "corps": "Une musique bizarre et très forte monte la nuit du sous-sol de notre hôtel. Elle dérange nos clients et nos visiteurs ! Venez me voir à la réception de l'Hôtel Chrisola pour en savoir plus.",
+  "client": "Hôtel Chrisola"
+ },
+ "Quest#08.png": {
+  "titre": "LA BIBLIOTHÈQUE CACHÉE 2",
+  "corps": "Je crois savoir où se trouve la Bibliothèque Cachée ! J'ai besoin de quelqu'un pour m'aider.\n\nC'est la dernière ligne droite !"
+ },
+ "Quest#09.png": {
+  "titre": "CARGAISON VOLÉE",
+  "corps": "Des voyous ont volé notre cargaison et essaient de s'enfuir avec !\n\nRattrapez-les, s'il vous plaît !"
+ },
+ "Quest#10.png": {
+  "titre": "UNE PRIME ?",
+  "corps": "Je ne suis pas dresseuse, mais il y a un Pokémon trop mignon sur la Route 2 que je veux ! Vous pourriez me l'attraper ?\n\nJe vous attendrai à l'Arène de Sheridan !"
+ },
+ "Quest#11.png": {
+  "titre": "VA CHERCHER UN OBJET",
+  "corps": "Un objet est en vente sur la Route 2, mais je ne peux pas y aller. Quelqu'un pourrait-il aller me le chercher ?\n\nMerci. :)"
+ },
+ "Quest#12.png": {
+  "titre": "DEMANDE DE COMBAT 2",
+  "corps": "Je cherche un autre dresseur pour m'entraîner. C'est très important pour moi. Dresseurs sérieux uniquement !\nJe serai devant l'Auberge Cerisier, la nuit."
+ },
+ "Quest#13.png": {
+  "titre": "SECRET DES ÉCLATS NOIRS",
+  "corps": "Nous menons des recherches sur les Éclats Noirs au Site de Fouilles de Terajuma. Si vous êtes un dresseur prêt à en apprendre plus sur les Éclats Noirs, venez nous rejoindre !"
+ },
+ "Quest#14.png": {
+  "titre": "PHÉNOMÈNE ANORMAL",
+  "corps": "Je suis scientifique à l'Institut Météo, sur le Mont Terajuma. Ces derniers temps, un phénomène étrange perturbe nos radars ! Aidez-nous à enquêter sur ces problèmes, s'il vous plaît !",
+  "client": "Institut\nMétéo"
+ },
+ "Quest#15.png": {
+  "titre": "BÂTIR DES PONTS",
+  "corps": "Je dirige une entreprise qui a construit des ponts dans toute la Jungle de Terajuma. Depuis peu, mes ouvriers (des Pokémon) refusent de travailler ! Pourriez-vous les remettre au travail ?"
+ },
+ "Quest#16.png": {
+  "titre": "INDIVIDU SUSPECT !",
+  "corps": "Un individu mystérieux traîne sur l'Île Helojak depuis le départ de la Team Xen.\n\nAllez y jeter un œil, s'il vous plaît. :)"
+ },
+ "Quest#17.png": {
+  "titre": "DEMANDE DE COMBAT 3",
+  "corps": "Je cherche un dresseur sérieux de Terajuma pour m'entraîner. C'est vraiment important, alors je le répète : dresseurs sérieux uniquement !"
+ },
+ "Quest#18.png": {
+  "titre": "L'ÉNIGME DES PHARES",
+  "corps": "Les phares autour de Terajuma sont éteints depuis un moment. J'ai besoin de quelqu'un pour enquêter.\n\nMerci !",
+  "client": "QG des Rangers",
+  "seuil": 215,
+  "ombre": [
+   70,
+   105,
+   140
+  ]
+ },
+ "Quest#19.png": {
+  "titre": "C'EST L'HEURE DU QUIZ !",
+  "corps": "J'ai préparé un quiz pour tous ceux qui veulent le passer !\nSi vous, ou quelqu'un que vous connaissez, voulez répondre à mon quiz, venez chez moi à Kristiline.",
+  "client": "Maître du Quiz !",
+  "seuil": 215,
+  "ombre": [
+   70,
+   105,
+   140
+  ]
+ },
+ "QuestNEO1.png": {
+  "titre": "L'ÉNIGME DES POKÉ BALLS",
+  "corps": "Les gérants de l'Emporium Poké Ball semblent subir d'étranges pénuries. Je cherche un dresseur honnête qui irait voir s'il peut les aider."
+ },
+ "QuestNEO2.png": {
+  "titre": "RESTAURATION DE LA FORÊT",
+  "corps": "La Forêt de Goldenwood dépérit depuis l'attaque de la Team Xen. J'en profite pour lui rendre son aspect d'origine... Voire mieux encore.\nÇa demandera beaucoup de travail. Mais ça en vaut la peine."
+ },
+ "QuestNEO3.png": {
+  "titre": "OPPORTUNITÉS AU CENTRE COMMERCIAL",
+  "corps": "Deux locaux sont à louer au nouveau Centre Commercial Everglade. Pour l'instant, l'un d'eux semble déjà réservé par une employée du Laboratoire de Gearen, Witch. Vous pourriez régler ça avec elle ? Allez, salut."
+ },
+ "QuestNEO4.png": {
+  "titre": "Récupération de l'Épave",
+  "corps": "L'épave du S.S. Oceana repose toujours au fond de la mer, et nous craignons qu'elle nuise à l'écosystème marin si elle y reste. Il nous faut un dresseur capable d'utiliser Plongée pour régler ce problème !"
+ },
+ "QuestSashila1.png": {
+  "titre": "LA LÉGENDE DU VIDE",
+  "corps": "J'étudie les origines et les mystères du Gouffre du Néant. Il me faut juste quelqu'un prêt à enquêter, faire des repérages et des recherches avec moi !"
+ },
+ "QuestSashila2.png": {
+  "titre": "LES MALFRATS DU PAYS ARIDE",
+  "corps": "Une bande de voleurs s'est retranchée au Fort Rystrine. Occupez-vous d'eux, c'est tout."
+ },
+ "QuestSashila3.png": {
+  "titre": "MA SŒUR EST TOMBÉE !",
+  "corps": "Ma sœur et moi, on jouait dans le désert alors que maman l'avait interdit. On est allés trop loin et une violente tempête de sable s'est levée... En cherchant un abri... ma sœur est tombée dans un grand trou, et maintenant elle a disparu !",
+  "autres": [
+   {
+    "box": [
+     120,
+     338,
+     232,
+     357
+    ],
+    "fr": "Blizzarite",
+    "align": "center",
+    "cap": 12,
+    "y": 340,
+    "ombre": [
+     30,
+     35,
+     45
+    ],
+    "dilate": 7
+   }
+  ]
+ },
+ "QuestSashila4.png": {
+  "titre": "IL ME FAUT PROGRESSER !",
+  "corps": "J'ai voyagé partout, sans jamais trouver de dresseur à ma hauteur. Du moins, pas depuis... cette fois-là.\nJ'ai désespérément besoin de devenir plus fort. Que quelqu'un m'affronte, je vous en prie."
+ },
+ "QuestWG1.png": {
+  "titre": "PROBLÈMES DE GÉNÉRATEUR",
+  "corps": "J'ai grand besoin d'un dresseur compétent pour régler un phénomène récent qui pourrait signer la fin de Gearen Ouest. Je ne peux pas en dire plus. Acceptez et je vous donnerai les détails !"
+ },
+ "QuestWG2.png": {
+  "titre": "GARDE DE MAISON",
+  "corps": "Je dois quitter la ville quelques heures et il me faut quelqu'un pour surveiller la maison de Saki Blakeory. Simple, non ? J'ai beaucoup d'argent, alors attendez-vous à être bien payé."
+ },
+ "QuestWG3.png": {
+  "titre": "LA BIBLIOTHÈQUE CACHÉE 3",
+  "corps": "Fichier audio joint."
+ }
+}

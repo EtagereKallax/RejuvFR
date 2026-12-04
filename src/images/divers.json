@@ -1,0 +1,382 @@
+{
+ "Difficulty_1.png": [
+  {
+   "box": [
+    10,
+    14,
+    502,
+    52
+   ],
+   "fr": "CHOISIS TON MODE DE DIFFICULTÉ.",
+   "y": 23,
+   "cap": 22,
+   "seuil": 200,
+   "align": "center",
+   "cx": 256,
+   "dilate": 7
+  },
+  {
+   "box": [
+    120,
+    128,
+    392,
+    168
+   ],
+   "fr": "MODE HISTOIRE",
+   "dark": true,
+   "seuil": 45,
+   "align": "center",
+   "cx": 256,
+   "dilate": 5
+  },
+  {
+   "box": [
+    110,
+    243,
+    402,
+    282
+   ],
+   "fr": "MODE CLASSIQUE",
+   "dark": true,
+   "seuil": 40,
+   "align": "center",
+   "cx": 256,
+   "dilate": 5
+  }
+ ],
+ "Difficulty_2.png": [
+  {
+   "box": [
+    10,
+    14,
+    502,
+    52
+   ],
+   "fr": "CHOISIS TON MODE DE DIFFICULTÉ.",
+   "y": 23,
+   "cap": 22,
+   "seuil": 200,
+   "align": "center",
+   "cx": 256,
+   "dilate": 7
+  },
+  {
+   "box": [
+    110,
+    88,
+    402,
+    128
+   ],
+   "fr": "MODE HISTOIRE",
+   "y": 94,
+   "cap": 31,
+   "seuil": 165,
+   "align": "center",
+   "cx": 256,
+   "dilate": 9
+  },
+  {
+   "box": [
+    30,
+    131,
+    482,
+    198
+   ],
+   "fr": null,
+   "seuil": 150,
+   "dilate": 7
+  },
+  {
+   "box": [
+    30,
+    0,
+    482,
+    0
+   ],
+   "efface": false,
+   "fr": "Pour ceux qui veulent profiter de l'histoire sans trop de défi.",
+   "y": 138,
+   "cap": 11,
+   "couleur": [
+    226,
+    231,
+    242
+   ],
+   "align": "center",
+   "cx": 256,
+   "font": "Inter-Bold",
+   "squeeze": 0.9
+  },
+  {
+   "box": [
+    30,
+    0,
+    482,
+    0
+   ],
+   "efface": false,
+   "fr": "Les équipes seront plus faciles à vaincre,",
+   "y": 162,
+   "cap": 11,
+   "couleur": [
+    188,
+    237,
+    136
+   ],
+   "align": "center",
+   "cx": 256,
+   "font": "Inter-Bold",
+   "squeeze": 0.9
+  },
+  {
+   "box": [
+    30,
+    0,
+    482,
+    0
+   ],
+   "efface": false,
+   "fr": "et l'impact des Effets de Terrain est réduit de moitié.",
+   "y": 185,
+   "cap": 11,
+   "couleur": [
+    188,
+    237,
+    136
+   ],
+   "align": "center",
+   "cx": 256,
+   "font": "Inter-Bold",
+   "squeeze": 0.9
+  },
+  {
+   "box": [
+    110,
+    243,
+    402,
+    282
+   ],
+   "fr": "MODE CLASSIQUE",
+   "dark": true,
+   "seuil": 40,
+   "align": "center",
+   "cx": 256,
+   "dilate": 5
+  }
+ ],
+ "Difficulty_3.png": [
+  {
+   "box": [
+    10,
+    14,
+    502,
+    52
+   ],
+   "fr": "CHOISIS TON MODE DE DIFFICULTÉ.",
+   "y": 23,
+   "cap": 22,
+   "seuil": 200,
+   "align": "center",
+   "cx": 256,
+   "dilate": 7
+  },
+  {
+   "box": [
+    120,
+    128,
+    392,
+    168
+   ],
+   "fr": "MODE HISTOIRE",
+   "dark": true,
+   "seuil": 45,
+   "align": "center",
+   "cx": 256,
+   "dilate": 5
+  },
+  {
+   "box": [
+    100,
+    221,
+    412,
+    262
+   ],
+   "fr": "MODE CLASSIQUE",
+   "y": 227,
+   "cap": 31,
+   "seuil": 165,
+   "align": "center",
+   "cx": 256,
+   "dilate": 9
+  },
+  {
+   "box": [
+    30,
+    266,
+    482,
+    315
+   ],
+   "fr": null,
+   "seuil": 150,
+   "dilate": 7
+  },
+  {
+   "box": [
+    30,
+    0,
+    482,
+    0
+   ],
+   "efface": false,
+   "fr": "L'expérience Rejuvenation d'origine !",
+   "y": 274,
+   "cap": 11,
+   "couleur": [
+    248,
+    215,
+    201
+   ],
+   "align": "center",
+   "cx": 256,
+   "font": "Inter-Bold",
+   "squeeze": 0.9
+  },
+  {
+   "box": [
+    30,
+    0,
+    482,
+    0
+   ],
+   "efface": false,
+   "fr": "Équipes et Effets de Terrain à pleine puissance.",
+   "y": 298,
+   "cap": 11,
+   "couleur": [
+    135,
+    230,
+    228
+   ],
+   "align": "center",
+   "cx": 256,
+   "font": "Inter-Bold",
+   "squeeze": 0.9
+  }
+ ],
+ "QuestLegend.png": [
+  {
+   "box": [
+    36,
+    34,
+    484,
+    64
+   ],
+   "fr": "LÉGENDE DES QUÊTES",
+   "y": 39,
+   "cap": 21,
+   "seuil": 120,
+   "dilate": 7,
+   "couleur": [
+    255,
+    187,
+    88
+   ]
+  },
+  {
+   "box": [
+    34,
+    128,
+    484,
+    182
+   ],
+   "fr": null,
+   "seuil": 120,
+   "dilate": 7
+  },
+  {
+   "box": [
+    37,
+    0,
+    484,
+    0
+   ],
+   "efface": false,
+   "fr": "MINUTÉE",
+   "y": 134,
+   "cap": 15,
+   "couleur": [
+    255,
+    187,
+    88
+   ]
+  },
+  {
+   "box": [
+    37,
+    0,
+    484,
+    0
+   ],
+   "efface": false,
+   "fr": ": Les quêtes peuvent expirer au bout d'un certain temps. Faites-les vite !",
+   "y": 134,
+   "cap": 15,
+   "couleur": [
+    255,
+    255,
+    255
+   ],
+   "lignes": true,
+   "interligne": 27,
+   "retrait": 80
+  },
+  {
+   "box": [
+    34,
+    236,
+    484,
+    318
+   ],
+   "fr": null,
+   "seuil": 120,
+   "dilate": 7
+  },
+  {
+   "box": [
+    37,
+    0,
+    484,
+    0
+   ],
+   "efface": false,
+   "fr": "PLUSIEURS VOIES",
+   "y": 242,
+   "cap": 15,
+   "couleur": [
+    255,
+    187,
+    88
+   ]
+  },
+  {
+   "box": [
+    37,
+    0,
+    484,
+    0
+   ],
+   "efface": false,
+   "fr": ": La quête peut prendre une autre direction selon vos choix. Les récompenses peuvent aussi varier.",
+   "y": 242,
+   "cap": 15,
+   "couleur": [
+    255,
+    255,
+    255
+   ],
+   "lignes": true,
+   "interligne": 27,
+   "retrait": 149
+  }
+ ]
+}

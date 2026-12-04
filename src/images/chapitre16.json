@@ -1,0 +1,274 @@
+{
+ "_feuille": "Chapter16_0",
+ "_tuile": [
+  512,
+  384,
+  3
+ ],
+ "tuiles": {
+  "2": [
+   {
+    "box": [
+     40,
+     48,
+     430,
+     98
+    ],
+    "fr": "CHAPITRE 16 | PARTIE 1",
+    "angle": -7,
+    "cap": 27
+   },
+   {
+    "box": [
+     262,
+     308,
+     510,
+     348
+    ],
+    "fr": "FIN DE L'ACTE 2",
+    "angle": -7,
+    "align": "right",
+    "dark": true,
+    "seuil": 95,
+    "cap": 24,
+    "dilate": 9
+   },
+   {
+    "box": [
+     200,
+     355,
+     508,
+     392
+    ],
+    "fr": "ENTRE LE CIEL",
+    "angle": -7,
+    "align": "right",
+    "cap": 24
+   },
+   {
+    "box": [
+     200,
+     393,
+     508,
+     426
+    ],
+    "fr": "ET L'ENFER",
+    "angle": -7,
+    "align": "right",
+    "cap": 22
+   }
+  ],
+  "3": [
+   {
+    "box": [
+     40,
+     48,
+     430,
+     98
+    ],
+    "fr": "CHAPITRE 16 | PARTIE 2",
+    "angle": -7,
+    "cap": 27
+   },
+   {
+    "box": [
+     262,
+     308,
+     510,
+     348
+    ],
+    "fr": "FIN DE L'ACTE 2",
+    "angle": -7,
+    "align": "right",
+    "dark": true,
+    "seuil": 95,
+    "cap": 24,
+    "dilate": 9
+   },
+   {
+    "box": [
+     170,
+     360,
+     510,
+     412
+    ],
+    "fr": "TOUT CELA EN VAIN",
+    "angle": -7,
+    "align": "right",
+    "cap": 30
+   }
+  ],
+  "4": [
+   {
+    "box": [
+     40,
+     48,
+     430,
+     98
+    ],
+    "fr": "CHAPITRE 16 | PARTIE 3",
+    "angle": -7,
+    "cap": 27
+   },
+   {
+    "box": [
+     262,
+     308,
+     510,
+     348
+    ],
+    "fr": "FIN DE L'ACTE 2",
+    "angle": -7,
+    "align": "right",
+    "dark": true,
+    "seuil": 95,
+    "cap": 24,
+    "dilate": 9
+   },
+   {
+    "box": [
+     170,
+     360,
+     510,
+     412
+    ],
+    "fr": "COUP FINAL",
+    "angle": -7,
+    "align": "right",
+    "cap": 30
+   }
+  ],
+  "5": [
+   {
+    "box": [
+     40,
+     48,
+     430,
+     98
+    ],
+    "fr": "CHAPITRE 16 | PARTIE 1",
+    "angle": -7,
+    "cap": 27
+   },
+   {
+    "box": [
+     262,
+     308,
+     510,
+     348
+    ],
+    "fr": "FIN DE L'ACTE 2",
+    "angle": -7,
+    "align": "right",
+    "dark": true,
+    "seuil": 95,
+    "cap": 24,
+    "dilate": 9
+   },
+   {
+    "box": [
+     200,
+     355,
+     508,
+     392
+    ],
+    "fr": "PAR-DELÀ LE CIEL",
+    "angle": -7,
+    "align": "right",
+    "cap": 24
+   },
+   {
+    "box": [
+     200,
+     393,
+     508,
+     426
+    ],
+    "fr": "ET L'ENFER",
+    "angle": -7,
+    "align": "right",
+    "cap": 22
+   }
+  ],
+  "6": [
+   {
+    "box": [
+     40,
+     48,
+     430,
+     98
+    ],
+    "fr": "CHAPITRE 16 | PARTIE 2",
+    "angle": -7,
+    "cap": 27
+   },
+   {
+    "box": [
+     262,
+     308,
+     510,
+     348
+    ],
+    "fr": "FIN DE L'ACTE 2",
+    "angle": -7,
+    "align": "right",
+    "dark": true,
+    "seuil": 95,
+    "cap": 24,
+    "dilate": 9
+   },
+   {
+    "box": [
+     170,
+     360,
+     510,
+     412
+    ],
+    "fr": "CORRUPTION DU NOYAU",
+    "angle": -7,
+    "align": "right",
+    "cap": 30
+   }
+  ],
+  "7": [
+   {
+    "box": [
+     40,
+     48,
+     430,
+     98
+    ],
+    "fr": "CHAPITRE 16 | PARTIE 3",
+    "angle": -7,
+    "cap": 27
+   },
+   {
+    "box": [
+     262,
+     308,
+     510,
+     348
+    ],
+    "fr": "FIN DE L'ACTE 2",
+    "angle": -7,
+    "align": "right",
+    "dark": true,
+    "seuil": 95,
+    "cap": 24,
+    "dilate": 9
+   },
+   {
+    "box": [
+     170,
+     360,
+     510,
+     412
+    ],
+    "fr": "BANQUET FINAL",
+    "angle": -7,
+    "align": "right",
+    "cap": 30
+   }
+  ]
+ }
+}
