@@ -28,3 +28,31 @@ def refait(src, dst, en, fr, fonte):
 if __name__ == "__main__":
     for nom, (en, fr, fonte) in TABLE.items():
         refait(os.path.join(sys.argv[1], nom), os.path.join(sys.argv[2], nom), en, fr, fonte); print(nom)
+
+def remplace(src, dst, box, fr, fonte, remplissage, contour, epaisseur=2):
+    """Texte à liseré sur fond transparent : vide la boîte puis redessine, même hauteur, centré."""
+    im = Image.open(src).convert("RGBA"); a = np.array(im)
+    x0, y0, x1, y1 = box
+    sub = a[y0:y1, x0:x1, 3] > 0; ys, xs = np.nonzero(sub)
+    h = ys.max() - ys.min() + 1; cy = y0 + (ys.min() + ys.max()) / 2; cx = x0 + (xs.min() + xs.max()) / 2
+    a[y0:y1, x0:x1, 3] = 0; im = Image.fromarray(a)
+    taille = 10
+    while (lambda b: b[3] - b[1])(ImageFont.truetype(fonte, taille + 1).getbbox("Ay")) <= h - 2 * epaisseur: taille += 1
+    f = ImageFont.truetype(fonte, taille)
+    while f.getlength(fr) + 2 * epaisseur > x1 - x0 and taille > 8: taille -= 1; f = ImageFont.truetype(fonte, taille)
+    bb = f.getbbox(fr)
+    ImageDraw.Draw(im).text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), fr, font=f, fill=tuple(remplissage) + (255,),
+                            stroke_width=epaisseur, stroke_fill=tuple(contour) + (255,))
+    im.save(dst)
+
+def barre_pokegear(src, dst):
+    """Barre « OVERLAY (A) EXIT (X) » : les mots français sont plus longs, on décale l'icône A vers la gauche."""
+    from retexte import traite
+    im = Image.open(src).convert("RGBA")
+    icone = im.crop((390, 0, 412, im.height))
+    fond = im.crop((290, 0, 300, im.height)).resize((176, im.height))  # orange uni pris à gauche du texte
+    im.paste(fond, (290, 0)); im.paste(icone, (350, 0))
+    im.save(dst)
+    texte = dict(seuil=-1, dilate=1, efface=False, y=6, cap=13, couleur=[245, 245, 245], font="Inter-SemiBold", squeeze=1.1)
+    traite(dst, dst, [dict(texte, box=[260, 0, 346, 0], fr="CALQUE", align="right", maxw=86),
+                      dict(texte, box=[378, 0, 464, 0], fr="SORTIR", align="right", maxw=86)])

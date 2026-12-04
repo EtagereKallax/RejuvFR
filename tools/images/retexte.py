@@ -28,6 +28,9 @@ def efface(a, m):
 
 def masque_texte(reg, sp):
     luma = reg[..., :3].astype(int).mean(axis=2)
+    if sp.get("relatif"):  # fond en dégradé : texte foncé = nettement sous le fond local (max des voisins)
+        fondl = np.array(Image.fromarray(luma.astype(np.uint8)).filter(ImageFilter.MaxFilter(sp.get("voisins", 31)))).astype(int)
+        return luma < fondl - sp["relatif"]
     return (luma < sp.get("seuil", 90)) if sp.get("dark") else (luma > sp.get("seuil", 170))
 
 def meilleur_angle(im, box, sp):
@@ -66,9 +69,17 @@ def un_texte(im, sp):
     couleur = tuple(sp.get("couleur") or (int(c) for c in np.median(reg[txt][:, :3], axis=0))) + (255,)
     mk = np.array(Image.fromarray((txt * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(sp.get("dilate", 5)))) > 0
     arr = np.array(im); full = np.zeros(arr.shape[:2], bool); full[y0:y1, x0:x1] = mk
+    if sp.get("hors_canevas"):  # coins vides du canevas tourné : à remplir, pas à recopier
+        full |= arr[..., 3] == 0
     fond = sp.get("fond")
     if isinstance(fond, int):  # papier ligné vide : on recopie la même zone, fond lignes plus bas
         arr[y0:y1, x0:x1, :3][mk] = arr[y0 + fond:y1 + fond, x0:x1, :3][mk]
+    elif fond == "interp":  # fond en dégradé sous un texte flou : chaque ligne de la boîte = fondu entre ses deux bords
+        g, d = arr[y0:y1, x0 - 3:x0, :3].mean(1), arr[y0:y1, x1:x1 + 3, :3].mean(1)
+        ok_g, ok_d = arr[y0:y1, x0 - 3:x0, 3].min(1) > 0, arr[y0:y1, x1:x1 + 3, 3].min(1) > 0
+        g[~ok_g] = d[~ok_g]; d[~ok_d] = g[~ok_d]  # bord hors du canevas tourné : on prend l'autre
+        t = np.linspace(0, 1, x1 - x0)[None, :, None]
+        arr[y0:y1, x0:x1, :3] = (g[:, None] * (1 - t) + d[:, None] * t).astype(np.uint8)
     elif fond:  # aplat de couleur [r, g, b]
         arr[y0:y1, x0:x1, :3][mk] = fond
     else:
@@ -103,6 +114,8 @@ def colle(out, texte, f, sq, couleur, ancre, ytop, sp, x0, x1, centre=None):
         for o in ((-1,-1),(0,-1),(1,-1),(-1,0),(1,0),(-1,1),(0,1),(1,1)):
             d.text((2 + o[0] - bb[0], 2 + o[1] - bb[1]), texte, font=f, fill=tuple(sp["contour"]) + (255,))
     d.text((2 - bb[0], 2 - bb[1]), texte, font=f, fill=couleur)
+    if sp.get("barre"):  # texte barré
+        yb = 2 + (f.getbbox("x")[1] + f.getbbox("x")[3]) / 2 - bb[1]; d.line([(2, yb), (2 + w, yb)], fill=couleur, width=max(1, h // 10))
     layer = layer.resize((max(1, round(layer.width * sq)), layer.height), Image.LANCZOS)
     maxw = sp.get("maxw", x1 - x0)
     if layer.width > maxw: layer = layer.resize((maxw, layer.height), Image.LANCZOS)
