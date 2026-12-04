@@ -607,5 +607,15 @@
   "318": "Quand le Pokémon met K.O. une cible, il pousse un hennissement terrifiant qui augmente son Atq. Spé.",
   "319": "Ce talent combine les effets du talent Anxiété de Sylveroy et du talent Hennissement Glacial de Blizzeval / du talent Rictus Funeste de Spectreval.",
   "27": "Un contact peut empoisonner, paralyser ou endormir.",
-  "99": "Garantit que les attaques du lanceur ou contre le lanceur touchent."
+  "99": "Garantit que les attaques du lanceur ou contre le lanceur touchent.",
+  "Immune to weather damage and powder...": "Immunisé contre les dégâts météo et les poudres...",
+  "Powers up moves that make direct contact...": "Augmente la puissance des capacités de contact...",
+  "Halves damage taken from contact moves.": "Divise par deux les dégâts des capacités de contact.",
+  "Sends a hex into the future...": "Envoie un maléfice dans le futur...",
+  "Damage non-Grass types at the end of the turn + Heal...": "Blesse les non-Plante en fin de tour + Soigne...",
+  "Damage burned + non-Fire types at the end of the turn...": "Blesse les brûlés + non-Feu en fin de tour...",
+  "Damage non-Water types at the end of the turn...": "Blesse les non-Eau en fin de tour...",
+  "Sets Aurora Veil for 2 turns after using a sound-move.": "Active Voile Aurore 2 tours après une capacité sonore.",
+  "User cannot dodge or miss. Ball, kick, and shot moves are boosted...": "Ne peut pas esquiver ni rater. Capacités ballon, coup de pied et tir boostées...",
+  "This Pokémon passes stat boosts to its partner...": "Transmet ses hausses de stats à son partenaire..."
 }

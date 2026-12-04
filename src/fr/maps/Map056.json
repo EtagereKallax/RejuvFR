@@ -56,5 +56,6 @@
   "Do you have any IV stat that you are not satisfied with?\\ch[2,-1,HP,Attack,Defense,Special Attack,Special Defense,Speed]": "Y a-t-il une stat d'IV dont vous n'êtes pas satisfait ?\\ch[2,-1,PV,Attaque,Défense,Attaque Spéciale,Défense Spéciale,Vitesse]",
   "Okay, one final question... Has your Pokémon experienced the Pokérus disease?": "Bien, une dernière question... Votre Pokémon a-t-il déjà contracté la maladie du Pokérus ?",
   "Proceed with Effort Value": "Poursuivre avec les EV",
-  "Skip to IVs": "Passer aux IV"
+  "Skip to IVs": "Passer aux IV",
+  "JOY: Hello, and welcome to the District of Hope Pokémon Center!": "JOËLLE: Bonjour, et bienvenue au Centre Pokémon du Quartier de l'Espoir !"
 }

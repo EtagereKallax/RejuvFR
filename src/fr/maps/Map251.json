@@ -333,5 +333,8 @@
   "MELIA: \\PN, you haven't completed the gauntlet... We need that done.": "MELIA: \\PN, tu n'as pas terminé le gantelet...On a besoin que ce soit fait.",
   "If you can't complete that trial, then all of this was for nothing...": "Si tu n'arrives pas à finir cette épreuve, alors tout ça n'aura servi à rien...",
   "Sadly not...": "Malheureusement non...",
-  "<ac>CONSOLE: Transfer to Base Node [1] completed..": "<ac>CONSOLE: Transfert vers le Noeud de Base [1] complété.."
+  "<ac>CONSOLE: Transfer to Base Node [1] completed..": "<ac>CONSOLE: Transfert vers le Noeud de Base [1] complété..",
+  "I know nothing about programming, and it's using a language I haven't even heard of before.": "Je n'y connais rien en programmation, et ça utilise un langage dont je n'avais jamais entendu parler.",
+  "Use Interceptor's Wish?": "Utiliser le Voeu de l'Intercepteur ?",
+  "And as for Zeight itself... It has the power of the Components now, doesn't it?": "Et Zeight en lui-même... Il possède maintenant la puissance des composants, n'est-ce pas ?"
 }

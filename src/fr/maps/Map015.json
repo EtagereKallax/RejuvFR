@@ -47,5 +47,6 @@
   "You have completed the \"Fetch an Item!\" help request!": "Vous avez complété la requête d'aide \"Va chercher un objet !\" !",
   "You have completed the \"Hidden Library 2\" help request!": "Vous avez complété la requête d'aide \"Bibliothèque Cachée 2\" !",
   "You have completed the \"Stolen Cargo!\" help request!": "Vous avez complété la requête d'aide \"Cargaison Volée !\" !",
-  "You have completed the \"Trade Me!\" help request!": "Vous avez complété la requête d'aide \"Échange avec moi !\" !"
+  "You have completed the \"Trade Me!\" help request!": "Vous avez complété la requête d'aide \"Échange avec moi !\" !",
+  "These are the available requests: \\ch[1,7,The Hidden Library 2 | Rec Lv. 20 ,Stolen Cargo! | Rec Lv. 25,Trade Me! | Rec Lv. 1, Fetch an Item! | Rec Lv. 25,Battle Request 2 | Rec Lv. 25,None]": "Voici les requêtes disponibles : \\ch[1,7,La Bibliothèque Cachée 2 | Niv. rec. 20 ,Cargaison Volée ! | Niv. rec. 25,Échangeons ! | Niv. rec. 1, Rapporte un Objet ! Niv. | rec. 25,Requête de Combat 2 | Niv. rec. 25,Aucune]"
 }

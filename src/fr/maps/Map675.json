@@ -499,5 +499,9 @@
   "Candies": "Bonbons",
   "Grand Revival? Explain.": "Grand Réveil ? Explique.",
   "It won't happen.": "Ça n'arrivera pas.",
-  "+-X-§æ»ßæß-ß»4-»4æ©§§§ßæ\\^ »-»Xß§3§§X-æ©§-++-\\^": "+-X-§æ\"ßæß-ß\"4-\"4æ©§§§ßæ\\^ \"-\"Xß§3§§X-æ©§-++-\\^"
+  "+-X-§æ»ßæß-ß»4-»4æ©§§§ßæ\\^ »-»Xß§3§§X-æ©§-++-\\^": "+-X-§æ\"ßæß-ß\"4-\"4æ©§§§ßæ\\^ \"-\"Xß§3§§X-æ©§-++-\\^",
+  "M14: \\ts[1]\\st[...You're shitting me...]": "M14 :\\ts[1]\\st[...Tu te fous de moi...]",
+  "GRUNT: Haven't you had enough?!": "SBIRE : T'en as pas eu assez ?!",
+  "If we bring that to Kieran, he will be able to use it to our advantage.": "Si on l'apporte à Kieran, il pourra s'en servir à notre avantage.",
+  "\\ch[1,3,Eli, Sharon, None]": "\\ch[1,3,Eli, Sharon, Aucun]"
 }
