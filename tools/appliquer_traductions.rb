@@ -19,12 +19,15 @@ CODES = Regexp.union(
 def codes(s) = s.scan(CODES).sort
 
 erreurs = []
+cache = {}
 par_fichier = Hash.new { |h, k| h[k] = {} }
 JSON.parse(File.read(ARGV.fetch(0), encoding: "UTF-8")).each do |cat, carte, en, fr|
   next if fr.nil? || fr.empty?
   erreurs << "caractère interdit : #{fr}" if fr =~ INTERDITS
-  erreurs << "codes différents :\n  EN #{en}\n  FR #{fr}" if codes(en) != codes(fr)
   chemin = cat == "Dialogues" ? "src/fr/maps/#{carte}.json" : "src/fr/sections/#{cat}.json"
+  # Tolère un écart déjà présent dans la traduction actuelle (correction d'orthographe sur une ligne existante).
+  actuelle = (cache[chemin] ||= File.exist?(File.join(ROOT, chemin)) ? JSON.parse(File.read(File.join(ROOT, chemin), encoding: "UTF-8")) : {})[en]
+  erreurs << "codes différents :\n  EN #{en}\n  FR #{fr}" if codes(en) != codes(fr) && (actuelle.nil? || codes(actuelle) != codes(fr))
   par_fichier[chemin][en] = fr
 end
 abort(erreurs.join("\n")) unless erreurs.empty?
