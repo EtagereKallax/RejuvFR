@@ -1,0 +1,268 @@
+{
+ "Quest#20.png": [
+  {
+   "box": [
+    59,
+    30,
+    330,
+    62
+   ],
+   "fr": "Urgent ! Défends-moi !",
+   "y": 38,
+   "cap": 14,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": [
+    155,
+    187,
+    217
+   ]
+  },
+  {
+   "box": [
+    52,
+    64,
+    474,
+    95
+   ],
+   "fr": "Je me promenais dans la Grotte Aigue-Marine,",
+   "y": 72,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 102
+  },
+  {
+   "box": [
+    52,
+    98,
+    474,
+    129
+   ],
+   "fr": "et des types bizarres m'embêtent !",
+   "y": 106,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 102
+  },
+  {
+   "box": [
+    52,
+    132,
+    474,
+    160
+   ],
+   "fr": "Sortez-moi de là, s'il vous plaît !",
+   "y": 140,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 68
+  },
+  {
+   "box": [
+    120,
+    272,
+    296,
+    300
+   ],
+   "fr": "Récompense(s)",
+   "y": 280,
+   "cap": 12,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "align": "center",
+   "cx": 194,
+   "fond": [
+    155,
+    187,
+    217
+   ]
+  }
+ ],
+ "Quest#21.png": [
+  {
+   "box": [
+    59,
+    30,
+    330,
+    62
+   ],
+   "fr": "Recherche !",
+   "y": 38,
+   "cap": 14,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": [
+    155,
+    187,
+    217
+   ]
+  },
+  {
+   "box": [
+    52,
+    64,
+    474,
+    95
+   ],
+   "fr": "Il y a des recherches à faire !",
+   "y": 72,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 102
+  },
+  {
+   "box": [
+    52,
+    98,
+    474,
+    129
+   ],
+   "fr": "J'ai besoin d'aide !!!!",
+   "y": 106,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 102
+  }
+ ],
+ "Quest#22.png": [
+  {
+   "box": [
+    52,
+    64,
+    474,
+    95
+   ],
+   "fr": "\"Héhéhéhéhéhé, j'ai retrouvé les 7",
+   "y": 72,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 102
+  },
+  {
+   "box": [
+    52,
+    98,
+    474,
+    129
+   ],
+   "fr": "mêmes signaux qu'avant. Ils sont dans une",
+   "y": 106,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 102
+  },
+  {
+   "box": [
+    52,
+    132,
+    474,
+    160
+   ],
+   "fr": "cabane au Rivage de Terajuma. Il te faudra Surf !",
+   "y": 140,
+   "cap": 13,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "fond": 68
+  },
+  {
+   "box": [
+    120,
+    272,
+    296,
+    300
+   ],
+   "fr": "Récompense(s)",
+   "y": 280,
+   "cap": 12,
+   "seuil": 235,
+   "dilate": 9,
+   "contour": [
+    103,
+    105,
+    111
+   ],
+   "squeeze": 0.92,
+   "align": "center",
+   "cx": 194,
+   "fond": [
+    155,
+    187,
+    217
+   ]
+  }
+ ]
+}

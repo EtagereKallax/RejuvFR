@@ -1,0 +1,364 @@
+{
+ "Chapter01": [
+  {
+   "box": [
+    340,
+    36,
+    510,
+    60
+   ],
+   "fr": "LA CROISÉE DES",
+   "angle": 14,
+   "align": "right"
+  },
+  {
+   "box": [
+    340,
+    60,
+    510,
+    96
+   ],
+   "fr": "DESTINS",
+   "angle": 14,
+   "align": "right"
+  },
+  {
+   "box": [
+    70,
+    398,
+    320,
+    456
+   ],
+   "fr": "CHAPITRE 1",
+   "angle": 14
+  }
+ ],
+ "Chapter02": [
+  {
+   "box": [
+    0,
+    0,
+    230,
+    42
+   ],
+   "fr": "CHAPITRE 2"
+  },
+  {
+   "box": [
+    240,
+    342,
+    512,
+    384
+   ],
+   "fr": "RÉDEMPTION",
+   "align": "right"
+  }
+ ],
+ "Chapter03": [
+  {
+   "box": [
+    0,
+    452,
+    384,
+    512
+   ],
+   "fr": "LUMIÈRE TERNIE",
+   "angle": 90
+  },
+  {
+   "box": [
+    220,
+    330,
+    512,
+    384
+   ],
+   "fr": "CHAPITRE 3",
+   "align": "right"
+  }
+ ],
+ "Chapter04": [
+  {
+   "box": [
+    90,
+    70,
+    410,
+    135
+   ],
+   "fr": "CHAPITRE 4",
+   "angle": -73,
+   "align": "center"
+  },
+  {
+   "box": [
+    110,
+    468,
+    425,
+    530
+   ],
+   "fr": "ISOLEMENT",
+   "angle": -73,
+   "align": "center"
+  }
+ ],
+ "Chapter05": [
+  {
+   "box": [
+    100,
+    4,
+    412,
+    40
+   ],
+   "fr": "CHAPITRE 5",
+   "align": "center"
+  },
+  {
+   "box": [
+    60,
+    338,
+    452,
+    380
+   ],
+   "fr": "EMPRISONNEMENT",
+   "align": "center"
+  }
+ ],
+ "Chapter06": [
+  {
+   "box": [
+    0,
+    6,
+    260,
+    46
+   ],
+   "fr": "CHAPITRE 6"
+  },
+  {
+   "box": [
+    150,
+    350,
+    512,
+    382
+   ],
+   "fr": "UNE SITUATION NIMPOSSIBLE",
+   "align": "right"
+  }
+ ],
+ "Chapter07": [
+  {
+   "box": [
+    0,
+    2,
+    240,
+    40
+   ],
+   "fr": "CHAPITRE 7"
+  },
+  {
+   "box": [
+    100,
+    343,
+    512,
+    384
+   ],
+   "fr": "UNE TEILA DE FEU ET DE GLACE",
+   "align": "right"
+  }
+ ],
+ "Chapter08": [
+  {
+   "box": [
+    60,
+    6,
+    452,
+    58
+   ],
+   "fr": "CHAPITRE 8",
+   "align": "center"
+  },
+  {
+   "box": [
+    170,
+    66,
+    345,
+    90
+   ],
+   "fr": "FIN DE L'ACTE 1",
+   "align": "center",
+   "dark": true,
+   "seuil": 80,
+   "fichiers": [
+    "_3"
+   ]
+  },
+  {
+   "box": [
+    60,
+    341,
+    452,
+    382
+   ],
+   "fr": "CEUX QUE NOUS PERDONS",
+   "align": "center"
+  }
+ ],
+ "Chapter09": [
+  {
+   "box": [
+    210,
+    48,
+    510,
+    110
+   ],
+   "fr": "CHAPITRE 9",
+   "angle": 11,
+   "align": "right",
+   "cap": 38
+  },
+  {
+   "box": [
+    55,
+    364,
+    560,
+    414
+   ],
+   "fr": "PLUS DE TEMPS À PERDRE",
+   "angle": 11,
+   "cap": 26
+  }
+ ],
+ "Chapter10": [
+  {
+   "box": [
+    250,
+    2,
+    512,
+    44
+   ],
+   "fr": "CHAPITRE 10",
+   "align": "right"
+  },
+  {
+   "box": [
+    0,
+    340,
+    512,
+    384
+   ],
+   "fr": "STOPPÉS NET",
+   "align": "right"
+  }
+ ],
+ "Chapter11": [
+  {
+   "box": [
+    55,
+    38,
+    345,
+    94
+   ],
+   "fr": "CHAPITRE 11",
+   "angle": -9.5
+  },
+  {
+   "box": [
+    100,
+    362,
+    560,
+    408
+   ],
+   "fr": "DE L'AUTRE CÔTÉ DU MASQUE",
+   "angle": -9.5,
+   "align": "right",
+   "cap": 21
+  }
+ ],
+ "Chapter12": [
+  {
+   "box": [
+    0,
+    6,
+    240,
+    48
+   ],
+   "fr": "CHAPITRE 12"
+  },
+  {
+   "box": [
+    60,
+    338,
+    512,
+    380
+   ],
+   "fr": "N'OUBLIE PAS, JE T'AIME",
+   "align": "right"
+  }
+ ],
+ "Chapter13": [
+  {
+   "box": [
+    220,
+    36,
+    508,
+    86
+   ],
+   "fr": "CHAPITRE 13",
+   "angle": 7,
+   "align": "right",
+   "cap": 34
+  },
+  {
+   "box": [
+    40,
+    360,
+    540,
+    400
+   ],
+   "fr": "REN-CONTRE ORAGEUSE",
+   "angle": 7,
+   "cap": 21
+  }
+ ],
+ "Chapter14": [
+  {
+   "box": [
+    0,
+    2,
+    240,
+    42
+   ],
+   "fr": "CHAPITRE 14"
+  },
+  {
+   "box": [
+    0,
+    346,
+    512,
+    382
+   ],
+   "fr": "MORT DE L'UN, NAISSANCE D'UN AUTRE",
+   "align": "right"
+  }
+ ],
+ "Chapter15": [
+  {
+   "box": [
+    100,
+    4,
+    412,
+    44
+   ],
+   "fr": "CHAPITRE 15",
+   "align": "center"
+  },
+  {
+   "box": [
+    60,
+    333,
+    452,
+    375
+   ],
+   "fr": "VAGUE CLARTÉ",
+   "align": "center"
+  }
+ ]
+}

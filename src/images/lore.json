@@ -1,0 +1,7959 @@
+{
+ "KarmaFiles1.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "LIGNES TELLURIQUES"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     52,
+     499,
+     372
+    ],
+    "fr": [
+     "Le Noyau contient des tunnels invisibles qui font le tour de la planète. Ces tunnels transportent les informations nécessaires à toute vie sur terre.",
+     "L'emplacement de certaines personnes, bêtes et de certains milieux naturels est directement lié aux Lignes Telluriques.",
+     "Bien qu'intangibles et invisibles à l'œil nu, les Lignes Telluriques peuvent être percées. Une faille de Ligne Tellurique sécrète une matière physique contenant des données corrompues sur la vie elle-même.",
+     "Un contact physique avec ces données corrompues peut corrompre l'apparence et l'ADN."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles1_1.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "LIGNES TELLURIQUES"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     52,
+     499,
+     372
+    ],
+    "fr": [
+     "Si le Noyau est arrêté, les Lignes Telluriques cesseront de fonctionner. Les données qui entretiennent la vie existante et nouvelle ne seront plus possibles.",
+     "Dans environ 20 ans, le processus de Mort Planétaire atteindra son apogée.",
+     "Environ 20 ans après cet apogée, la terre commencera à s'effondrer dans l'océan et les couches se déformeront.",
+     "La réactivation nécessite la présence de l'Archétype."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93,
+    "blanc": 20
+   }
+  ]
+ },
+ "KarmaFiles2.png": {
+  "specs_avant": [
+   {
+    "box": [
+     126,
+     72,
+     208,
+     110
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     261,
+     17,
+     369,
+     52
+    ],
+    "fr": null,
+    "dark": false,
+    "seuil": 40,
+    "dilate": 3,
+    "fond": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     12,
+     55,
+     500,
+     372
+    ],
+    "fr": [
+     "Pendant la réinitialisation du monde, Nymiera.EXE, Vitus.EXE et [MANQUANT].EXE seront exécutés immédiatement.",
+     "Les programmes suivants seront responsables du maintien de l'ordre de la Vie, de la Mort et de l'Équilibre, respectivement.",
+     "Chaque exécutable a été doté d'une âme, fournie par trois volontaires d'un projet plus petit, distinct du projet des Superviseurs."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93,
+    "blanc": 20
+   }
+  ],
+  "specs": [
+   {
+    "box": [
+     262,
+     0,
+     368,
+     0
+    ],
+    "efface": false,
+    "fr": "MANQUANT",
+    "y": 24,
+    "cap": 22,
+    "couleur": [
+     214,
+     40,
+     40
+    ],
+    "font": "Inter-Black",
+    "maxw": 104,
+    "squeeze": 0.8
+   }
+  ]
+ },
+ "KarmaFiles2_1.png": {
+  "specs_avant": [
+   {
+    "box": [
+     274,
+     60,
+     370,
+     100
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   }
+  ],
+  "specs": [
+   {
+    "box": [
+     280,
+     0,
+     494,
+     0
+    ],
+    "efface": false,
+    "fr": "MANQUANT",
+    "y": 72,
+    "cap": 15,
+    "couleur": [
+     214,
+     40,
+     40
+    ],
+    "font": "Inter-Black"
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "VOLONTAIRES"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     98,
+     262,
+     170
+    ],
+    "fr": [
+     "ÂGE : 32\nSEXE : Femme\nSTATUT : Hôte de Xerneas"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     244,
+     262,
+     316
+    ],
+    "fr": [
+     "ÂGE : 36\nSEXE : Homme\nSTATUT : Hôte d'Yveltal"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     270,
+     98,
+     499,
+     170
+    ],
+    "fr": [
+     "ÂGE : 25\nSEXE : N/A\nSTATUT : Hôte de Zygarde"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles3.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "FAILLES GLITCH"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     52,
+     499,
+     372
+    ],
+    "fr": [
+     "La reconstruction de TOUS les êtres vivants n'est pas un processus parfait. Humains comme Pokémon sont sujets à la corruption de données.",
+     "Le contact avec la matière corrompue des Lignes Telluriques transforme la victime en un être monstrueux. Cet état dépend de l'individu et ses traits varient selon l'espèce.",
+     "Cependant, un trait commun aux deux est la présence de types que l'on pensait propres aux Pokémon.",
+     "Peut-être que les humains et les Pokémon ne sont pas si différents qu'on le pensait."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles4.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "KARMA.EXE"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     52,
+     499,
+     372
+    ],
+    "fr": [
+     "Karma est une IA auto-apprenante créée par la cheffe de projet, Variya.",
+     "Karma a pour tâche de produire différents mondes, dans le but de trouver celui qui aura la meilleure fin possible.",
+     "Karma décide si un monde peut \"Fleurir\" ou s'il est en train de \"Faner\".",
+     "Karma est le Monarque du Noyau, et gère le destin de chaque être vivant sans exception."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles4_1.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "FANER"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     52,
+     499,
+     175
+    ],
+    "fr": [
+     "Mondes jugés irrécupérables. Dans ce cas, Karma abandonne le monde et le Noyau est éteint. Les mondes dans cet état se détériorent jusqu'à disparaître complètement."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     178,
+     499,
+     222
+    ],
+    "fr": [
+     "FLEURIR"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     222,
+     499,
+     372
+    ],
+    "fr": [
+     "Mondes jugés réussis. Dans ce cas, Karma libère le monde du contrôle du Noyau. Le Noyau se dissout entièrement et le vrai libre arbitre est rétabli. Dès lors, les humains tracent leur propre chemin."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles4_2.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     20,
+     499,
+     372
+    ],
+    "fr": [
+     "Toutes les personnalités, lignées, passés, présents et futurs ont été décidés par Karma dès le début de chaque monde.",
+     "Bien que cela supprime l'individualité dans chaque monde, Karma est censé \"libérer\" les mondes lors du processus de \"Floraison\".",
+     "La présence de Karma dans le système est signalée par le symbole d'un œil humain."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93,
+    "blanc": 20
+   }
+  ]
+ },
+ "KarmaFiles5.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     10,
+     499,
+     52
+    ],
+    "fr": [
+     "L'INTERCEPTEUR"
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   },
+   {
+    "zone": [
+     12,
+     52,
+     499,
+     372
+    ],
+    "fr": [
+     "Variya a créé un moyen de donner aux gens la possibilité de décider de leur propre destin : l'Intercepteur.",
+     "Selon la programmation de Karma, il DOIT y avoir un Intercepteur actif à tout moment.",
+     "Cet utilisateur a la capacité de défier le destin fixé par Karma.",
+     "Cependant, Karma peut manipuler et guider l'Intercepteur si besoin."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles5_1.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     20,
+     499,
+     372
+    ],
+    "fr": [
+     "Cependant, l'Intercepteur a des \"avantages\" que Karma ignore lui aussi, par souci d'équilibre.",
+     "Ces \"avantages\" sont enfermés au plus profond de Zeight : la capacité d'accéder à d'innombrables versions de soi-même et à leurs données.",
+     "On les appelle les Atouts de l'Intercepteur. Ces \"atouts\" ne peuvent être ni modifiés ni supprimés par Karma."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "squeeze": 0.93
+   }
+  ]
+ },
+ "KarmaFiles6.png": {
+  "blocs": [
+   {
+    "zone": [
+     12,
+     170,
+     499,
+     250
+    ],
+    "fr": [
+     "Viens, fais le grand saut et trouve-moi.",
+     "Je t'attendrai."
+    ],
+    "seuil": 120,
+    "font": "Inter-Bold",
+    "dilate": 5,
+    "align": "center",
+    "blanc": 15,
+    "squeeze": 0.93
+   }
+  ],
+  "specs_avant": [
+   {
+    "box": [
+     50,
+     66,
+     472,
+     156
+    ],
+    "fr": "Vous êtes cordialement invité\nau Jardin d'Obsidienne.",
+    "dark": false,
+    "seuil": 112,
+    "dilate": 7,
+    "lignes": true,
+    "interligne": 36,
+    "cap": 20,
+    "align": "center",
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Italic.ttf",
+    "squeeze": 1.0,
+    "couleur": [
+     178,
+     178,
+     178
+    ],
+    "y": 82
+   }
+  ]
+ },
+ "BlakeoryAtheneumSearch.png": {
+  "blocs": [
+   {
+    "zone": [
+     70,
+     20,
+     442,
+     52
+    ],
+    "fr": [
+     "ATHÉNÉE BLAKEORY"
+    ],
+    "seuil": 150,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "align": "center",
+    "dilate": 11,
+    "squeeze": 1.05
+   },
+   {
+    "zone": [
+     78,
+     108,
+     460,
+     132
+    ],
+    "fr": [
+     "Rechercher..."
+    ],
+    "dark": true,
+    "seuil": 200,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0,
+    "cap": 14
+   },
+   {
+    "zone": [
+     40,
+     148,
+     400,
+     173
+    ],
+    "fr": [
+     "RÉSULTATS"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   }
+  ]
+ },
+ "BlakeoryAtheneumSearch_1.png": {
+  "blocs": [
+   {
+    "zone": [
+     70,
+     20,
+     442,
+     52
+    ],
+    "fr": [
+     "ATHÉNÉE BLAKEORY"
+    ],
+    "seuil": 150,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "align": "center",
+    "dilate": 11,
+    "squeeze": 1.05
+   },
+   {
+    "zone": [
+     40,
+     148,
+     400,
+     173
+    ],
+    "fr": [
+     "RÉSULTATS"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   }
+  ]
+ },
+ "BlakeoryAtheneumSearch_5.png": {
+  "blocs": [
+   {
+    "zone": [
+     70,
+     20,
+     442,
+     52
+    ],
+    "fr": [
+     "ATHÉNÉE BLAKEORY"
+    ],
+    "seuil": 150,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "align": "center",
+    "dilate": 11,
+    "squeeze": 1.05
+   },
+   {
+    "zone": [
+     78,
+     108,
+     460,
+     132
+    ],
+    "fr": [
+     "Intercepteur"
+    ],
+    "dark": true,
+    "seuil": 120,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0,
+    "cap": 14
+   },
+   {
+    "zone": [
+     40,
+     148,
+     400,
+     173
+    ],
+    "fr": [
+     "RÉSULTATS"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   }
+  ]
+ },
+ "BlakeoryAtheneumSearch_2.png": {
+  "blocs": [
+   {
+    "zone": [
+     70,
+     20,
+     442,
+     52
+    ],
+    "fr": [
+     "ATHÉNÉE BLAKEORY"
+    ],
+    "seuil": 150,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "align": "center",
+    "dilate": 11,
+    "squeeze": 1.05
+   },
+   {
+    "zone": [
+     40,
+     148,
+     470,
+     173
+    ],
+    "fr": [
+     "RÉSULTATS - 24 RÉSULTATS TROUVÉS"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   },
+   {
+    "zone": [
+     40,
+     182,
+     470,
+     316
+    ],
+    "fr": [
+     "Madame X [Cheffe criminelle]\nMadame Ex [Émission TV]\nMadame Hex [Personnalité TV]\nMadame Dex [Personnage d'Internet]\nMadame Blissey [Vétérane de guerre]\nMadame Nurse [Émission TV]\nMadame Aroma [Comité exécutif du carnaval]"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   },
+   {
+    "zone": [
+     40,
+     330,
+     200,
+     346
+    ],
+    "fr": [
+     "[VOIR PLUS]"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "plus": 0
+   }
+  ]
+ },
+ "BlakeoryAtheneumSearch_3.png": {
+  "blocs": [
+   {
+    "zone": [
+     70,
+     20,
+     442,
+     52
+    ],
+    "fr": [
+     "ATHÉNÉE BLAKEORY"
+    ],
+    "seuil": 150,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "align": "center",
+    "dilate": 11,
+    "squeeze": 1.05
+   },
+   {
+    "zone": [
+     78,
+     108,
+     460,
+     132
+    ],
+    "fr": [
+     "Intercepteur"
+    ],
+    "dark": true,
+    "seuil": 120,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0,
+    "cap": 14
+   },
+   {
+    "zone": [
+     40,
+     146,
+     371,
+     174
+    ],
+    "fr": [
+     "RÉSULTATS - 1 RÉSULTAT TROUVÉ"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   },
+   {
+    "zone": [
+     40,
+     182,
+     470,
+     206
+    ],
+    "fr": [
+     "L'Intercepteur [INFORMATIONS CLASSIFIÉES]"
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "plus": 0
+   }
+  ]
+ },
+ "BlakeoryAtheneumSearch_4.png": {
+  "blocs": [
+   {
+    "zone": [
+     60,
+     176,
+     452,
+     214
+    ],
+    "fr": [
+     "ACCÈS REFUSÉ"
+    ],
+    "seuil": 200,
+    "font": "Inter-ExtraBold",
+    "align": "center",
+    "dilate": 5,
+    "squeeze": 1.2
+   }
+  ]
+ },
+ "BlakeoryAtheneumWebPage_1.png": {
+  "blocs": [
+   {
+    "zone": [
+     40,
+     86,
+     306,
+     312
+    ],
+    "fr": [
+     "Madame X est la cheffe de l'organisation criminelle Team Xen.",
+     "Ses allées et venues et ses objectifs font souvent l'objet de spéculations, mais n'ont jamais été confirmés. Les informations à son sujet sont rares.",
+     "Madame X court toujours."
+    ],
+    "dark": true,
+    "seuil": 130,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.95,
+    "blanc": 15,
+    "plus": 0
+   }
+  ]
+ },
+ "Records_1.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers patients",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   },
+   {
+    "box": [
+     32,
+     107,
+     171,
+     124
+    ],
+    "fr": "PRÉNOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     107,
+     315,
+     124
+    ],
+    "fr": "NOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     160,
+     171,
+     177
+    ],
+    "fr": "SEXE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     160,
+     315,
+     177
+    ],
+    "fr": "DATE DE NAISSANCE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     212,
+     171,
+     229
+    ],
+    "fr": "LIEU DE RÉSIDENCE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     212,
+     315,
+     229
+    ],
+    "fr": "ÂGE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     292
+    ],
+    "fr": "STATUT ACTUEL :",
+    "y": 280,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     177,
+     171,
+     206
+    ],
+    "fr": "Femme",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     177,
+     315,
+     206
+    ],
+    "fr": "19 juin",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     229,
+     171,
+     258
+    ],
+    "fr": "Gearen",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     30,
+     292,
+     256,
+     313
+    ],
+    "fr": "En phase terminale, diagnostiquée :",
+    "y": 295,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 222,
+    "barre": true
+   },
+   {
+    "box": [
+     30,
+     313,
+     480,
+     333
+    ],
+    "fr": "Guérie",
+    "y": 316,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   }
+  ]
+ },
+ "Records_2.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers patients",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   },
+   {
+    "box": [
+     32,
+     107,
+     171,
+     124
+    ],
+    "fr": "PRÉNOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     107,
+     315,
+     124
+    ],
+    "fr": "NOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     160,
+     171,
+     177
+    ],
+    "fr": "SEXE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     160,
+     315,
+     177
+    ],
+    "fr": "DATE DE NAISSANCE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     212,
+     171,
+     229
+    ],
+    "fr": "LIEU DE RÉSIDENCE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     212,
+     315,
+     229
+    ],
+    "fr": "ÂGE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     292
+    ],
+    "fr": "STATUT ACTUEL :",
+    "y": 280,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     177,
+     171,
+     206
+    ],
+    "fr": "Femme",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     177,
+     315,
+     206
+    ],
+    "fr": "7 mars",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     229,
+     171,
+     258
+    ],
+    "fr": "Quartier de l'Espoir",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     229,
+     315,
+     258
+    ],
+    "fr": "8 (dernière trace)",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     30,
+     292,
+     480,
+     313
+    ],
+    "fr": "Disparue",
+    "y": 295,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   },
+   {
+    "box": [
+     350,
+     150,
+     472,
+     215
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 60,
+    "dilate": 5
+   },
+   {
+    "box": [
+     350,
+     0,
+     472,
+     0
+    ],
+    "efface": false,
+    "fr": "PHOTO\nMANQUANTE",
+    "y": 164,
+    "cap": 15,
+    "couleur": [
+     20,
+     20,
+     20
+    ],
+    "font": "Inter-Bold",
+    "lignes": true,
+    "interligne": 27,
+    "align": "center",
+    "squeeze": 0.9
+   }
+  ]
+ },
+ "Records_3.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers patients",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   },
+   {
+    "box": [
+     32,
+     107,
+     171,
+     124
+    ],
+    "fr": "PRÉNOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     107,
+     315,
+     124
+    ],
+    "fr": "NOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     160,
+     171,
+     177
+    ],
+    "fr": "SEXE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     160,
+     315,
+     177
+    ],
+    "fr": "DATE DE NAISSANCE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     212,
+     171,
+     229
+    ],
+    "fr": "LIEU DE RÉSIDENCE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     212,
+     315,
+     229
+    ],
+    "fr": "ÂGE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     292
+    ],
+    "fr": "STATUT ACTUEL :",
+    "y": 280,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     177,
+     171,
+     206
+    ],
+    "fr": "Femme",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     177,
+     315,
+     206
+    ],
+    "fr": "20 avril",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     229,
+     171,
+     258
+    ],
+    "fr": "Quartier des Rêves",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     30,
+     292,
+     480,
+     313
+    ],
+    "fr": "Hospitalisée",
+    "y": 295,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   }
+  ]
+ },
+ "Records_4.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers patients",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   },
+   {
+    "box": [
+     32,
+     107,
+     171,
+     124
+    ],
+    "fr": "PRÉNOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     107,
+     315,
+     124
+    ],
+    "fr": "NOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     160,
+     171,
+     177
+    ],
+    "fr": "SEXE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     160,
+     315,
+     177
+    ],
+    "fr": "DATE DE NAISSANCE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     212,
+     171,
+     229
+    ],
+    "fr": "LIEU DE RÉSIDENCE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     212,
+     315,
+     229
+    ],
+    "fr": "ÂGE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     292
+    ],
+    "fr": "STATUT ACTUEL :",
+    "y": 280,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     177,
+     171,
+     206
+    ],
+    "fr": "Femme",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     177,
+     315,
+     206
+    ],
+    "fr": "26 mars",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     229,
+     171,
+     258
+    ],
+    "fr": "Gearen",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     30,
+     292,
+     480,
+     313
+    ],
+    "fr": "Hospitalisée, changée en pierre.",
+    "y": 295,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   },
+   {
+    "box": [
+     30,
+     313,
+     480,
+     333
+    ],
+    "fr": "Aucun remède trouvé pour l'instant.",
+    "y": 316,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   }
+  ]
+ },
+ "Records_5.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers patients",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   },
+   {
+    "box": [
+     32,
+     107,
+     171,
+     124
+    ],
+    "fr": "PRÉNOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     107,
+     315,
+     124
+    ],
+    "fr": "NOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     160,
+     171,
+     177
+    ],
+    "fr": "SEXE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     160,
+     315,
+     177
+    ],
+    "fr": "DATE DE NAISSANCE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     212,
+     171,
+     229
+    ],
+    "fr": "LIEU DE RÉSIDENCE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     212,
+     315,
+     229
+    ],
+    "fr": "ÂGE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     292
+    ],
+    "fr": "STATUT ACTUEL :",
+    "y": 280,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     177,
+     171,
+     206
+    ],
+    "fr": "Homme",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     177,
+     315,
+     206
+    ],
+    "fr": "18 janvier",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     229,
+     171,
+     258
+    ],
+    "fr": "Akuwa",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     30,
+     292,
+     480,
+     313
+    ],
+    "fr": "Hospitalisé, changé en pierre.",
+    "y": 295,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   },
+   {
+    "box": [
+     30,
+     313,
+     480,
+     333
+    ],
+    "fr": "Aucun remède trouvé pour l'instant.",
+    "y": 316,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   },
+   {
+    "box": [
+     350,
+     150,
+     472,
+     215
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 60,
+    "dilate": 5
+   },
+   {
+    "box": [
+     350,
+     0,
+     472,
+     0
+    ],
+    "efface": false,
+    "fr": "PHOTO\nMANQUANTE",
+    "y": 164,
+    "cap": 15,
+    "couleur": [
+     20,
+     20,
+     20
+    ],
+    "font": "Inter-Bold",
+    "lignes": true,
+    "interligne": 27,
+    "align": "center",
+    "squeeze": 0.9
+   }
+  ]
+ },
+ "Records_6.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers patients",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   },
+   {
+    "box": [
+     32,
+     107,
+     171,
+     124
+    ],
+    "fr": "PRÉNOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     107,
+     315,
+     124
+    ],
+    "fr": "NOM",
+    "y": 110,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     160,
+     171,
+     177
+    ],
+    "fr": "SEXE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     160,
+     315,
+     177
+    ],
+    "fr": "DATE DE NAISSANCE",
+    "y": 163,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     212,
+     171,
+     229
+    ],
+    "fr": "LIEU DE RÉSIDENCE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     176,
+     212,
+     315,
+     229
+    ],
+    "fr": "ÂGE",
+    "y": 215,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     292
+    ],
+    "fr": "STATUT ACTUEL :",
+    "y": 280,
+    "cap": 10,
+    "dark": true,
+    "seuil": 180,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.86
+   },
+   {
+    "box": [
+     32,
+     177,
+     171,
+     206
+    ],
+    "fr": "Homme",
+    "y": 180,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     229,
+     171,
+     258
+    ],
+    "fr": "Kanto (îles)",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     229,
+     315,
+     258
+    ],
+    "fr": "Env. 53",
+    "y": 232,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 135
+   },
+   {
+    "box": [
+     30,
+     292,
+     480,
+     313
+    ],
+    "fr": "Soigné et sorti",
+    "y": 295,
+    "cap": 13,
+    "dark": true,
+    "seuil": 140,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "maxw": 446
+   },
+   {
+    "box": [
+     350,
+     150,
+     472,
+     215
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 60,
+    "dilate": 5
+   },
+   {
+    "box": [
+     350,
+     0,
+     472,
+     0
+    ],
+    "efface": false,
+    "fr": "PHOTO\nMANQUANTE",
+    "y": 164,
+    "cap": 15,
+    "couleur": [
+     20,
+     20,
+     20
+    ],
+    "font": "Inter-Bold",
+    "lignes": true,
+    "interligne": 27,
+    "align": "center",
+    "squeeze": 0.9
+   }
+  ]
+ },
+ "Records_7.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     53
+    ],
+    "fr": "HÔPITAL DE L'ESPOIR",
+    "y": 29,
+    "cap": 22,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.86,
+    "maxw": 280
+   },
+   {
+    "box": [
+     16,
+     57,
+     200,
+     76
+    ],
+    "fr": "Dossiers",
+    "y": 58,
+    "cap": 14,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     16,
+     90,
+     496,
+     362
+    ],
+    "dark": true,
+    "seuil": 120,
+    "font": "Inter-SemiBold",
+    "dilate": 5,
+    "squeeze": 0.9,
+    "fr": [
+     "Isiah Halvard, éminent neurochirurgien et médecin qui vivait à Aevium avant la catastrophe. Isiah était célèbre pour l'incroyable taux de réussite de 99 % de ses opérations.",
+     "Aussi brillant soit-il, son héritage s'est hélas achevé en tragédie. Des preuves irréfutables de maltraitance médicale et de faute professionnelle envers son fils unique ont été découvertes. Il a été jeté en prison, mais s'est évadé peu après. Il a alors emmené son fils et a disparu. Quelques semaines plus tard, on l'a retrouvé mort chez lui, sans aucune trace de son fils.",
+     "Il est mort peu avant son 48e anniversaire."
+    ],
+    "blanc": 15
+   }
+  ]
+ },
+ "Records_9.png": {
+  "specs": [
+   {
+    "box": [
+     16,
+     26,
+     296,
+     56
+    ],
+    "fr": "Hôpital d'Hiyoshi",
+    "y": 31,
+    "cap": 22,
+    "dark": true,
+    "seuil": 110,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "squeeze": 1.0
+   },
+   {
+    "box": [
+     16,
+     63,
+     240,
+     79
+    ],
+    "fr": "DOSSIERS PATIENTS",
+    "y": 68,
+    "cap": 8,
+    "dark": true,
+    "seuil": 110,
+    "dilate": 3,
+    "font": "Inter-SemiBold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     32,
+     108,
+     171,
+     120
+    ],
+    "fr": "PRÉNOM",
+    "y": 111,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     176,
+     108,
+     315,
+     120
+    ],
+    "fr": "NOM",
+    "y": 111,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     32,
+     161,
+     171,
+     173
+    ],
+    "fr": "SEXE",
+    "y": 164,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     176,
+     161,
+     315,
+     173
+    ],
+    "fr": "TAILLE",
+    "y": 164,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     32,
+     213,
+     171,
+     225
+    ],
+    "fr": "RÉSIDENCE",
+    "y": 216,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     176,
+     213,
+     315,
+     225
+    ],
+    "fr": "ÂGE",
+    "y": 216,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     30,
+     277,
+     300,
+     289
+    ],
+    "fr": "DESCRIPTION",
+    "y": 280,
+    "cap": 7,
+    "dark": true,
+    "seuil": 175,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 1.35
+   },
+   {
+    "box": [
+     32,
+     176,
+     171,
+     206
+    ],
+    "fr": "Femme",
+    "y": 178,
+    "cap": 14,
+    "dark": true,
+    "seuil": 150,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "squeeze": 1.0,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     176,
+     315,
+     206
+    ],
+    "fr": "1,68 m environ",
+    "y": 178,
+    "cap": 14,
+    "dark": true,
+    "seuil": 150,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "squeeze": 1.0,
+    "maxw": 135
+   },
+   {
+    "box": [
+     32,
+     228,
+     171,
+     258
+    ],
+    "fr": "Manoir de Marbre",
+    "y": 230,
+    "cap": 14,
+    "dark": true,
+    "seuil": 150,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "squeeze": 1.0,
+    "maxw": 135
+   },
+   {
+    "box": [
+     176,
+     228,
+     315,
+     258
+    ],
+    "fr": "Fin trentaine",
+    "y": 230,
+    "cap": 14,
+    "dark": true,
+    "seuil": 150,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "squeeze": 1.0,
+    "maxw": 135
+   }
+  ],
+  "blocs_apres": [
+   {
+    "zone": [
+     30,
+     290,
+     482,
+     356
+    ],
+    "dark": true,
+    "seuil": 160,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf",
+    "dilate": 5,
+    "squeeze": 1.0,
+    "fr": [
+     "Longs cheveux noirs, cicatrice en forme de clé sur la nuque. Mariée à Vitus Theolia. Mère de 4 enfants."
+    ]
+   }
+  ]
+ },
+ "ProjectRapture_1.png": {
+  "specs_avant": [
+   {
+    "box": [
+     40,
+     72,
+     312,
+     93
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     312,
+     0
+    ],
+    "efface": false,
+    "fr": "RANG DE CONFIDENTIALITÉ : S",
+    "y": 76,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "maxw": 272
+   },
+   {
+    "box": [
+     236,
+     343,
+     324,
+     364
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     236,
+     0,
+     324,
+     0
+    ],
+    "efface": false,
+    "fr": "SUIVANT >",
+    "y": 347,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "align": "right"
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     40,
+     10,
+     362,
+     62
+    ],
+    "dark": true,
+    "seuil": 90,
+    "font": "Inter-Light",
+    "dilate": 7,
+    "squeeze": 1.0,
+    "fr": [
+     "Projet Rapture"
+    ]
+   },
+   {
+    "zone": [
+     40,
+     110,
+     332,
+     335
+    ],
+    "dark": true,
+    "seuil": 110,
+    "font": "Inter-Regular",
+    "dilate": 5,
+    "squeeze": 0.88,
+    "fr": [
+     "Aucune information de ce dossier ne doit être divulguée à un Chasseur de Tempête autre que Jenner et Karrina.",
+     "Le Projet Rapture consiste à tromper Melia pour qu'elle rejoigne les Chasseurs de Tempête. Jenner recevra la Machine Snag de [CENSURÉ]. Il devra ensuite avertir la Team Xen de la présence de Melia dans la Forêt de Goldenwood."
+    ],
+    "cap": 13,
+    "couleur": [
+     30,
+     25,
+     25
+    ]
+   }
+  ]
+ },
+ "ProjectRapture_2.png": {
+  "specs_avant": [
+   {
+    "box": [
+     40,
+     72,
+     312,
+     93
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     312,
+     0
+    ],
+    "efface": false,
+    "fr": "RANG DE CONFIDENTIALITÉ : S",
+    "y": 76,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "maxw": 272
+   },
+   {
+    "box": [
+     40,
+     343,
+     165,
+     364
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     165,
+     0
+    ],
+    "efface": false,
+    "fr": "< PRÉCÉDENT",
+    "y": 347,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05
+   },
+   {
+    "box": [
+     236,
+     343,
+     324,
+     364
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     236,
+     0,
+     324,
+     0
+    ],
+    "efface": false,
+    "fr": "SUIVANT >",
+    "y": 347,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "align": "right"
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     40,
+     10,
+     362,
+     62
+    ],
+    "dark": true,
+    "seuil": 90,
+    "font": "Inter-Light",
+    "dilate": 7,
+    "squeeze": 1.0,
+    "fr": [
+     "Projet Rapture"
+    ]
+   },
+   {
+    "zone": [
+     40,
+     110,
+     332,
+     335
+    ],
+    "dark": true,
+    "seuil": 110,
+    "font": "Inter-Regular",
+    "dilate": 5,
+    "squeeze": 0.88,
+    "fr": [
+     "Quand cela arrivera, Melia devra fuir la Forêt de Goldenwood et retourner au Laboratoire de Gearen Est.",
+     "Jenner l'enverra ensuite sur la Route 2, où Spacea et Tiempa apparaîtront devant elle. Ils lui feront l'offre."
+    ],
+    "cap": 13,
+    "couleur": [
+     30,
+     25,
+     25
+    ]
+   }
+  ]
+ },
+ "ProjectRapture_3.png": {
+  "specs_avant": [
+   {
+    "box": [
+     40,
+     72,
+     312,
+     93
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     312,
+     0
+    ],
+    "efface": false,
+    "fr": "RANG DE CONFIDENTIALITÉ : S",
+    "y": 76,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "maxw": 272
+   },
+   {
+    "box": [
+     40,
+     343,
+     165,
+     364
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     165,
+     0
+    ],
+    "efface": false,
+    "fr": "< PRÉCÉDENT",
+    "y": 347,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05
+   },
+   {
+    "box": [
+     236,
+     343,
+     324,
+     364
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     236,
+     0,
+     324,
+     0
+    ],
+    "efface": false,
+    "fr": "SUIVANT >",
+    "y": 347,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "align": "right"
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     40,
+     10,
+     362,
+     62
+    ],
+    "dark": true,
+    "seuil": 90,
+    "font": "Inter-Light",
+    "dilate": 7,
+    "squeeze": 1.0,
+    "fr": [
+     "Projet Rapture"
+    ]
+   },
+   {
+    "zone": [
+     40,
+     110,
+     332,
+     335
+    ],
+    "dark": true,
+    "seuil": 110,
+    "font": "Inter-Regular",
+    "dilate": 5,
+    "squeeze": 0.88,
+    "fr": [
+     "Le rôle de Karrina est de distraire les compagnons de Melia. Quiconque décide de l'aider sera détourné du chemin principal. C'est précisément pour cela que nous lui avons confié la CT Éclate-Roc."
+    ],
+    "blanc": 20,
+    "cap": 13,
+    "couleur": [
+     30,
+     25,
+     25
+    ]
+   }
+  ]
+ },
+ "ProjectRapture_4.png": {
+  "specs_avant": [
+   {
+    "box": [
+     40,
+     72,
+     312,
+     93
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     312,
+     0
+    ],
+    "efface": false,
+    "fr": "RANG DE CONFIDENTIALITÉ : S",
+    "y": 76,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05,
+    "maxw": 272
+   },
+   {
+    "box": [
+     40,
+     343,
+     165,
+     364
+    ],
+    "fr": null,
+    "seuil": -1,
+    "dilate": 1
+   },
+   {
+    "box": [
+     40,
+     0,
+     165,
+     0
+    ],
+    "efface": false,
+    "fr": "< PRÉCÉDENT",
+    "y": 347,
+    "cap": 12,
+    "couleur": [
+     216,
+     154,
+     59
+    ],
+    "contour": [
+     60,
+     40,
+     25
+    ],
+    "font": "Inter-ExtraBold",
+    "squeeze": 1.05
+   }
+  ],
+  "blocs": [
+   {
+    "zone": [
+     40,
+     10,
+     362,
+     62
+    ],
+    "dark": true,
+    "seuil": 90,
+    "font": "Inter-Light",
+    "dilate": 7,
+    "squeeze": 1.0,
+    "fr": [
+     "Projet Rapture"
+    ]
+   },
+   {
+    "zone": [
+     40,
+     110,
+     332,
+     152
+    ],
+    "dark": true,
+    "seuil": 120,
+    "font": "Inter-Regular",
+    "dilate": 7,
+    "squeeze": 0.88,
+    "fr": [
+     "CES INFORMATIONS NE DOIVENT PAS ÊTRE DIVULGUÉES À JENNER"
+    ],
+    "cap": 13,
+    "couleur": [
+     140,
+     30,
+     35
+    ]
+   },
+   {
+    "zone": [
+     40,
+     152,
+     332,
+     335
+    ],
+    "dark": true,
+    "seuil": 110,
+    "font": "Inter-Regular",
+    "dilate": 5,
+    "squeeze": 0.88,
+    "fr": [
+     "Une fois le Projet Rapture terminé, on procédera à l'éradication du statut de Jenner. Plus d'informations figureront dans le dossier \"Projet Éradication\"."
+    ],
+    "cap": 13,
+    "couleur": [
+     30,
+     25,
+     25
+    ]
+   }
+  ]
+ },
+ "ProjectRapture.png": {
+  "specs": [
+   {
+    "box": [
+     46,
+     60,
+     352,
+     316
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 205,
+    "dilate": 3,
+    "fond": [
+     233,
+     234,
+     237
+    ]
+   },
+   {
+    "box": [
+     416,
+     60,
+     466,
+     316
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 205,
+    "dilate": 3,
+    "fond": [
+     233,
+     234,
+     237
+    ]
+   },
+   {
+    "box": [
+     352,
+     60,
+     416,
+     88
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 205,
+    "dilate": 3,
+    "fond": [
+     233,
+     234,
+     237
+    ]
+   },
+   {
+    "box": [
+     352,
+     248,
+     416,
+     316
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 205,
+    "dilate": 3,
+    "fond": [
+     233,
+     234,
+     237
+    ]
+   },
+   {
+    "box": [
+     100,
+     0,
+     412,
+     24
+    ],
+    "fr": "PROJET RAPTURE",
+    "y": 3,
+    "cap": 15,
+    "dark": true,
+    "seuil": 205,
+    "dilate": 3,
+    "fond": [
+     233,
+     234,
+     237
+    ],
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Medium",
+    "squeeze": 1.25,
+    "couleur": [
+     40,
+     40,
+     60
+    ]
+   },
+   {
+    "box": [
+     100,
+     30,
+     412,
+     52
+    ],
+    "fr": "CONFIDENTIALITÉ : RANG S",
+    "y": 36,
+    "cap": 12,
+    "seuil": -1,
+    "dilate": 1,
+    "fond": [
+     233,
+     234,
+     237
+    ],
+    "couleur": [
+     230,
+     150,
+     40
+    ],
+    "contour": [
+     120,
+     60,
+     20
+    ],
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Bold",
+    "squeeze": 1.0
+   },
+   {
+    "box": [
+     352,
+     0,
+     440,
+     0
+    ],
+    "fr": "Membres :",
+    "y": 65,
+    "cap": 11,
+    "dark": true,
+    "seuil": 205,
+    "dilate": 3,
+    "fond": [
+     233,
+     234,
+     237
+    ],
+    "font": "Inter-Bold",
+    "squeeze": 0.95,
+    "maxw": 88,
+    "efface": false,
+    "couleur": [
+     40,
+     40,
+     50
+    ]
+   },
+   {
+    "box": [
+     48,
+     0,
+     349,
+     0
+    ],
+    "efface": false,
+    "fr": "Ce projet est classé S en confidentialité. Aucune information de ce dossier ne doit être divulguée à un Chasseur de Tempête autre que Jenner et Karrina. Le Projet Rapture consiste à tromper Melia pour qu'elle rejoigne les Chasseurs de Tempête. Le Pr. Jenner recevra la Machine Snag de [Censuré]. Il devra ensuite avertir la Team Xen de la présence de Melia dans la Forêt de Goldenwood. Quand cela arrivera, Melia devra fuir la Forêt de Goldenwood et retourner au Laboratoire de Gearen Est. Le Pr. Jenner l'enverra ensuite sur la Route 2, où Spacea et Tiempa apparaîtront devant elle. Ils lui feront l'offre. Le rôle de Karrina est de distraire les compagnons de Melia. Quiconque décide de l'aider sera détourné du chemin principal. C'est pour cela que nous lui avons confié la CT \"ÉCLATE-ROC\".\n[Ce qui suit ne doit pas être divulgué au Pr. Jenner]\nUne fois le Projet terminé, on procédera à l'éradication du statut du Pr. Jenner. Plus d'informations figureront dans le dossier \"Projet Éradication\".",
+    "y": 67,
+    "cap": 7,
+    "couleur": [
+     20,
+     20,
+     30
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.95,
+    "lignes": true,
+    "interligne": 14
+   }
+  ]
+ },
+ "V13XenpurgisProposal.png": {
+  "blocs": [
+   {
+    "seuil": 90,
+    "dilate": 5,
+    "font": "Inter-SemiBold",
+    "squeeze": 0.9,
+    "zone": [
+     100,
+     8,
+     420,
+     52
+    ],
+    "fr": [
+     "Proposition Xenpurgis"
+    ],
+    "align": "center",
+    "cap": 17
+   },
+   {
+    "seuil": 90,
+    "dilate": 7,
+    "font": "Inter-SemiBold",
+    "squeeze": 1.0,
+    "blanc": 40,
+    "zone": [
+     48,
+     56,
+     470,
+     290
+    ],
+    "fr": [
+     "La Xenpurgis a été conçue pour être la plus puissante Faille Dimensionnelle jamais créée. Grâce à l'immense quantité d'énergie obtenue du Laboratoire des Pokémon Obscurs et d'autres sources, nous avons rendu possible cet exploit impossible. Lâcher la Xenpurgis sur Grand Dream City garantira le succès du Projet Renovaré."
+    ],
+    "cap": 14,
+    "couleur": [
+     235,
+     235,
+     235
+    ]
+   },
+   {
+    "seuil": 60,
+    "dilate": 7,
+    "font": "Inter-SemiBold",
+    "squeeze": 1.0,
+    "blanc": 40,
+    "zone": [
+     90,
+     292,
+     460,
+     350
+    ],
+    "fr": [
+     "Cette proposition a été approuvée par\nMadame X"
+    ],
+    "cap": 14
+   }
+  ]
+ },
+ "V13XenpurgisProposal2.png": {
+  "blocs": [
+   {
+    "seuil": 60,
+    "dilate": 7,
+    "font": "Inter-SemiBold",
+    "squeeze": 1.0,
+    "blanc": 40,
+    "zone": [
+     46,
+     8,
+     464,
+     230
+    ],
+    "fr": [
+     "Après de nombreux essais, nous avons trouvé un moyen de rendre la Xenpurgis totalement et absolument invincible. Pour cela, nous devons placer quatre points d'énergie dans certaines zones marquées (voir rapport précédent). L'importance de ces points sera expliquée plus en détail dans un prochain rapport."
+    ],
+    "cap": 14
+   }
+  ]
+ },
+ "V13XenpurgisProposal3.png": {
+  "blocs": [
+   {
+    "seuil": 90,
+    "dilate": 7,
+    "font": "Inter-SemiBold",
+    "squeeze": 1.0,
+    "blanc": 40,
+    "zone": [
+     46,
+     8,
+     470,
+     300
+    ],
+    "fr": [
+     "D'habitude, les Failles Dimensionnelles ne comportent qu'une seule âme. J'expérimente avec plusieurs. Le problème, c'est que malgré tous mes efforts, je n'arrive pas à fusionner toutes les âmes en un être chimérique. Mais je peux les relier en réseau, comme des nœuds. Toutes séparées, et pourtant connectées.\nIl me faut faire plus de tests."
+    ],
+    "cap": 14,
+    "couleur": [
+     235,
+     235,
+     235
+    ]
+   }
+  ]
+ },
+ "V13Paper.png": {
+  "blocs": [
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "zone": [
+     120,
+     36,
+     392,
+     66
+    ],
+    "fr": [
+     "SOLDE DÛ !!"
+    ],
+    "dark": true,
+    "seuil": 140,
+    "align": "center",
+    "plus": 1
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "zone": [
+     14,
+     72,
+     500,
+     166
+    ],
+    "fr": [
+     "Cette lettre rappelle à la destinataire RISA BURNETT qu'elle a une dette impayée envers l'Hôpital de l'Espoir. Un mot de nos médecins :"
+    ],
+    "seuil": 235,
+    "plus": -1
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "zone": [
+     36,
+     190,
+     476,
+     290
+    ],
+    "fr": [
+     "Où est passé le manager de Risa ?? Il a oublié la dette qu'il me doit ? Payez maintenant ou son état sera rendu public."
+    ],
+    "seuil": 235,
+    "plus": -1
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "zone": [
+     164,
+     327,
+     325,
+     349
+    ],
+    "fr": [
+     "Solde dû :"
+    ],
+    "seuil": 235,
+    "align": "right",
+    "plus": -1
+   }
+  ]
+ },
+ "V13Paper_1.png": {
+  "blocs": [
+   {
+    "dilate": 9,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 200,
+    "blanc": 30,
+    "zone": [
+     40,
+     26,
+     480,
+     92
+    ],
+    "fr": [
+     "LIMITES ET RÈGLES ABSOLUMENT\nGLORIEUSES DU MARIONNETTISTE~!"
+    ],
+    "align": "center",
+    "plus": -1,
+    "interligne": 30,
+    "cap": 14
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 200,
+    "blanc": 14,
+    "zone": [
+     30,
+     90,
+     500,
+     350
+    ],
+    "fr": [
+     "1.) Le Marionnettiste est incapable d'agir sur le monde réel !",
+     "2.) Il est impossible de détruire le Marionnettiste dans son propre monde !",
+     "3.) Le Marionnettiste dit toujours la vérité, même quand c'est un mensonge.",
+     "4.) Le Marionnettiste ne fera jamais de mal",
+     "à rien d'autre que des objets."
+    ],
+    "plus": -1,
+    "interligne": 30
+   }
+  ]
+ },
+ "V13Paper_2.png": {
+  "blocs": [
+   {
+    "dilate": 9,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 170,
+    "blanc": 12,
+    "zone": [
+     110,
+     38,
+     410,
+     68
+    ],
+    "fr": [
+     "Moteur Ligosomnia"
+    ],
+    "align": "center",
+    "plus": -1,
+    "interligne": 30,
+    "cap": 15
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 170,
+    "blanc": 40,
+    "zone": [
+     24,
+     68,
+     500,
+     318
+    ],
+    "fr": [
+     "Présenté par Xara et Jean comme projet de fin d'études. Il visait à prolonger les recherches de Fennel d'Unys. Le moteur projetait les rêves des humains (plutôt que des Pokémon) dans un plan numérique.\nCette méthode permettait d'entrer dans le subconscient de quelqu'un et d'y examiner les causes possibles de ses angoisses."
+    ],
+    "plus": -1,
+    "interligne": 30
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 170,
+    "blanc": 12,
+    "zone": [
+     30,
+     322,
+     470,
+     356
+    ],
+    "fr": [
+     "\"Les rêves ouvrent la voie au subconscient\""
+    ],
+    "align": "center",
+    "plus": -1,
+    "interligne": 30
+   }
+  ]
+ },
+ "V13Paper_3.png": {
+  "blocs": [
+   {
+    "dilate": 9,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 170,
+    "blanc": 12,
+    "zone": [
+     110,
+     38,
+     410,
+     68
+    ],
+    "fr": [
+     "Moteur Ligosomnia"
+    ],
+    "align": "center",
+    "plus": -1,
+    "interligne": 30,
+    "cap": 15
+   },
+   {
+    "dilate": 5,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "seuil": 170,
+    "blanc": 20,
+    "zone": [
+     20,
+     68,
+     500,
+     300
+    ],
+    "fr": [
+     "Le Moteur Ligosomnia a aussi concouru à la bourse des Meilleurs Étudiants, mais a finalement perdu face à la création de Saki Blakeory, Sakitron.\nAprès cette défaite, Xara et Jean ont cessé tout travail sur le moteur.",
+     "Du moins, c'est ce que tout le monde croyait."
+    ],
+    "plus": -1,
+    "interligne": 30
+   }
+  ]
+ },
+ "tutorial_ruthless.png": {
+  "specs_avant": [
+   {
+    "box": [
+     176,
+     58,
+     346,
+     100
+    ],
+    "fr": "Rapport 2",
+    "y": 66,
+    "cap": 19,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     160,
+     158,
+     140
+    ],
+    "align": "center",
+    "cx": 261,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 1.0
+   }
+  ],
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     28,
+     112,
+     398,
+     172
+    ],
+    "fr": [
+     "Les Pokémon Prisme sont un type agressif de Pokémon que l'on trouve à l'état sauvage."
+    ],
+    "cap": 13
+   },
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     24,
+     188,
+     500,
+     268
+    ],
+    "fr": [
+     "On les reconnaît à leur aura colorée.\nSi vous en croisez un, N'APPROCHEZ PAS sans être préparé !\nCes bestioles peuvent être coriaces !"
+    ],
+    "cap": 13
+   }
+  ]
+ },
+ "tutorial_ruthless1.png": {
+  "specs_avant": [
+   {
+    "box": [
+     176,
+     58,
+     346,
+     100
+    ],
+    "fr": "Rapport 2",
+    "y": 66,
+    "cap": 19,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     160,
+     158,
+     140
+    ],
+    "align": "center",
+    "cx": 261,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 1.0
+   }
+  ],
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     48,
+     108,
+     500,
+     182
+    ],
+    "fr": [
+     "Combattus, ces Pokémon activent l'aura qui les entoure. Leurs stats augmentent alors."
+    ],
+    "cap": 13
+   },
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     48,
+     194,
+     500,
+     248
+    ],
+    "fr": [
+     "Curieusement, une fois capturés, on peut les trouver en train de tenir un objet appelé \"Prisme Noir\"."
+    ],
+    "cap": 13
+   },
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     48,
+     275,
+     260,
+     293
+    ],
+    "fr": [
+     "Y a-t-il un lien ?"
+    ],
+    "cap": 13
+   }
+  ]
+ },
+ "tutorial_ruthless2.png": {
+  "specs_avant": [
+   {
+    "box": [
+     176,
+     58,
+     346,
+     100
+    ],
+    "fr": "Rapport 1",
+    "y": 66,
+    "cap": 19,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     160,
+     158,
+     140
+    ],
+    "align": "center",
+    "cx": 261,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 1.0
+   }
+  ],
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     20,
+     116,
+     500,
+     192
+    ],
+    "fr": [
+     "Les Pokémon Impitoyables portent bien leur nom ! Ils sont agressifs et plus forts que les Pokémon normaux !"
+    ],
+    "cap": 13
+   },
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     20,
+     198,
+     500,
+     252
+    ],
+    "fr": [
+     "Il y a quelques points à garder en tête quand vous tombez sur un Pokémon Impitoyable..."
+    ],
+    "cap": 13
+   }
+  ]
+ },
+ "tutorial_ruthless4.png": {
+  "specs_avant": [
+   {
+    "box": [
+     176,
+     58,
+     346,
+     100
+    ],
+    "fr": "Rapport 1",
+    "y": 66,
+    "cap": 19,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     160,
+     158,
+     140
+    ],
+    "align": "center",
+    "cx": 261,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 1.0
+   }
+  ],
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     28,
+     110,
+     500,
+     256
+    ],
+    "fr": [
+     "Phénomènes signalés lors d'une rupture de bouclier :\nModification du terrain,\nModification du talent et des capacités,\nLe Pokémon Impitoyable peut appeler à l'aide !\nLa météo peut parfois changer ! etc."
+    ],
+    "cap": 13
+   }
+  ]
+ },
+ "tutorial_ruthless3.png": {
+  "specs_avant": [
+   {
+    "box": [
+     150,
+     58,
+     330,
+     100
+    ],
+    "fr": "Rapport 1",
+    "y": 66,
+    "cap": 19,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     160,
+     158,
+     140
+    ],
+    "align": "center",
+    "cx": 261,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 1.0
+   },
+   {
+    "box": [
+     338,
+     86,
+     462,
+     115
+    ],
+    "fr": "Bouclier actif",
+    "y": 94,
+    "cap": 12,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.85,
+    "align": "right"
+   },
+   {
+    "box": [
+     440,
+     112,
+     506,
+     160
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 3,
+    "fond": [
+     247,
+     247,
+     247
+    ]
+   },
+   {
+    "box": [
+     436,
+     0,
+     504,
+     0
+    ],
+    "efface": false,
+    "fr": "Inactif",
+    "y": 122,
+    "cap": 12,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.85
+   },
+   {
+    "box": [
+     404,
+     200,
+     474,
+     228
+    ],
+    "fr": "Types",
+    "y": 208,
+    "cap": 12,
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.85
+   }
+  ],
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     14,
+     116,
+     380,
+     236
+    ],
+    "fr": [
+     "Boucliers : quand les PV tombent à 0, un bouclier se brise. Quand tous les boucliers sont brisés, le Pokémon peut être mis K.O. pour de bon !"
+    ],
+    "cap": 14,
+    "interligne": 30
+   },
+   {
+    "dark": true,
+    "seuil": 215,
+    "dilate": 5,
+    "fond": [
+     247,
+     247,
+     247
+    ],
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     166,
+     163,
+     145
+    ],
+    "blanc": 40,
+    "zone": [
+     18,
+     238,
+     496,
+     296
+    ],
+    "fr": [
+     "Attention ! Briser un bouclier peut avoir des effets étranges, comme changer de type !"
+    ],
+    "cap": 14,
+    "interligne": 30
+   }
+  ]
+ },
+ "ContentWarning.png": {
+  "specs": [
+   {
+    "box": [
+     120,
+     8,
+     400,
+     56
+    ],
+    "fr": "AVERTISSEMENT !",
+    "seuil": 110,
+    "dilate": 7,
+    "font": "Inter-Bold",
+    "align": "center",
+    "cx": 256,
+    "squeeze": 0.82,
+    "maxw": 380
+   }
+  ],
+  "blocs": [
+   {
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.92,
+    "align": "center",
+    "zone": [
+     20,
+     74,
+     492,
+     108
+    ],
+    "fr": [
+     "Ce jeu contient les éléments suivants :"
+    ],
+    "blanc": 40
+   },
+   {
+    "seuil": 110,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.92,
+    "align": "center",
+    "zone": [
+     80,
+     128,
+     200,
+     148
+    ],
+    "fr": [
+     "FRÉQUENT :"
+    ],
+    "couleur": [
+     255,
+     140,
+     60
+    ],
+    "blanc": 40
+   },
+   {
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.92,
+    "align": "center",
+    "zone": [
+     30,
+     148,
+     250,
+     226
+    ],
+    "fr": [
+     "Humour pour adultes\nLangage grossier\nPitreries\nHorreur psychologique"
+    ],
+    "blanc": 40
+   },
+   {
+    "seuil": 110,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.92,
+    "align": "center",
+    "zone": [
+     290,
+     114,
+     420,
+     133
+    ],
+    "fr": [
+     "RAREMENT :"
+    ],
+    "couleur": [
+     90,
+     170,
+     240
+    ],
+    "blanc": 40
+   },
+   {
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.92,
+    "align": "center",
+    "zone": [
+     244,
+     134,
+     466,
+     246
+    ],
+    "fr": [
+     "Flashs lumineux / fatigue visuelle\nSons et mouvements soudains\nViolence légère\nSang animé\nRéférences à la drogue\nIrréalité"
+    ],
+    "blanc": 40
+   },
+   {
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.92,
+    "align": "center",
+    "zone": [
+     20,
+     256,
+     492,
+     340
+    ],
+    "fr": [
+     "Merci de tenir compte de ces avertissements si vous êtes sensible à l'un de ces sujets ou facilement perturbé. Avis aux âmes sensibles."
+    ],
+    "blanc": 40
+   }
+  ]
+ },
+ "introbg2.png": {
+  "specs": [
+   {
+    "box": [
+     150,
+     172,
+     360,
+     210
+    ],
+    "fr": "-Il y a des décennies-",
+    "seuil": 120,
+    "dilate": 5,
+    "align": "center",
+    "cx": 248,
+    "font": "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
+    "squeeze": 1.0
+   }
+  ]
+ },
+ "MotivationBar5.png": {
+  "specs": [
+   {
+    "box": [
+     30,
+     30,
+     482,
+     66
+    ],
+    "fr": "MOTIVATION AU MAX !!!",
+    "seuil": -1,
+    "dilate": 1,
+    "couleur": [
+     220,
+     50,
+     50
+    ],
+    "cap": 24,
+    "y": 36,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Black",
+    "squeeze": 1.05
+   }
+  ]
+ },
+ "V13Monitor8.png": {
+  "blocs": [
+   {
+    "seuil": 115,
+    "dilate": 5,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     14,
+     14,
+     496,
+     126
+    ],
+    "fr": [
+     "Patient n° 073\nSexe : Femme\nÂge existentiel : 75\nÂge réel : 18"
+    ]
+   },
+   {
+    "seuil": 115,
+    "dilate": 5,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     14,
+     140,
+     496,
+     206
+    ],
+    "fr": [
+     "État de l'âme : ERREUR\nLecture de l'Archétype : ERREUR"
+    ]
+   },
+   {
+    "seuil": 115,
+    "dilate": 5,
+    "font": "Inter-Regular",
+    "squeeze": 0.85,
+    "blanc": 40,
+    "zone": [
+     14,
+     220,
+     496,
+     350
+    ],
+    "fr": [
+     "Diagnostic : Syndrome de la Genèse détecté.\nLe patient est asymptomatique.\nDéfaillances corporelles à plusieurs endroits.\nRejoindre immédiatement le caisson de soin."
+    ],
+    "plus": -1
+   }
+  ]
+ },
+ "V13Monitor3.png": {
+  "specs": [
+   {
+    "box": [
+     80,
+     40,
+     452,
+     92
+    ],
+    "fr": "Scanner le patient",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 56
+   },
+   {
+    "box": [
+     80,
+     166,
+     452,
+     222
+    ],
+    "fr": "Envoyer le traitement",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 182
+   },
+   {
+    "box": [
+     80,
+     292,
+     452,
+     350
+    ],
+    "fr": "Drainer l'Archétype",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 308
+   }
+  ]
+ },
+ "V13Monitor4.png": {
+  "specs": [
+   {
+    "box": [
+     80,
+     40,
+     452,
+     92
+    ],
+    "fr": "Scanner le patient",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 56
+   },
+   {
+    "box": [
+     80,
+     166,
+     452,
+     222
+    ],
+    "fr": "Envoyer le traitement",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 182
+   },
+   {
+    "box": [
+     80,
+     292,
+     452,
+     350
+    ],
+    "fr": "Drainer l'Archétype",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 308
+   }
+  ]
+ },
+ "V13Monitor5.png": {
+  "specs": [
+   {
+    "box": [
+     80,
+     40,
+     452,
+     92
+    ],
+    "fr": "Scanner le patient",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 56
+   },
+   {
+    "box": [
+     80,
+     166,
+     452,
+     222
+    ],
+    "fr": "Envoyer le traitement",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 182
+   },
+   {
+    "box": [
+     80,
+     292,
+     452,
+     350
+    ],
+    "fr": "Drainer l'Archétype",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 308
+   }
+  ]
+ },
+ "V13Monitor6.png": {
+  "specs": [
+   {
+    "box": [
+     80,
+     40,
+     452,
+     92
+    ],
+    "fr": "Scanner le patient",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 56
+   },
+   {
+    "box": [
+     80,
+     166,
+     452,
+     222
+    ],
+    "fr": "Envoyer le traitement",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 182
+   },
+   {
+    "box": [
+     80,
+     292,
+     452,
+     350
+    ],
+    "fr": "Drainer l'Archétype",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 360,
+    "cap": 25,
+    "y": 308
+   }
+  ]
+ },
+ "V13Monitor7.png": {
+  "specs": [
+   {
+    "box": [
+     30,
+     146,
+     482,
+     190
+    ],
+    "fr": "DRAINER L'ARCHÉTYPE ?",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.85,
+    "maxw": 440
+   },
+   {
+    "box": [
+     30,
+     196,
+     482,
+     232
+    ],
+    "fr": "[L'effet de l'Archétype ne sera pas annulé.]",
+    "seuil": 175,
+    "dilate": 5,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 440
+   },
+   {
+    "box": [
+     120,
+     280,
+     240,
+     310
+    ],
+    "fr": "Confirmer",
+    "seuil": 175,
+    "dilate": 3,
+    "align": "center",
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 96
+   },
+   {
+    "box": [
+     276,
+     280,
+     400,
+     310
+    ],
+    "fr": "Annuler",
+    "seuil": 175,
+    "dilate": 3,
+    "align": "center",
+    "font": "Inter-Regular",
+    "squeeze": 0.9,
+    "maxw": 96
+   }
+  ]
+ },
+ "FloorPlans.png": {
+  "specs": [
+   {
+    "box": [
+     372,
+     10,
+     412,
+     38
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 100,
+    "dilate": 3
+   },
+   {
+    "box": [
+     140,
+     10,
+     410,
+     38
+    ],
+    "fr": "Bibliothèque de Blacksteeple V13",
+    "dark": true,
+    "seuil": 90,
+    "dilate": 3,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "align": "center",
+    "maxw": 300,
+    "couleur": [
+     58,
+     52,
+     48
+    ]
+   },
+   {
+    "box": [
+     210,
+     44,
+     320,
+     65
+    ],
+    "fr": "Étagère",
+    "dark": true,
+    "seuil": 90,
+    "dilate": 3,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     58,
+     52,
+     48
+    ]
+   },
+   {
+    "box": [
+     280,
+     108,
+     462,
+     129
+    ],
+    "fr": "Zone inférieure V9.5",
+    "dark": true,
+    "seuil": 90,
+    "dilate": 3,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     58,
+     52,
+     48
+    ]
+   },
+   {
+    "box": [
+     280,
+     152,
+     490,
+     174
+    ],
+    "fr": "Donjon inférieur (2)",
+    "dark": true,
+    "seuil": 90,
+    "dilate": 3,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "maxw": 210,
+    "couleur": [
+     58,
+     52,
+     48
+    ]
+   },
+   {
+    "box": [
+     180,
+     197,
+     312,
+     221
+    ],
+    "fr": "Escalier (1)",
+    "dark": true,
+    "seuil": 90,
+    "dilate": 3,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "couleur": [
+     58,
+     52,
+     48
+    ]
+   },
+   {
+    "box": [
+     20,
+     238,
+     290,
+     266
+    ],
+    "fr": "Zone inférieure opposée (2)",
+    "dark": true,
+    "seuil": 90,
+    "dilate": 3,
+    "font": "Inter-Medium",
+    "squeeze": 0.9,
+    "maxw": 268,
+    "couleur": [
+     58,
+     52,
+     48
+    ]
+   }
+  ]
+ },
+ "RuneStory_8.png": {
+  "blocs": [
+   {
+    "zone": [
+     40,
+     128,
+     480,
+     276
+    ],
+    "dark": true,
+    "seuil": 70,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.72,
+    "align": "center",
+    "blanc": 18,
+    "interligne": 33,
+    "fr": [
+     "SI TU N'ARRÊTES PAS D'ENQUÊTER SUR L'AFFAIRE DES ÉLÈVES DISPARUS, NOUS DÉCHAÎNERONS SUR TOI UN CAUCHEMAR SANS FIN.",
+     "SI TU TIENS À TA VIE ET À CELLE DE HUEY, ARRÊTE."
+    ]
+   }
+  ]
+ },
+ "_remplace": {
+  "RylandDecision_1.png": [
+   [
+    0,
+    30,
+    512,
+    76
+   ],
+   "Tous les sacrifier",
+   "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf",
+   [
+    232,
+    232,
+    232
+   ],
+   [
+    100,
+    96,
+    104
+   ],
+   2
+  ],
+  "RylandDecision_2.png": [
+   [
+    0,
+    164,
+    512,
+    212
+   ],
+   "Sauver Ryland",
+   "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf",
+   [
+    232,
+    232,
+    232
+   ],
+   [
+    100,
+    96,
+    104
+   ],
+   2
+  ],
+  "RylandDecision_3.png": [
+   [
+    0,
+    288,
+    512,
+    334
+   ],
+   "Attendre un appel",
+   "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf",
+   [
+    232,
+    232,
+    232
+   ],
+   [
+    100,
+    96,
+    104
+   ],
+   2
+  ]
+ },
+ "V13Advertisement.png": {
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 130,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     60,
+     28,
+     460,
+     68
+    ],
+    "fr": [
+     "ON RECRUTE !"
+    ],
+    "align": "center"
+   },
+   {
+    "dark": true,
+    "seuil": 130,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     60,
+     72,
+     460,
+     162
+    ],
+    "fr": [
+     "Nous cherchons des étudiants\nmotivés, prêts à s'investir !"
+    ],
+    "align": "center",
+    "cap": 17,
+    "interligne": 31
+   },
+   {
+    "dark": true,
+    "seuil": 130,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     166,
+     250,
+     193
+    ],
+    "fr": [
+     "Conditions :"
+    ]
+   },
+   {
+    "dark": true,
+    "seuil": 130,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     202,
+     400,
+     328
+    ],
+    "fr": [
+     "- Déterminé\n- Bon en maths\n- Connaissances médicales\n- Expérience de stage"
+    ],
+    "cap": 17,
+    "interligne": 32
+   }
+  ]
+ },
+ "V13Advertisement_1.png": {
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 190,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     50,
+     28,
+     460,
+     66
+    ],
+    "fr": [
+     "ON RECRUTE !!!"
+    ],
+    "align": "center"
+   },
+   {
+    "dark": true,
+    "seuil": 190,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     72,
+     472,
+     154
+    ],
+    "fr": [
+     "OUAIIIS, ON CHERCHE DES ÉTUDIANTS QUI SONT... JSP, DOUÉS EN THÉÂTRE ? FAITES-NOUS RIRE ! PIQUEZ DES PERRUQUES ! FAITES UN TRUC !"
+    ],
+    "align": "center",
+    "cap": 14,
+    "interligne": 28
+   },
+   {
+    "dark": true,
+    "seuil": 190,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     168,
+     240,
+     193
+    ],
+    "fr": [
+     "CONDITIONS :"
+    ]
+   },
+   {
+    "dark": true,
+    "seuil": 190,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     203,
+     430,
+     320
+    ],
+    "fr": [
+     "- STUDIEUX\n- BON EN ANGLAIS\n- GRANDE CULTURE DRAMA (LE THÉ)\n- 10 SCÈNES OU PLUS"
+    ],
+    "cap": 17,
+    "interligne": 30
+   },
+   {
+    "dark": true,
+    "seuil": 190,
+    "dilate": 5,
+    "font": "Inter-Black",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     150,
+     330,
+     488,
+     362
+    ],
+    "fr": [
+     "CLUB DE THÉÂTRE DU RÊVE"
+    ],
+    "align": "right"
+   }
+  ]
+ },
+ "V13Advertisement_2.png": {
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     60,
+     30,
+     450,
+     76
+    ],
+    "fr": [
+     "On recrute. Maintenant."
+    ],
+    "align": "center"
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     76,
+     472,
+     156
+    ],
+    "fr": [
+     "Chez Électriciens du District, nous cherchons des étudiants qui excellent en génie électrique."
+    ],
+    "align": "center",
+    "cap": 14,
+    "interligne": 26
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     166,
+     240,
+     193
+    ],
+    "fr": [
+     "Conditions :"
+    ]
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     40,
+     202,
+     340,
+     320
+    ],
+    "fr": [
+     "- Studieux\n- Doué en ingénierie\n- Doué en ingénierie\n- 3 ans d'expérience"
+    ],
+    "cap": 17,
+    "interligne": 30
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     180,
+     330,
+     488,
+     362
+    ],
+    "fr": [
+     "Électriciens du District"
+    ],
+    "align": "right"
+   }
+  ]
+ },
+ "V13Advertisement_3.png": {
+  "blocs": [
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     100,
+     22,
+     410,
+     79
+    ],
+    "fr": [
+     "On recrute !! <3"
+    ],
+    "align": "center",
+    "cap": 30
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     30,
+     80,
+     480,
+     173
+    ],
+    "fr": [
+     "Nous cherchons des étudiants qui aiment le plein air et tout ce qui touche à la botanique ! Faites un câlin à un arbre !"
+    ],
+    "align": "center",
+    "cap": 16,
+    "interligne": 30
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 7,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     30,
+     172,
+     240,
+     197
+    ],
+    "fr": [
+     "Conditions :"
+    ]
+   },
+   {
+    "dark": true,
+    "seuil": 200,
+    "dilate": 5,
+    "font": "/usr/share/fonts/truetype/crosextra/Caladea-BoldItalic.ttf",
+    "squeeze": 0.9,
+    "blanc": 40,
+    "zone": [
+     30,
+     203,
+     400,
+     320
+    ],
+    "fr": [
+     "- Fantaisiste\n- Doué en botanique\n- Expérience botanique moyenne\n- A déjà fait un câlin à un arbre"
+    ],
+    "cap": 17,
+    "interligne": 28
+   }
+  ],
+  "specs_avant": [
+   {
+    "box": [
+     300,
+     68,
+     345,
+     90
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 7
+   },
+   {
+    "box": [
+     262,
+     160,
+     300,
+     182
+    ],
+    "fr": null,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 7
+   }
+  ]
+ },
+ "ObeliskFormat_2.png": {
+  "specs": [
+   {
+    "box": [
+     130,
+     166,
+     384,
+     226
+    ],
+    "fr": "BIENVENUE",
+    "seuil": 120,
+    "dilate": 7,
+    "align": "center",
+    "cx": 256,
+    "font": "Inter-Light",
+    "squeeze": 0.9,
+    "maxw": 250
+   }
+  ]
+ },
+ "M2List.png": {
+  "specs": [
+   {
+    "box": [
+     160,
+     13,
+     415,
+     46
+    ],
+    "fr": "LISTE NOIRE DE M2",
+    "y": 16,
+    "cap": 25,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 3,
+    "fond": [
+     248,
+     248,
+     248
+    ],
+    "couleur": [
+     255,
+     107,
+     139
+    ],
+    "font": "Inter-Black",
+    "align": "center",
+    "cx": 288,
+    "maxw": 240,
+    "squeeze": 0.95
+   },
+   {
+    "box": [
+     250,
+     256,
+     280,
+     271
+    ],
+    "fr": "toi",
+    "y": 257,
+    "cap": 14,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 3,
+    "fond": 16,
+    "couleur": [
+     255,
+     107,
+     139
+    ],
+    "font": "Inter-SemiBold",
+    "align": "right"
+   }
+  ]
+ },
+ "M2List_1.png": {
+  "specs": [
+   {
+    "box": [
+     160,
+     13,
+     415,
+     46
+    ],
+    "fr": "LISTE NOIRE DE M2",
+    "y": 16,
+    "cap": 25,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 3,
+    "fond": [
+     248,
+     248,
+     248
+    ],
+    "couleur": [
+     255,
+     107,
+     139
+    ],
+    "font": "Inter-Black",
+    "align": "center",
+    "cx": 288,
+    "maxw": 240,
+    "squeeze": 0.95
+   },
+   {
+    "box": [
+     250,
+     256,
+     280,
+     271
+    ],
+    "fr": "toi",
+    "y": 257,
+    "cap": 14,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 3,
+    "fond": 16,
+    "couleur": [
+     255,
+     107,
+     139
+    ],
+    "font": "Inter-SemiBold",
+    "align": "right"
+   }
+  ]
+ },
+ "M2List_2.png": {
+  "specs": [
+   {
+    "box": [
+     160,
+     13,
+     415,
+     46
+    ],
+    "fr": "LISTE NOIRE DE M2",
+    "y": 16,
+    "cap": 25,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 3,
+    "couleur": [
+     255,
+     107,
+     139
+    ],
+    "font": "Inter-Black",
+    "align": "center",
+    "cx": 288,
+    "maxw": 240,
+    "squeeze": 0.95
+   },
+   {
+    "box": [
+     250,
+     256,
+     280,
+     271
+    ],
+    "fr": "toi",
+    "y": 257,
+    "cap": 14,
+    "dark": true,
+    "seuil": 200,
+    "dilate": 3,
+    "fond": 16,
+    "couleur": [
+     255,
+     107,
+     139
+    ],
+    "font": "Inter-SemiBold",
+    "align": "right"
+   }
+  ]
+ },
+ "CG_Xara_Poster.png": {
+  "specs": [
+   {
+    "angle": 3.5,
+    "box": [
+     350,
+     28,
+     712,
+     147
+    ],
+    "fr": "DISPARUE",
+    "dark": true,
+    "dilate": 7,
+    "font": "Inter-Black",
+    "squeeze": 0.78,
+    "align": "center",
+    "relatif": 30,
+    "voisins": 41,
+    "cap": 125,
+    "hors_canevas": true
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     275,
+     148,
+     735,
+     194
+    ],
+    "fr": "L'AVEZ-VOUS VUE ?",
+    "dark": true,
+    "dilate": 5,
+    "font": "Inter-Bold",
+    "squeeze": 0.8,
+    "align": "center",
+    "relatif": 18,
+    "cap": 46
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     200,
+     646,
+     860,
+     690
+    ],
+    "fr": "ÂGE : 18 | SEXE : FÉMININ | TAILLE : 170 CM",
+    "dark": true,
+    "font": "Inter-Bold",
+    "squeeze": 0.75,
+    "align": "center",
+    "relatif": 18,
+    "cap": 33,
+    "fond": "interp"
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     140,
+     692,
+     920,
+     735
+    ],
+    "fr": "POIDS : 61 KG | YEUX : BLEUS | CHEVEUX : ROUX",
+    "dark": true,
+    "font": "Inter-Bold",
+    "squeeze": 0.75,
+    "align": "center",
+    "relatif": 18,
+    "cap": 33,
+    "fond": "interp"
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     165,
+     736,
+     895,
+     830
+    ],
+    "fr": "VUE POUR LA DERNIÈRE FOIS VÊTUE D'UNE CHEMISE BLANCHE ET D'UNE VESTE NOIRE À MANCHES MI-LONGUES, AVEC UN JEAN BLEU DÉCHIRÉ",
+    "lignes": true,
+    "interligne": 36,
+    "dark": true,
+    "font": "Inter-Bold",
+    "squeeze": 0.75,
+    "align": "center",
+    "relatif": 18,
+    "cap": 30,
+    "fond": "interp"
+   }
+  ]
+ },
+ "MissingPoster.png": {
+  "specs": [
+   {
+    "angle": 3.5,
+    "box": [
+     175,
+     14,
+     356,
+     73
+    ],
+    "fr": "DISPARUE",
+    "dark": true,
+    "dilate": 3,
+    "font": "Inter-Black",
+    "squeeze": 0.78,
+    "align": "center",
+    "relatif": 30,
+    "voisins": 21,
+    "cap": 50,
+    "hors_canevas": true,
+    "y": 26
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     137,
+     74,
+     367,
+     97
+    ],
+    "fr": "L'AVEZ-VOUS VUE ?",
+    "dark": true,
+    "dilate": 3,
+    "font": "Inter-Bold",
+    "squeeze": 0.8,
+    "align": "center",
+    "relatif": 18,
+    "cap": 23
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     100,
+     323,
+     430,
+     345
+    ],
+    "fr": "ÂGE : 18 | SEXE : FÉMININ | TAILLE : 170 CM",
+    "dark": true,
+    "font": "Inter-Bold",
+    "squeeze": 0.75,
+    "align": "center",
+    "relatif": 18,
+    "cap": 16,
+    "fond": "interp"
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     70,
+     346,
+     460,
+     367
+    ],
+    "fr": "POIDS : 61 KG | YEUX : BLEUS | CHEVEUX : ROUX",
+    "dark": true,
+    "font": "Inter-Bold",
+    "squeeze": 0.75,
+    "align": "center",
+    "relatif": 18,
+    "cap": 16,
+    "fond": "interp"
+   },
+   {
+    "angle": 3.5,
+    "box": [
+     82,
+     368,
+     447,
+     416
+    ],
+    "fr": "VUE POUR LA DERNIÈRE FOIS VÊTUE D'UNE CHEMISE BLANCHE ET D'UNE VESTE NOIRE À MANCHES MI-LONGUES, AVEC UN JEAN BLEU DÉCHIRÉ",
+    "lignes": true,
+    "interligne": 18,
+    "dark": true,
+    "font": "Inter-Bold",
+    "squeeze": 0.75,
+    "align": "center",
+    "relatif": 18,
+    "cap": 15,
+    "fond": "interp"
+   },
+   {
+    "box": [
+     150,
+     0,
+     375,
+     6
+    ],
+    "fr": null,
+    "relatif": 30,
+    "voisins": 21,
+    "dark": true,
+    "fond": "interp"
+   }
+  ]
+ },
+ "tutorial_fields.png": {
+  "panneaux": [
+   {
+    "case": [
+     0,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 17,
+      "interligne": 29,
+      "zone": [
+       140,
+       58,
+       380,
+       88
+      ],
+      "fr": [
+       "Effets de terrain !"
+      ],
+      "align": "center"
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       92,
+       486,
+       150
+      ],
+      "fr": [
+       "Les Dresseurs d'Aevium ont l'habitude de tirer parti de leur environnement !"
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       150,
+       486,
+       206
+      ],
+      "fr": [
+       "Les terrains peuvent renforcer (ou affaiblir) certaines capacités et certains talents."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       210,
+       486,
+       270
+      ],
+      "fr": [
+       "Les terrains se signalent par un message au début du combat."
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "box": [
+       40,
+       290,
+       300,
+       326
+      ],
+      "fr": "Les rues sont animées...",
+      "dark": true,
+      "seuil": 110,
+      "dilate": 5,
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "cap": 19
+     }
+    ]
+   },
+   {
+    "case": [
+     512,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       44,
+       72,
+       486,
+       102
+      ],
+      "fr": [
+       "Si vous avez raté le message, pas d'inquiétude !"
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       104,
+       494,
+       166
+      ],
+      "fr": [
+       "Avec [Q] ou [W], l'inspection vous montre le terrain actuel."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       168,
+       486,
+       226
+      ],
+      "fr": [
+       "Vous pouvez aussi ouvrir un journal de combat avec la touche [S] par défaut."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       300,
+       486,
+       330
+      ],
+      "fr": [
+       "Bien utiliser les terrains est la clé du succès !"
+      ],
+      "align": "center"
+     }
+    ],
+    "specs": [
+     {
+      "dark": false,
+      "seuil": 170,
+      "dilate": 5,
+      "font": "Inter-SemiBold",
+      "squeeze": 0.9,
+      "box": [
+       24,
+       236,
+       380,
+       262
+      ],
+      "fr": "Des machines ronronnent en arrière-plan.",
+      "cap": 17
+     }
+    ]
+   },
+   {
+    "case": [
+     1024,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 17,
+      "interligne": 29,
+      "zone": [
+       60,
+       62,
+       440,
+       92
+      ],
+      "fr": [
+       "Que fait exactement un terrain ?"
+      ],
+      "align": "center"
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       40,
+       94,
+       486,
+       182
+      ],
+      "fr": [
+       "Vous trouverez un guide complet des terrains en récupérant leurs données dans le monde du jeu !"
+      ]
+     }
+    ],
+    "specs_avant": [
+     {
+      "box": [
+       40,
+       182,
+       486,
+       209
+      ],
+      "fr": null,
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ]
+     },
+     {
+      "box": [
+       40,
+       209,
+       306,
+       240
+      ],
+      "fr": null,
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "box": [
+       48,
+       0,
+       486,
+       0
+      ],
+      "efface": false,
+      "fr": "Cherchez les digipads dorés posés à découvert.\nIls ressemblent à ça :",
+      "y": 189,
+      "cap": 16,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "lignes": true,
+      "interligne": 29,
+      "font": "Inter-Medium",
+      "squeeze": 0.9
+     }
+    ]
+   },
+   {
+    "case": [
+     0,
+     384,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 17,
+      "interligne": 29,
+      "zone": [
+       140,
+       58,
+       380,
+       90
+      ],
+      "fr": [
+       "Changer de terrain !"
+      ],
+      "align": "center"
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       23,
+       92,
+       486,
+       122
+      ],
+      "fr": [
+       "Les terrains ne sont pas toujours permanents !"
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       23,
+       124,
+       486,
+       182
+      ],
+      "fr": [
+       "Selon le terrain et la capacité utilisée, le terrain peut changer !"
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       23,
+       184,
+       486,
+       210
+      ],
+      "fr": [
+       "Cela peut même affecter le monde du jeu."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       23,
+       214,
+       486,
+       272
+      ],
+      "fr": [
+       "Un message l'indique à votre arrivée dans le lieu."
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "dark": false,
+      "seuil": 170,
+      "dilate": 7,
+      "font": "Inter-SemiBold",
+      "squeeze": 0.9,
+      "box": [
+       90,
+       284,
+       420,
+       324
+      ],
+      "fr": "Le sol est surchargé !",
+      "cap": 19
+     }
+    ]
+   },
+   {
+    "case": [
+     512,
+     384,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 17,
+      "interligne": 29,
+      "zone": [
+       110,
+       58,
+       410,
+       90
+      ],
+      "fr": [
+       "Attention aux dangers du monde !"
+      ],
+      "align": "center"
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       104,
+       486,
+       164
+      ],
+      "fr": [
+       "Certains lieux sont dangereux. Les toucher vous fera subir des dégâts."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       166,
+       486,
+       226
+      ],
+      "fr": [
+       "Ici, des panneaux électrifiés vous blesseront si vous les laissez actifs."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       228,
+       486,
+       284
+      ],
+      "fr": [
+       "On peut les désactiver ! Changer le terrain de cette pièce devrait suffire..."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "blanc": 40,
+      "cap": 16,
+      "interligne": 29,
+      "zone": [
+       30,
+       286,
+       486,
+       348
+      ],
+      "fr": [
+       "Comment faire ? Il y a peut-être des infos sur ce terrain dans les environs..."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "tutorial_zygarde.png": {
+  "panneaux": [
+   {
+    "case": [
+     0,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       28,
+       80,
+       305,
+       160
+      ],
+      "fr": [
+       "Zygarde s'est éveillé sous une nouvelle forme que vous seul pouvez manier !"
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       28,
+       184,
+       338,
+       268
+      ],
+      "fr": [
+       "L'Opportunité rassemblée est devenue une force capable de changer le destin."
+      ]
+     }
+    ]
+   },
+   {
+    "case": [
+     512,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       60,
+       66,
+       486,
+       148
+      ],
+      "fr": [
+       "Grâce aux Pointeaux Z, vous pouvez changer n'importe quel Pokémon à votre disposition en forme Phénix de Zygarde."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       40,
+       200,
+       476,
+       265
+      ],
+      "fr": [
+       "« La vraie mort de l'Opportunité, c'est de refuser son invitation. »"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "case": [
+     1024,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       10,
+       10,
+       230,
+       95
+      ],
+      "fr": [
+       "Les stats et talents de Zygarde dépendent des capacités de son hôte."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       10,
+       99,
+       231,
+       212
+      ],
+      "fr": [
+       "Zygarde reçoit un noyau de plus dans la meilleure stat de base de son hôte."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       10,
+       268,
+       280,
+       350
+      ],
+      "fr": [
+       "Insérez plus de Noyaux Zygarde dans une stat pour l'augmenter."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       286,
+       268,
+       490,
+       350
+      ],
+      "fr": [
+       "Mais la hausse dépend du talent !"
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "box": [
+       239,
+       55,
+       336,
+       81
+      ],
+      "fr": "PV",
+      "y": 58,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       87,
+       336,
+       113
+      ],
+      "fr": "Attaque",
+      "y": 90,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       119,
+       336,
+       145
+      ],
+      "fr": "Défense",
+      "y": 122,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       151,
+       336,
+       177
+      ],
+      "fr": "Atq. Spé.",
+      "y": 154,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       183,
+       336,
+       209
+      ],
+      "fr": "Déf. Spé.",
+      "y": 186,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       215,
+       336,
+       241
+      ],
+      "fr": "Vitesse",
+      "y": 218,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     }
+    ]
+   },
+   {
+    "case": [
+     1536,
+     0,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       44,
+       58,
+       310,
+       165
+      ],
+      "fr": [
+       "Le type de Zygarde peut être toute combinaison possible pour son hôte, tant qu'un type vient de chaque Pokémon."
+      ]
+     },
+     {
+      "dark": true,
+      "seuil": 215,
+      "dilate": 5,
+      "fond": [
+       247,
+       247,
+       247
+      ],
+      "couleur": [
+       166,
+       163,
+       145
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       44,
+       176,
+       310,
+       290
+      ],
+      "fr": [
+       "Par défaut, son talent est Aura Inversée, mais il peut changer. Attention : la hausse totale des stats dépend de son talent !"
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "box": [
+       397,
+       72,
+       456,
+       91
+      ],
+      "fr": "INSECTE",
+      "y": 75,
+      "cap": 13,
+      "dark": false,
+      "seuil": 0,
+      "dilate": 1,
+      "fond": [
+       168,
+       184,
+       32
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       128,
+       120,
+       112
+      ],
+      "font": "Inter-Bold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 426,
+      "maxw": 57
+     },
+     {
+      "box": [
+       328,
+       270,
+       387,
+       289
+      ],
+      "fr": "SOL",
+      "y": 273,
+      "cap": 13,
+      "dark": false,
+      "seuil": 0,
+      "dilate": 1,
+      "fond": [
+       224,
+       192,
+       104
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       128,
+       120,
+       112
+      ],
+      "font": "Inter-Bold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 357,
+      "maxw": 57
+     },
+     {
+      "box": [
+       397,
+       270,
+       456,
+       289
+      ],
+      "fr": "FEU",
+      "y": 273,
+      "cap": 13,
+      "dark": false,
+      "seuil": 0,
+      "dilate": 1,
+      "fond": [
+       240,
+       128,
+       48
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       128,
+       120,
+       112
+      ],
+      "font": "Inter-Bold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 426,
+      "maxw": 57
+     },
+     {
+      "box": [
+       328,
+       102,
+       460,
+       125
+      ],
+      "fr": "Garde Mystik",
+      "y": 105,
+      "cap": 16,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       23,
+       33,
+       28
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       104,
+       104,
+       104
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 394,
+      "maxw": 128
+     },
+     {
+      "box": [
+       328,
+       300,
+       460,
+       323
+      ],
+      "fr": "Aura Inversée",
+      "y": 303,
+      "cap": 16,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       23,
+       33,
+       28
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       104,
+       104,
+       104
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 394,
+      "maxw": 128
+     }
+    ],
+    "specs_avant": [
+     {
+      "box": [
+       300,
+       174,
+       492,
+       260
+      ],
+      "fr": null,
+      "dilate": 5,
+      "dark": true,
+      "seuil": 215,
+      "fond": [
+       247,
+       247,
+       247
+      ]
+     }
+    ]
+   },
+   {
+    "case": [
+     0,
+     384,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       50,
+       78,
+       300,
+       134
+      ],
+      "fr": [
+       "Zygarde s'est plié à votre volonté."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       50,
+       156,
+       300,
+       182
+      ],
+      "fr": [
+       "Dévore Maria."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       50,
+       208,
+       300,
+       234
+      ],
+      "fr": [
+       "Dévore M2."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       50,
+       260,
+       300,
+       286
+      ],
+      "fr": [
+       "Dévore l'excédent."
+      ]
+     }
+    ]
+   },
+   {
+    "case": [
+     512,
+     384,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       60,
+       66,
+       486,
+       145
+      ],
+      "fr": [
+       "Grâce aux Pointeaux Z, vous pouvez changer n'importe quel Pokémon à votre disposition en forme Cerbère de Zygarde."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       40,
+       200,
+       476,
+       265
+      ],
+      "fr": [
+       "« Laissez-vous dévorer.\nVotre Opportunité deviendra la leur. »"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "case": [
+     1024,
+     384,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       10,
+       10,
+       230,
+       95
+      ],
+      "fr": [
+       "Les stats et talents de Zygarde dépendent des capacités de son hôte."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       10,
+       116,
+       231,
+       228
+      ],
+      "fr": [
+       "Zygarde reçoit un noyau de plus dans la meilleure stat de base de son hôte."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       10,
+       268,
+       280,
+       350
+      ],
+      "fr": [
+       "Insérez plus de Noyaux Zygarde dans une stat pour l'augmenter."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       286,
+       268,
+       490,
+       350
+      ],
+      "fr": [
+       "Mais la hausse dépend du talent !"
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "box": [
+       239,
+       51,
+       336,
+       77
+      ],
+      "fr": "PV",
+      "y": 54,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       83,
+       336,
+       109
+      ],
+      "fr": "Attaque",
+      "y": 86,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       115,
+       336,
+       141
+      ],
+      "fr": "Défense",
+      "y": 118,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       147,
+       336,
+       173
+      ],
+      "fr": "Atq. Spé.",
+      "y": 150,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       179,
+       336,
+       205
+      ],
+      "fr": "Déf. Spé.",
+      "y": 182,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     },
+     {
+      "box": [
+       239,
+       211,
+       336,
+       237
+      ],
+      "fr": "Vitesse",
+      "y": 214,
+      "cap": 17,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       6,
+       9,
+       8
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       100,
+       100,
+       100
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85
+     }
+    ]
+   },
+   {
+    "case": [
+     1536,
+     384,
+     512,
+     384
+    ],
+    "blocs": [
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       44,
+       58,
+       310,
+       165
+      ],
+      "fr": [
+       "Le type de Zygarde peut être toute combinaison possible pour son hôte, tant qu'un type vient de chaque Pokémon."
+      ]
+     },
+     {
+      "dark": false,
+      "seuil": 90,
+      "dilate": 5,
+      "fond": [
+       8,
+       8,
+       8
+      ],
+      "couleur": [
+       190,
+       190,
+       190
+      ],
+      "font": "Inter-Medium",
+      "squeeze": 0.9,
+      "blanc": 60,
+      "cap": 15,
+      "interligne": 26,
+      "zone": [
+       44,
+       176,
+       310,
+       290
+      ],
+      "fr": [
+       "Par défaut, son talent est Aura Inversée, mais il peut changer. Attention : la hausse totale des stats dépend de son talent !"
+      ]
+     }
+    ],
+    "specs": [
+     {
+      "box": [
+       397,
+       74,
+       456,
+       93
+      ],
+      "fr": "INSECTE",
+      "y": 77,
+      "cap": 13,
+      "dark": false,
+      "seuil": 0,
+      "dilate": 1,
+      "fond": [
+       168,
+       184,
+       32
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       128,
+       120,
+       112
+      ],
+      "font": "Inter-Bold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 426,
+      "maxw": 57
+     },
+     {
+      "box": [
+       328,
+       272,
+       387,
+       291
+      ],
+      "fr": "SOL",
+      "y": 275,
+      "cap": 13,
+      "dark": false,
+      "seuil": 0,
+      "dilate": 1,
+      "fond": [
+       224,
+       192,
+       104
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       128,
+       120,
+       112
+      ],
+      "font": "Inter-Bold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 357,
+      "maxw": 57
+     },
+     {
+      "box": [
+       397,
+       272,
+       456,
+       291
+      ],
+      "fr": "FEU",
+      "y": 275,
+      "cap": 13,
+      "dark": false,
+      "seuil": 0,
+      "dilate": 1,
+      "fond": [
+       240,
+       128,
+       48
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       128,
+       120,
+       112
+      ],
+      "font": "Inter-Bold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 426,
+      "maxw": 57
+     },
+     {
+      "box": [
+       328,
+       104,
+       460,
+       127
+      ],
+      "fr": "Garde Mystik",
+      "y": 107,
+      "cap": 16,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       23,
+       33,
+       28
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       104,
+       104,
+       104
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 394,
+      "maxw": 128
+     },
+     {
+      "box": [
+       328,
+       302,
+       460,
+       325
+      ],
+      "fr": "Aura Inversée",
+      "y": 305,
+      "cap": 16,
+      "dark": false,
+      "seuil": 60,
+      "dilate": 3,
+      "fond": [
+       23,
+       33,
+       28
+      ],
+      "couleur": [
+       248,
+       248,
+       248
+      ],
+      "ombre": [
+       104,
+       104,
+       104
+      ],
+      "font": "Inter-SemiBold",
+      "squeeze": 0.85,
+      "align": "center",
+      "cx": 394,
+      "maxw": 128
+     }
+    ],
+    "specs_avant": [
+     {
+      "box": [
+       300,
+       174,
+       492,
+       260
+      ],
+      "fr": null,
+      "dilate": 5,
+      "dark": false,
+      "seuil": 90,
+      "fond": [
+       8,
+       8,
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
